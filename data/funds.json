@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T20:38+08:00",
+ "updatedAt": "2026-12-04T00:48+08:00",
  "source": "基富通 TISA 專案基金",
  "etfHoldingsDate": "2026/10/31",
  "funds": [
@@ -15,9 +15,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 49.9082,
-   "navDate": "2026/12/01",
-   "change": 3.67,
+   "nav": 49.3056,
+   "navDate": "2026/12/02",
+   "change": -1.21,
    "aum": 12375030773.73,
    "sharpe": null,
    "stdev1y": null,
@@ -229,9 +229,9 @@
    "risk": 5,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 28.09,
-   "navDate": "2026/12/02",
-   "change": -2.26,
+   "nav": 29.81,
+   "navDate": "2026/12/03",
+   "change": 6.12,
    "aum": 6999365435.0,
    "sharpe": 1.9,
    "stdev1y": 56.14,
@@ -388,9 +388,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 39.44,
-   "navDate": "2026/12/02",
-   "change": -3.45,
+   "nav": 41.05,
+   "navDate": "2026/12/03",
+   "change": 4.08,
    "aum": 87926855222.0,
    "sharpe": 1.69,
    "stdev1y": 51.99,
@@ -542,9 +542,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 18.09,
-   "navDate": "2026/12/02",
-   "change": -3.26,
+   "nav": 19.16,
+   "navDate": "2026/12/03",
+   "change": 5.92,
    "aum": 74951770849.0,
    "sharpe": 1.51,
    "stdev1y": 56.35,
@@ -709,9 +709,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 17.3,
-   "navDate": "2026/12/02",
-   "change": -2.48,
+   "nav": 18.16,
+   "navDate": "2026/12/03",
+   "change": 4.97,
    "aum": 5294250108.0,
    "sharpe": 1.65,
    "stdev1y": 49.79,
@@ -871,9 +871,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 24.95,
-   "navDate": "2026/12/02",
-   "change": -2.58,
+   "nav": 26.43,
+   "navDate": "2026/12/03",
+   "change": 5.93,
    "aum": 5240131390.0,
    "sharpe": 1.54,
    "stdev1y": 53.73,
@@ -1034,9 +1034,9 @@
    "risk": 5,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 263.46,
-   "navDate": "2026/12/02",
-   "change": -2.7,
+   "nav": 279.01,
+   "navDate": "2026/12/03",
+   "change": 5.9,
    "aum": 2316764239.0,
    "sharpe": 1.4,
    "stdev1y": 60.25,
@@ -1196,9 +1196,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 20.65,
-   "navDate": "2026/12/02",
-   "change": -2.13,
+   "nav": 21.72,
+   "navDate": "2026/12/03",
+   "change": 5.18,
    "aum": 1198644031.0,
    "sharpe": 1.44,
    "stdev1y": 57.05,
@@ -1359,9 +1359,9 @@
    "risk": 5,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 23.6,
-   "navDate": "2026/12/02",
-   "change": -2.24,
+   "nav": 25.11,
+   "navDate": "2026/12/03",
+   "change": 6.4,
    "aum": 4175487424.0,
    "sharpe": 1.39,
    "stdev1y": 57.11,
@@ -1499,172 +1499,6 @@
    }
   },
   {
-   "id": "Pru057",
-   "name": "【好好退休】玉山金滿意證券投資信託基金—R級別",
-   "company": "玉山證券投資信託股份有限公司",
-   "tisaType": "好好退休",
-   "fundType": "股票型",
-   "msCategory": "台灣大型股票",
-   "region": "台灣",
-   "inception": "2021/09/23",
-   "risk": 4,
-   "morningstar": 4,
-   "currency": "TWD",
-   "nav": 31.88,
-   "navDate": "2026/12/02",
-   "change": -2.69,
-   "aum": 22131070592.0,
-   "sharpe": 1.43,
-   "stdev1y": 54.65,
-   "ret": {
-    "quarter": 10.33,
-    "half": -2.51,
-    "one": 92.56,
-    "two": 174.17,
-    "three": 286.11,
-    "five": 274.1,
-    "beginning": 272.6
-   },
-   "ytd": 78.53378,
-   "rsp": {
-    "one": 31.38,
-    "two": 100.83,
-    "three": 136.55,
-    "five": 209.08
-   },
-   "fee": "0.99%",
-   "portfolio": {
-    "assets": [
-     [
-      "股票",
-      96.78
-     ],
-     [
-      "現金",
-      3.15
-     ],
-     [
-      "其他",
-      0.07
-     ]
-    ],
-    "date": "2026/09/30",
-    "countries": [
-     [
-      "台灣",
-      96.97
-     ],
-     [
-      "美國",
-      2.95
-     ],
-     [
-      "中國",
-      0.08
-     ]
-    ],
-    "sectors": [
-     [
-      "科技",
-      89.94
-     ],
-     [
-      "周期性消費",
-      5.85
-     ],
-     [
-      "工業",
-      4.06
-     ],
-     [
-      "金融服務",
-      0.16
-     ]
-    ],
-    "top10": [
-     [
-      "健策",
-      9.4
-     ],
-     [
-      "台積電",
-      8.76
-     ],
-     [
-      "奇鋐",
-      7.19
-     ],
-     [
-      "台光電",
-      6.82
-     ],
-     [
-      "川湖",
-      5.48
-     ],
-     [
-      "台達電",
-      4.48
-     ],
-     [
-      "穎崴",
-      4.45
-     ],
-     [
-      "聯亞",
-      4.36
-     ],
-     [
-      "台燿",
-      4.26
-     ],
-     [
-      "欣興",
-      4.08
-     ]
-    ]
-   },
-   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/Pru057",
-   "group": "台股主動型",
-   "tags": [
-    "科技 90%"
-   ],
-   "notes": [],
-   "etfs": [
-    {
-     "code": "00987A",
-     "name": "主動台新優勢成長",
-     "market": "TW",
-     "match": "partial",
-     "note": "主動式 ETF",
-     "overlap": 70
-    },
-    {
-     "code": "00981A",
-     "name": "主動統一台股增長",
-     "market": "TW",
-     "match": "partial",
-     "note": "主動式 ETF",
-     "overlap": 68
-    },
-    {
-     "code": "00881",
-     "name": "國泰台灣科技龍頭",
-     "market": "TW",
-     "match": "partial",
-     "note": "被動指數 ETF",
-     "overlap": 40
-    }
-   ],
-   "mix": {
-    "stock": 96.8,
-    "bond": 0.0,
-    "tw": 97.0,
-    "cn": 0.1,
-    "tech": 89.9
-   }
-  },
-  {
    "id": "FHI062",
    "name": "【TISA級別】復華全方位基金TISA類型",
    "company": "復華證券投資信託股份有限公司",
@@ -1676,9 +1510,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 17.69,
-   "navDate": "2026/12/02",
-   "change": -2.86,
+   "nav": 18.82,
+   "navDate": "2026/12/03",
+   "change": 6.39,
    "aum": 15030047305.0,
    "sharpe": 1.31,
    "stdev1y": 63.09,
@@ -1839,9 +1673,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 22.12,
-   "navDate": "2026/12/02",
-   "change": -2.86,
+   "nav": 23.4,
+   "navDate": "2026/12/03",
+   "change": 5.79,
    "aum": 19473327202.0,
    "sharpe": 1.42,
    "stdev1y": 54.49,
@@ -2005,9 +1839,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 17.67,
-   "navDate": "2026/12/02",
-   "change": -2.59,
+   "nav": 18.76,
+   "navDate": "2026/12/03",
+   "change": 6.17,
    "aum": 5217142910.0,
    "sharpe": 1.34,
    "stdev1y": 58.99,
@@ -2172,9 +2006,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 68.64,
-   "navDate": "2026/12/02",
-   "change": -2.61,
+   "nav": 71.97,
+   "navDate": "2026/12/03",
+   "change": 4.85,
    "aum": 55416962621.0,
    "sharpe": 1.49,
    "stdev1y": 47.52,
@@ -2352,9 +2186,9 @@
    "risk": 5,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 86.13,
-   "navDate": "2026/12/02",
-   "change": -2.63,
+   "nav": 91.64,
+   "navDate": "2026/12/03",
+   "change": 6.4,
    "aum": 4180252100.0,
    "sharpe": 1.31,
    "stdev1y": 57.32,
@@ -2511,9 +2345,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 18.36,
-   "navDate": "2026/12/02",
-   "change": -3.01,
+   "nav": 19.34,
+   "navDate": "2026/12/03",
+   "change": 5.34,
    "aum": 7319166308.0,
    "sharpe": 1.31,
    "stdev1y": 55.63,
@@ -2678,9 +2512,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 151.77,
-   "navDate": "2026/12/02",
-   "change": -1.91,
+   "nav": 160.37,
+   "navDate": "2026/12/03",
+   "change": 5.67,
    "aum": 10333373802.0,
    "sharpe": 1.29,
    "stdev1y": 55.39,
@@ -2841,9 +2675,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 191.35,
-   "navDate": "2026/12/02",
-   "change": -1.86,
+   "nav": 202.13,
+   "navDate": "2026/12/03",
+   "change": 5.63,
    "aum": 27602896238.0,
    "sharpe": 1.28,
    "stdev1y": 55.52,
@@ -2993,168 +2827,6 @@
    }
   },
   {
-   "id": "HSB045",
-   "name": "【好好退休】滙豐龍鳳證券投資信託基金-R類型",
-   "company": "滙豐證券投資信託股份有限公司",
-   "tisaType": "好好退休",
-   "fundType": "股票型",
-   "msCategory": "台灣大型股票",
-   "region": "台灣",
-   "inception": "2021/09/23",
-   "risk": 4,
-   "morningstar": 3,
-   "currency": "TWD",
-   "nav": 253.75,
-   "navDate": "2026/12/02",
-   "change": -2.75,
-   "aum": 5854314875.0,
-   "sharpe": 1.26,
-   "stdev1y": 56.67,
-   "ret": {
-    "quarter": 10.25,
-    "half": -2.89,
-    "one": 79.03,
-    "two": 137.87,
-    "three": 215.9,
-    "five": 224.27,
-    "beginning": 13.0
-   },
-   "ytd": 67.30007,
-   "rsp": {
-    "one": 26.84,
-    "two": 81.96,
-    "three": 107.57,
-    "five": 160.09
-   },
-   "fee": "0.80%",
-   "portfolio": {
-    "assets": [
-     [
-      "股票",
-      97.16
-     ],
-     [
-      "現金",
-      2.21
-     ],
-     [
-      "其他",
-      0.63
-     ]
-    ],
-    "date": "2026/09/30",
-    "countries": [
-     [
-      "台灣",
-      96.6
-     ],
-     [
-      "美國",
-      3.4
-     ]
-    ],
-    "sectors": [
-     [
-      "科技",
-      95.09
-     ],
-     [
-      "基礎原物料",
-      2.09
-     ],
-     [
-      "工業",
-      1.53
-     ],
-     [
-      "金融服務",
-      1.28
-     ]
-    ],
-    "top10": [
-     [
-      "欣興",
-      9.05
-     ],
-     [
-      "台積電",
-      8.0
-     ],
-     [
-      "奇鋐",
-      6.84
-     ],
-     [
-      "日月光投控",
-      6.19
-     ],
-     [
-      "健策",
-      6.15
-     ],
-     [
-      "聯發科",
-      6.01
-     ],
-     [
-      "台達電",
-      5.3
-     ],
-     [
-      "台光電",
-      5.28
-     ],
-     [
-      "金像電",
-      4.97
-     ],
-     [
-      "南亞科",
-      4.87
-     ]
-    ]
-   },
-   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/HSB045",
-   "group": "台股主動型",
-   "tags": [
-    "科技 95%"
-   ],
-   "notes": [],
-   "etfs": [
-    {
-     "code": "00981A",
-     "name": "主動統一台股增長",
-     "market": "TW",
-     "match": "close",
-     "note": "主動式 ETF",
-     "overlap": 79
-    },
-    {
-     "code": "00991A",
-     "name": "主動復華未來50",
-     "market": "TW",
-     "match": "close",
-     "note": "主動式 ETF",
-     "overlap": 72
-    },
-    {
-     "code": "00935",
-     "name": "野村臺灣新科技50",
-     "market": "TW",
-     "match": "partial",
-     "note": "被動指數 ETF",
-     "overlap": 57
-    }
-   ],
-   "mix": {
-    "stock": 97.2,
-    "bond": 0.0,
-    "tw": 96.6,
-    "cn": 0.0,
-    "tech": 95.1
-   }
-  },
-  {
    "id": "SIN063",
    "name": "【TISA級別】永豐永豐證券投資信託基金TISA類型",
    "company": "永豐證券投資信託股份有限公司",
@@ -3166,9 +2838,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 136.93,
-   "navDate": "2026/12/02",
-   "change": -2.48,
+   "nav": 145.19,
+   "navDate": "2026/12/03",
+   "change": 6.03,
    "aum": 3457053263.0,
    "sharpe": 1.21,
    "stdev1y": 60.17,
@@ -3317,335 +2989,6 @@
    }
   },
   {
-   "id": "CSI099",
-   "name": "【好好退休】國泰小龍證券投資信託基金R",
-   "company": "國泰證券投資信託股份有限公司",
-   "tisaType": "好好退休",
-   "fundType": "股票型",
-   "msCategory": "台灣中小型股票",
-   "region": "台灣",
-   "inception": "2021/09/23",
-   "risk": 4,
-   "morningstar": 3,
-   "currency": "TWD",
-   "nav": 88.48,
-   "navDate": "2026/12/02",
-   "change": -2.93,
-   "aum": 30654720994.0,
-   "sharpe": 1.31,
-   "stdev1y": 53.37,
-   "ret": {
-    "quarter": 8.86,
-    "half": -5.81,
-    "one": 78.28,
-    "two": 160.43,
-    "three": 287.55,
-    "five": 262.53,
-    "beginning": 284.74
-   },
-   "ytd": 65.9631,
-   "rsp": {
-    "one": 24.22,
-    "two": 94.82,
-    "three": 130.55,
-    "five": 205.82
-   },
-   "fee": "1.00%",
-   "portfolio": {
-    "assets": [
-     [
-      "股票",
-      96.51
-     ],
-     [
-      "現金",
-      3.01
-     ],
-     [
-      "其他",
-      0.48
-     ]
-    ],
-    "date": "2026/09/30",
-    "countries": [
-     [
-      "台灣",
-      98.19
-     ],
-     [
-      "美國",
-      1.81
-     ]
-    ],
-    "sectors": [
-     [
-      "科技",
-      85.43
-     ],
-     [
-      "工業",
-      6.14
-     ],
-     [
-      "周期性消費",
-      4.26
-     ],
-     [
-      "基礎原物料",
-      3.33
-     ],
-     [
-      "能源",
-      0.83
-     ]
-    ],
-    "top10": [
-     [
-      "欣興",
-      9.15
-     ],
-     [
-      "創意",
-      7.29
-     ],
-     [
-      "環球晶",
-      6.94
-     ],
-     [
-      "聯發科",
-      6.46
-     ],
-     [
-      "台積電",
-      5.37
-     ],
-     [
-      "旺矽",
-      5.16
-     ],
-     [
-      "奇鋐",
-      4.37
-     ],
-     [
-      "台光電",
-      4.32
-     ],
-     [
-      "川湖",
-      4.11
-     ],
-     [
-      "致茂",
-      3.3
-     ]
-    ]
-   },
-   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/CSI099",
-   "group": "台股主動型",
-   "tags": [
-    "科技 85%",
-    "晨星：中小型"
-   ],
-   "notes": [],
-   "etfs": [
-    {
-     "code": "00994A",
-     "name": "主動第一金台股優",
-     "market": "TW",
-     "match": "partial",
-     "note": "主動式 ETF",
-     "overlap": 66
-    },
-    {
-     "code": "00400A",
-     "name": "主動國泰動能高息",
-     "market": "TW",
-     "match": "partial",
-     "note": "主動式 ETF",
-     "overlap": 65
-    },
-    {
-     "code": "00881",
-     "name": "國泰台灣科技龍頭",
-     "market": "TW",
-     "match": "partial",
-     "note": "被動指數 ETF",
-     "overlap": 44
-    }
-   ],
-   "mix": {
-    "stock": 96.5,
-    "bond": 0.0,
-    "tw": 98.2,
-    "cn": 0.0,
-    "tech": 85.4
-   }
-  },
-  {
-   "id": "SIN040",
-   "name": "【好好退休】永豐永豐證券投資信託基金R類型",
-   "company": "永豐證券投資信託股份有限公司",
-   "tisaType": "好好退休",
-   "fundType": "股票型",
-   "msCategory": "台灣中小型股票",
-   "region": "台灣",
-   "inception": "2021/09/23",
-   "risk": 4,
-   "morningstar": 3,
-   "currency": "TWD",
-   "nav": 139.88,
-   "navDate": "2026/12/02",
-   "change": -2.49,
-   "aum": 3457053263.0,
-   "sharpe": 1.21,
-   "stdev1y": 60.16,
-   "ret": {
-    "quarter": 12.88,
-    "half": -8.29,
-    "one": 77.66,
-    "two": 167.21,
-    "three": 241.32,
-    "five": 219.27,
-    "beginning": 226.15
-   },
-   "ytd": 62.78359,
-   "rsp": {
-    "one": 23.27,
-    "two": 93.36,
-    "three": 125.21,
-    "five": 184.55
-   },
-   "fee": "0.95%",
-   "portfolio": {
-    "assets": [
-     [
-      "股票",
-      94.43
-     ],
-     [
-      "現金",
-      4.95
-     ],
-     [
-      "其他",
-      0.62
-     ]
-    ],
-    "date": "2026/09/30",
-    "countries": [
-     [
-      "台灣",
-      96.29
-     ],
-     [
-      "美國",
-      3.71
-     ]
-    ],
-    "sectors": [
-     [
-      "科技",
-      73.62
-     ],
-     [
-      "工業",
-      13.37
-     ],
-     [
-      "周期性消費",
-      6.89
-     ],
-     [
-      "基礎原物料",
-      6.13
-     ]
-    ],
-    "top10": [
-     [
-      "台積電",
-      6.69
-     ],
-     [
-      "川湖",
-      6.5
-     ],
-     [
-      "台光電",
-      5.99
-     ],
-     [
-      "信驊",
-      5.56
-     ],
-     [
-      "高力",
-      5.19
-     ],
-     [
-      "聯亞",
-      5.09
-     ],
-     [
-      "奇鋐",
-      4.63
-     ],
-     [
-      "健策",
-      4.58
-     ],
-     [
-      "旺矽",
-      4.15
-     ],
-     [
-      "台達電",
-      4.08
-     ]
-    ]
-   },
-   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/SIN040",
-   "group": "台股主動型",
-   "tags": [
-    "晨星：中小型"
-   ],
-   "notes": [],
-   "etfs": [
-    {
-     "code": "00994A",
-     "name": "主動第一金台股優",
-     "market": "TW",
-     "match": "partial",
-     "note": "主動式 ETF",
-     "overlap": 69
-    },
-    {
-     "code": "00995A",
-     "name": "主動中信台灣卓越",
-     "market": "TW",
-     "match": "partial",
-     "note": "主動式 ETF",
-     "overlap": 65
-    },
-    {
-     "code": "00881",
-     "name": "國泰台灣科技龍頭",
-     "market": "TW",
-     "match": "diy",
-     "note": "被動指數 ETF",
-     "overlap": 37
-    }
-   ],
-   "mix": {
-    "stock": 94.4,
-    "bond": 0.0,
-    "tw": 96.3,
-    "cn": 0.0,
-    "tech": 73.6
-   }
-  },
-  {
    "id": "REL019",
    "name": "【TISA級別】台中銀大發基金TISA(累積型-新台幣)",
    "company": "台中銀證券投資信託股份有限公司",
@@ -3657,9 +3000,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 16.49,
-   "navDate": "2026/12/02",
-   "change": -1.96,
+   "nav": 17.29,
+   "navDate": "2026/12/03",
+   "change": 4.85,
    "aum": 2381931485.0,
    "sharpe": 1.3,
    "stdev1y": 51.3,
@@ -3812,9 +3155,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 16.01,
-   "navDate": "2026/12/02",
-   "change": -1.9,
+   "nav": 16.6,
+   "navDate": "2026/12/03",
+   "change": 3.68,
    "aum": 3965842516.0,
    "sharpe": 1.56,
    "stdev1y": 40.23,
@@ -3969,9 +3312,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 20.58,
-   "navDate": "2026/12/02",
-   "change": -1.67,
+   "nav": 21.71,
+   "navDate": "2026/12/03",
+   "change": 5.49,
    "aum": 22120836115.0,
    "sharpe": 1.35,
    "stdev1y": 46.51,
@@ -4143,9 +3486,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 59.84,
-   "navDate": "2026/12/02",
-   "change": -0.3,
+   "nav": 60.74,
+   "navDate": "2026/12/03",
+   "change": 1.5,
    "aum": 96043568214.0,
    "sharpe": 1.59,
    "stdev1y": 35.19,
@@ -4280,9 +3623,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 34.49,
-   "navDate": "2026/12/02",
-   "change": -1.32,
+   "nav": 35.18,
+   "navDate": "2026/12/03",
+   "change": 2.0,
    "aum": 8001289447.0,
    "sharpe": 1.8,
    "stdev1y": 29.59,
@@ -4404,9 +3747,9 @@
    "risk": 4,
    "morningstar": 4,
    "currency": "TWD",
-   "nav": 122.024,
-   "navDate": "2026/12/02",
-   "change": -0.7,
+   "nav": 124.381,
+   "navDate": "2026/12/03",
+   "change": 1.93,
    "aum": 20444868906.0,
    "sharpe": 1.61,
    "stdev1y": 33.46,
@@ -4588,9 +3931,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 15.18,
-   "navDate": "2026/12/02",
-   "change": -1.04,
+   "nav": 15.67,
+   "navDate": "2026/12/03",
+   "change": 3.23,
    "aum": 3715979957.0,
    "sharpe": 1.57,
    "stdev1y": 33.89,
@@ -4758,9 +4101,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 17.36,
-   "navDate": "2026/12/02",
-   "change": -1.08,
+   "nav": 17.93,
+   "navDate": "2026/12/03",
+   "change": 3.28,
    "aum": 3715979957.0,
    "sharpe": 1.55,
    "stdev1y": 34.04,
@@ -4928,9 +4271,9 @@
    "risk": 3,
    "morningstar": 4,
    "currency": "TWD",
-   "nav": 17.57,
-   "navDate": "2026/12/02",
-   "change": -2.44,
+   "nav": 18.4,
+   "navDate": "2026/12/03",
+   "change": 4.72,
    "aum": 625932077.0,
    "sharpe": 1.2,
    "stdev1y": 47.58,
@@ -5066,8 +4409,8 @@
    }
   },
   {
-   "id": "Pru059",
-   "name": "【好好退休】玉山新世紀證券投資信託基金—R級別",
+   "id": "Pru057",
+   "name": "【好好退休】玉山金滿意證券投資信託基金—R級別",
    "company": "玉山證券投資信託股份有限公司",
    "tisaType": "好好退休",
    "fundType": "股票型",
@@ -5075,134 +4418,136 @@
    "region": "台灣",
    "inception": "2021/09/23",
    "risk": 4,
-   "morningstar": 1,
+   "morningstar": 4,
    "currency": "TWD",
-   "nav": 16.01,
-   "navDate": "2026/12/02",
-   "change": -2.62,
-   "aum": 1346220142.0,
-   "sharpe": 1.04,
-   "stdev1y": 43.49,
+   "nav": 33.72,
+   "navDate": "2026/12/03",
+   "change": 5.77,
+   "aum": 22131070592.0,
+   "sharpe": 1.01,
+   "stdev1y": 58.72,
    "ret": {
-    "quarter": 10.39,
-    "half": 2.69,
-    "one": 45.41,
-    "two": 58.21,
-    "three": 106.86,
-    "five": 95.61,
-    "beginning": 87.0
+    "quarter": -24.61,
+    "half": -21.69,
+    "one": 57.68,
+    "two": 135.99,
+    "three": 194.16,
+    "five": 200.85,
+    "beginning": 217.4
    },
-   "ytd": 40.17991,
+   "ytd": 52.08433,
    "rsp": {
-    "one": 15.61,
-    "two": 41.31,
-    "three": 51.19,
-    "five": 72.54
+    "one": 31.38,
+    "two": 100.83,
+    "three": 136.55,
+    "five": 209.08
    },
    "fee": "0.99%",
    "portfolio": {
     "assets": [
      [
       "股票",
-      90.9
+      96.78
      ],
      [
       "現金",
-      8.49
+      3.15
      ],
      [
       "其他",
-      0.61
+      0.07
      ]
     ],
     "date": "2026/09/30",
     "countries": [
      [
       "台灣",
-      98.52
+      96.97
      ],
      [
       "美國",
-      1.48
+      2.95
+     ],
+     [
+      "中國",
+      0.08
      ]
     ],
     "sectors": [
      [
       "科技",
-      73.59
+      89.94
+     ],
+     [
+      "周期性消費",
+      5.85
      ],
      [
       "工業",
-      9.87
-     ],
-     [
-      "基礎原物料",
-      9.33
+      4.06
      ],
      [
       "金融服務",
-      6.24
-     ],
-     [
-      "能源",
-      0.97
+      0.16
      ]
     ],
     "top10": [
      [
+      "健策",
+      9.4
+     ],
+     [
       "台積電",
-      9.39
+      8.76
      ],
      [
-      "南亞",
-      8.48
+      "奇鋐",
+      7.19
      ],
      [
-      "金像電",
-      6.4
+      "台光電",
+      6.82
      ],
      [
-      "汎銓",
-      6.3
+      "川湖",
+      5.48
      ],
      [
       "台達電",
-      5.65
+      4.48
      ],
      [
-      "南電",
-      5.16
+      "穎崴",
+      4.45
      ],
      [
-      "台勝科",
-      4.69
+      "聯亞",
+      4.36
      ],
      [
-      "高力",
+      "台燿",
       4.26
      ],
      [
-      "聯發科",
-      3.92
-     ],
-     [
-      "環球晶",
-      3.71
+      "欣興",
+      4.08
      ]
     ]
    },
-   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/Pru059",
+   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/Pru057",
    "group": "台股主動型",
-   "tags": [],
+   "tags": [
+    "科技 90%"
+   ],
    "notes": [],
    "etfs": [
     {
-     "code": "00407A",
-     "name": "主動凱基台灣",
+     "code": "00987A",
+     "name": "主動台新優勢成長",
      "market": "TW",
      "match": "partial",
      "note": "主動式 ETF",
-     "overlap": 43
+     "overlap": 70
     },
     {
      "code": "00981A",
@@ -5210,194 +4555,514 @@
      "market": "TW",
      "match": "partial",
      "note": "主動式 ETF",
-     "overlap": 42
+     "overlap": 68
     },
     {
-     "code": "00935",
-     "name": "野村臺灣新科技50",
+     "code": "00881",
+     "name": "國泰台灣科技龍頭",
      "market": "TW",
-     "match": "diy",
+     "match": "partial",
      "note": "被動指數 ETF",
-     "overlap": 35
+     "overlap": 40
     }
    ],
    "mix": {
-    "stock": 90.9,
+    "stock": 96.8,
     "bond": 0.0,
-    "tw": 98.5,
-    "cn": 0.0,
-    "tech": 73.6
+    "tw": 97.0,
+    "cn": 0.1,
+    "tech": 89.9
    }
   },
   {
-   "id": "Pru056",
-   "name": "【好好退休】玉山金平衡證券投資信託基金—R級別",
-   "company": "玉山證券投資信託股份有限公司",
+   "id": "HSB045",
+   "name": "【好好退休】滙豐龍鳳證券投資信託基金-R類型",
+   "company": "滙豐證券投資信託股份有限公司",
    "tisaType": "好好退休",
-   "fundType": "平衡型",
-   "msCategory": "新台幣平衡型股債混合",
+   "fundType": "股票型",
+   "msCategory": "台灣大型股票",
    "region": "台灣",
    "inception": "2021/09/23",
    "risk": 4,
-   "morningstar": 4,
+   "morningstar": 3,
    "currency": "TWD",
-   "nav": 19.63,
-   "navDate": "2026/12/02",
-   "change": -1.75,
-   "aum": 1795878983.0,
-   "sharpe": 1.3,
-   "stdev1y": 28.62,
+   "nav": 267.86,
+   "navDate": "2026/12/03",
+   "change": 5.56,
+   "aum": 5854314875.0,
+   "sharpe": 0.94,
+   "stdev1y": 59.71,
    "ret": {
-    "quarter": 6.69,
-    "half": 0.86,
-    "one": 41.12,
-    "two": 68.07,
-    "three": 118.21,
-    "five": 117.76,
-    "beginning": 112.1
+    "quarter": -20.85,
+    "half": -21.64,
+    "one": 52.64,
+    "two": 107.99,
+    "three": 147.42,
+    "five": 168.6,
+    "beginning": 13.0
    },
-   "ytd": 35.87444,
+   "ytd": 45.73167,
    "rsp": {
-    "one": 15.02,
-    "two": 41.53,
-    "three": 55.37,
-    "five": 82.73
+    "one": 26.84,
+    "two": 81.96,
+    "three": 107.57,
+    "five": 160.09
    },
-   "fee": "0.99%",
+   "fee": "0.80%",
    "portfolio": {
     "assets": [
      [
       "股票",
-      67.25
+      97.16
      ],
      [
       "現金",
-      23.71
-     ],
-     [
-      "債券",
-      8.28
+      2.21
      ],
      [
       "其他",
-      0.77
+      0.63
      ]
     ],
     "date": "2026/09/30",
     "countries": [
      [
       "台灣",
-      99.25
+      96.6
      ],
      [
       "美國",
-      0.75
+      3.4
      ]
     ],
     "sectors": [
      [
       "科技",
-      68.33
-     ],
-     [
-      "健康護理",
-      9.31
-     ],
-     [
-      "周期性消費",
-      7.19
-     ],
-     [
-      "工業",
-      6.46
-     ],
-     [
-      "金融服務",
-      5.51
+      95.09
      ],
      [
       "基礎原物料",
-      1.91
+      2.09
      ],
      [
-      "通訊服務",
-      0.98
+      "工業",
+      1.53
      ],
      [
-      "能源",
-      0.3
+      "金融服務",
+      1.28
+     ]
+    ],
+    "top10": [
+     [
+      "欣興",
+      9.05
+     ],
+     [
+      "台積電",
+      8.0
+     ],
+     [
+      "奇鋐",
+      6.84
+     ],
+     [
+      "日月光投控",
+      6.19
+     ],
+     [
+      "健策",
+      6.15
+     ],
+     [
+      "聯發科",
+      6.01
+     ],
+     [
+      "台達電",
+      5.3
+     ],
+     [
+      "台光電",
+      5.28
+     ],
+     [
+      "金像電",
+      4.97
+     ],
+     [
+      "南亞科",
+      4.87
+     ]
+    ]
+   },
+   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/HSB045",
+   "group": "台股主動型",
+   "tags": [
+    "科技 95%"
+   ],
+   "notes": [],
+   "etfs": [
+    {
+     "code": "00981A",
+     "name": "主動統一台股增長",
+     "market": "TW",
+     "match": "close",
+     "note": "主動式 ETF",
+     "overlap": 79
+    },
+    {
+     "code": "00991A",
+     "name": "主動復華未來50",
+     "market": "TW",
+     "match": "close",
+     "note": "主動式 ETF",
+     "overlap": 72
+    },
+    {
+     "code": "00935",
+     "name": "野村臺灣新科技50",
+     "market": "TW",
+     "match": "partial",
+     "note": "被動指數 ETF",
+     "overlap": 57
+    }
+   ],
+   "mix": {
+    "stock": 97.2,
+    "bond": 0.0,
+    "tw": 96.6,
+    "cn": 0.0,
+    "tech": 95.1
+   }
+  },
+  {
+   "id": "SIN040",
+   "name": "【好好退休】永豐永豐證券投資信託基金R類型",
+   "company": "永豐證券投資信託股份有限公司",
+   "tisaType": "好好退休",
+   "fundType": "股票型",
+   "msCategory": "台灣中小型股票",
+   "region": "台灣",
+   "inception": "2021/09/23",
+   "risk": 4,
+   "morningstar": 3,
+   "currency": "TWD",
+   "nav": 148.31,
+   "navDate": "2026/12/03",
+   "change": 6.03,
+   "aum": 3457053263.0,
+   "sharpe": 0.83,
+   "stdev1y": 64.34,
+   "ret": {
+    "quarter": -25.25,
+    "half": -26.77,
+    "one": 44.52,
+    "two": 123.48,
+    "three": 155.69,
+    "five": 155.64,
+    "beginning": 171.76
+   },
+   "ytd": 35.63819,
+   "rsp": {
+    "one": 23.27,
+    "two": 93.36,
+    "three": 125.21,
+    "five": 184.55
+   },
+   "fee": "0.95%",
+   "portfolio": {
+    "assets": [
+     [
+      "股票",
+      94.43
+     ],
+     [
+      "現金",
+      4.95
+     ],
+     [
+      "其他",
+      0.62
+     ]
+    ],
+    "date": "2026/09/30",
+    "countries": [
+     [
+      "台灣",
+      96.29
+     ],
+     [
+      "美國",
+      3.71
+     ]
+    ],
+    "sectors": [
+     [
+      "科技",
+      73.62
+     ],
+     [
+      "工業",
+      13.37
+     ],
+     [
+      "周期性消費",
+      6.89
+     ],
+     [
+      "基礎原物料",
+      6.13
      ]
     ],
     "top10": [
      [
       "台積電",
-      9.9
-     ],
-     [
-      "台光電",
-      4.15
-     ],
-     [
-      "視陽",
-      3.81
-     ],
-     [
-      "欣興",
-      3.7
-     ],
-     [
-      "健策",
-      3.57
-     ],
-     [
-      "聯發科",
-      3.36
+      6.69
      ],
      [
       "川湖",
-      3.17
+      6.5
      ],
      [
-      "P12南山1A",
-      2.85
+      "台光電",
+      5.99
      ],
      [
-      "P12富壽1A",
-      2.84
+      "信驊",
+      5.56
+     ],
+     [
+      "高力",
+      5.19
      ],
      [
       "聯亞",
-      2.79
+      5.09
+     ],
+     [
+      "奇鋐",
+      4.63
+     ],
+     [
+      "健策",
+      4.58
+     ],
+     [
+      "旺矽",
+      4.15
+     ],
+     [
+      "台達電",
+      4.08
      ]
     ]
    },
-   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/Pru056",
-   "group": "台股平衡",
-   "tags": [],
+   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/SIN040",
+   "group": "台股主動型",
+   "tags": [
+    "晨星：中小型"
+   ],
    "notes": [],
    "etfs": [
     {
-     "code": "00991A",
-     "name": "主動復華未來50",
+     "code": "00994A",
+     "name": "主動第一金台股優",
      "market": "TW",
-     "match": "diy",
-     "note": "股票部位參考",
-     "overlap": 76
+     "match": "partial",
+     "note": "主動式 ETF",
+     "overlap": 69
     },
     {
-     "code": "00720B",
-     "name": "元大投資級公司債",
+     "code": "00995A",
+     "name": "主動中信台灣卓越",
+     "market": "TW",
+     "match": "partial",
+     "note": "主動式 ETF",
+     "overlap": 65
+    },
+    {
+     "code": "00881",
+     "name": "國泰台灣科技龍頭",
      "market": "TW",
      "match": "diy",
-     "note": "債券部位參考；本基金股票約 67%"
+     "note": "被動指數 ETF",
+     "overlap": 37
     }
    ],
    "mix": {
-    "stock": 67.2,
-    "bond": 8.3,
-    "tw": 99.2,
+    "stock": 94.4,
+    "bond": 0.0,
+    "tw": 96.3,
     "cn": 0.0,
-    "tech": 68.3
+    "tech": 73.6
+   }
+  },
+  {
+   "id": "CSI099",
+   "name": "【好好退休】國泰小龍證券投資信託基金R",
+   "company": "國泰證券投資信託股份有限公司",
+   "tisaType": "好好退休",
+   "fundType": "股票型",
+   "msCategory": "台灣中小型股票",
+   "region": "台灣",
+   "inception": "2021/09/23",
+   "risk": 4,
+   "morningstar": 3,
+   "currency": "TWD",
+   "nav": 93.49,
+   "navDate": "2026/12/03",
+   "change": 5.66,
+   "aum": 30654720994.0,
+   "sharpe": 0.81,
+   "stdev1y": 58.57,
+   "ret": {
+    "quarter": -24.68,
+    "half": -30.14,
+    "one": 40.16,
+    "two": 112.18,
+    "three": 184.55,
+    "five": 175.44,
+    "beginning": 215.08
+   },
+   "ytd": 35.91307,
+   "rsp": {
+    "one": 24.22,
+    "two": 94.82,
+    "three": 130.55,
+    "five": 205.82
+   },
+   "fee": "1.00%",
+   "portfolio": {
+    "assets": [
+     [
+      "股票",
+      96.51
+     ],
+     [
+      "現金",
+      3.01
+     ],
+     [
+      "其他",
+      0.48
+     ]
+    ],
+    "date": "2026/09/30",
+    "countries": [
+     [
+      "台灣",
+      98.19
+     ],
+     [
+      "美國",
+      1.81
+     ]
+    ],
+    "sectors": [
+     [
+      "科技",
+      85.43
+     ],
+     [
+      "工業",
+      6.14
+     ],
+     [
+      "周期性消費",
+      4.26
+     ],
+     [
+      "基礎原物料",
+      3.33
+     ],
+     [
+      "能源",
+      0.83
+     ]
+    ],
+    "top10": [
+     [
+      "欣興",
+      9.15
+     ],
+     [
+      "創意",
+      7.29
+     ],
+     [
+      "環球晶",
+      6.94
+     ],
+     [
+      "聯發科",
+      6.46
+     ],
+     [
+      "台積電",
+      5.37
+     ],
+     [
+      "旺矽",
+      5.16
+     ],
+     [
+      "奇鋐",
+      4.37
+     ],
+     [
+      "台光電",
+      4.32
+     ],
+     [
+      "川湖",
+      4.11
+     ],
+     [
+      "致茂",
+      3.3
+     ]
+    ]
+   },
+   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/CSI099",
+   "group": "台股主動型",
+   "tags": [
+    "科技 85%",
+    "晨星：中小型"
+   ],
+   "notes": [],
+   "etfs": [
+    {
+     "code": "00994A",
+     "name": "主動第一金台股優",
+     "market": "TW",
+     "match": "partial",
+     "note": "主動式 ETF",
+     "overlap": 66
+    },
+    {
+     "code": "00400A",
+     "name": "主動國泰動能高息",
+     "market": "TW",
+     "match": "partial",
+     "note": "主動式 ETF",
+     "overlap": 65
+    },
+    {
+     "code": "00881",
+     "name": "國泰台灣科技龍頭",
+     "market": "TW",
+     "match": "partial",
+     "note": "被動指數 ETF",
+     "overlap": 44
+    }
+   ],
+   "mix": {
+    "stock": 96.5,
+    "bond": 0.0,
+    "tw": 98.2,
+    "cn": 0.0,
+    "tech": 85.4
    }
   },
   {
@@ -5412,9 +5077,9 @@
    "risk": 3,
    "morningstar": 4,
    "currency": "TWD",
-   "nav": 22.66,
-   "navDate": "2026/12/01",
-   "change": 1.48,
+   "nav": 22.63,
+   "navDate": "2026/12/02",
+   "change": -0.13,
    "aum": 4690473196.49,
    "sharpe": 1.87,
    "stdev1y": 16.33,
@@ -5605,224 +5270,338 @@
    }
   },
   {
-   "id": "CSI093",
-   "name": "【好享退-國泰2049】國泰泰享退系列2049目標日期組合基金P",
-   "company": "國泰證券投資信託股份有限公司",
-   "tisaType": "好享退",
+   "id": "Pru056",
+   "name": "【好好退休】玉山金平衡證券投資信託基金—R級別",
+   "company": "玉山證券投資信託股份有限公司",
+   "tisaType": "好好退休",
    "fundType": "平衡型",
-   "msCategory": "目標期限 2046+",
-   "region": "全球",
-   "inception": "2019/07/25",
+   "msCategory": "新台幣平衡型股債混合",
+   "region": "台灣",
+   "inception": "2021/09/23",
    "risk": 4,
    "morningstar": 4,
    "currency": "TWD",
-   "nav": 25.1584,
-   "navDate": "2026/12/01",
-   "change": 1.03,
-   "aum": 7668241854.45,
-   "sharpe": 1.06,
-   "stdev1y": 21.43,
+   "nav": 20.36,
+   "navDate": "2026/12/03",
+   "change": 3.72,
+   "aum": 1795878983.0,
+   "sharpe": 0.91,
+   "stdev1y": 30.82,
    "ret": {
-    "quarter": -1.08,
-    "half": 3.2,
-    "one": 24.21,
-    "two": 42.18,
-    "three": 85.78,
-    "five": 80.15,
-    "beginning": 159.23
+    "quarter": -12.83,
+    "half": -10.99,
+    "one": 28.4,
+    "two": 55.15,
+    "three": 87.1,
+    "five": 93.05,
+    "beginning": 94.4
    },
-   "ytd": 21.26007,
+   "ytd": 24.53555,
    "rsp": {
-    "one": 7.67,
-    "two": 24.26,
-    "three": 35.36,
-    "five": 58.45
+    "one": 15.02,
+    "two": 41.53,
+    "three": 55.37,
+    "five": 82.73
    },
-   "fee": "0.45%",
+   "fee": "0.99%",
    "portfolio": {
     "assets": [
      [
       "股票",
-      89.6
-     ],
-     [
-      "債券",
-      9.9
-     ],
-     [
-      "可換股債券",
-      2.7
-     ],
-     [
-      "優先股",
-      0.03
+      67.25
      ],
      [
       "現金",
-      -0.83
+      23.71
+     ],
+     [
+      "債券",
+      8.28
      ],
      [
       "其他",
-      -1.4
+      0.77
      ]
     ],
     "date": "2026/09/30",
     "countries": [
      [
-      "美國",
-      50.99
-     ],
-     [
       "台灣",
-      23.14
+      99.25
      ],
      [
-      "日本",
-      6.49
-     ],
-     [
-      "韓國",
-      4.13
-     ],
-     [
-      "中國",
-      3.11
-     ],
-     [
-      "英國",
-      1.35
-     ],
-     [
-      "印度",
-      1.0
-     ],
-     [
-      "德國",
-      0.91
-     ],
-     [
-      "澳大利亞",
-      0.79
-     ],
-     [
-      "荷蘭",
-      0.61
+      "美國",
+      0.75
      ]
     ],
     "sectors": [
      [
       "科技",
-      57.37
-     ],
-     [
-      "金融服務",
-      10.61
-     ],
-     [
-      "周期性消費",
-      6.32
-     ],
-     [
-      "工業",
-      6.22
-     ],
-     [
-      "通訊服務",
-      5.73
+      68.33
      ],
      [
       "健康護理",
-      5.0
+      9.31
      ],
      [
-      "防禦性消費",
-      2.64
+      "周期性消費",
+      7.19
+     ],
+     [
+      "工業",
+      6.46
+     ],
+     [
+      "金融服務",
+      5.51
      ],
      [
       "基礎原物料",
-      2.1
+      1.91
+     ],
+     [
+      "通訊服務",
+      0.98
      ],
      [
       "能源",
-      2.04
-     ],
-     [
-      "公用事業",
-      1.13
+      0.3
      ]
     ],
     "top10": [
      [
-      "VANGUARD S&P 500",
-      19.17
+      "台積電",
+      9.9
      ],
      [
-      "元大台灣卓越50基金",
-      9.01
+      "台光電",
+      4.15
      ],
      [
-      "富邦台灣釆吉50基金",
-      6.75
+      "視陽",
+      3.81
      ],
      [
-      "復華華人世紀基金",
-      5.72
+      "欣興",
+      3.7
      ],
      [
-      "ISHARES MSCI ACW",
-      5.35
+      "健策",
+      3.57
      ],
      [
-      "摩根基金 - 環球新興市場機會基金 - JPM環球新興市場機會(美元) - I股(累計)",
-      4.73
+      "聯發科",
+      3.36
      ],
      [
-      "VANG FTSE AL $A",
-      4.38
+      "川湖",
+      3.17
      ],
      [
-      "PIMCO美國股票增益基金-機構H級類別(累積股份)",
-      4.36
+      "P12南山1A",
+      2.85
      ],
      [
-      "ISHARES-C S&P500",
-      4.34
+      "P12富壽1A",
+      2.84
      ],
      [
-      "WISDOMTREE JPN H",
-      3.96
+      "聯亞",
+      2.79
      ]
     ]
    },
-   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/CSI093",
-   "group": "目標日期",
-   "tags": [
-    "組合基金",
-    "中國曝險 3%"
-   ],
+   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/Pru056",
+   "group": "台股平衡",
+   "tags": [],
    "notes": [],
    "etfs": [
     {
-     "code": "AOA",
-     "name": "iShares 積極配置 80/20",
-     "market": "US",
+     "code": "00991A",
+     "name": "主動復華未來50",
+     "market": "TW",
      "match": "diy",
-     "note": "目標 2049 年，目前股票約 91%；台灣沒有目標日期 ETF，越接近目標年越該往債券多的那檔移"
+     "note": "股票部位參考",
+     "overlap": 76
     },
     {
-     "code": "AOR",
-     "name": "iShares 成長配置 60/40",
-     "market": "US",
+     "code": "00720B",
+     "name": "元大投資級公司債",
+     "market": "TW",
      "match": "diy",
-     "note": ""
+     "note": "債券部位參考；本基金股票約 67%"
     }
    ],
    "mix": {
-    "stock": 89.6,
-    "bond": 12.6,
-    "tw": 23.1,
-    "cn": 3.1,
-    "tech": 57.4
+    "stock": 67.2,
+    "bond": 8.3,
+    "tw": 99.2,
+    "cn": 0.0,
+    "tech": 68.3
+   }
+  },
+  {
+   "id": "Pru059",
+   "name": "【好好退休】玉山新世紀證券投資信託基金—R級別",
+   "company": "玉山證券投資信託股份有限公司",
+   "tisaType": "好好退休",
+   "fundType": "股票型",
+   "msCategory": "台灣大型股票",
+   "region": "台灣",
+   "inception": "2021/09/23",
+   "risk": 4,
+   "morningstar": 1,
+   "currency": "TWD",
+   "nav": 16.82,
+   "navDate": "2026/12/03",
+   "change": 5.06,
+   "aum": 1346220142.0,
+   "sharpe": 0.65,
+   "stdev1y": 47.1,
+   "ret": {
+    "quarter": -19.69,
+    "half": -19.61,
+    "one": 24.17,
+    "two": 38.79,
+    "three": 61.59,
+    "five": 65.09,
+    "beginning": 60.3
+   },
+   "ytd": 20.16492,
+   "rsp": {
+    "one": 15.61,
+    "two": 41.31,
+    "three": 51.19,
+    "five": 72.54
+   },
+   "fee": "0.99%",
+   "portfolio": {
+    "assets": [
+     [
+      "股票",
+      90.9
+     ],
+     [
+      "現金",
+      8.49
+     ],
+     [
+      "其他",
+      0.61
+     ]
+    ],
+    "date": "2026/09/30",
+    "countries": [
+     [
+      "台灣",
+      98.52
+     ],
+     [
+      "美國",
+      1.48
+     ]
+    ],
+    "sectors": [
+     [
+      "科技",
+      73.59
+     ],
+     [
+      "工業",
+      9.87
+     ],
+     [
+      "基礎原物料",
+      9.33
+     ],
+     [
+      "金融服務",
+      6.24
+     ],
+     [
+      "能源",
+      0.97
+     ]
+    ],
+    "top10": [
+     [
+      "台積電",
+      9.39
+     ],
+     [
+      "南亞",
+      8.48
+     ],
+     [
+      "金像電",
+      6.4
+     ],
+     [
+      "汎銓",
+      6.3
+     ],
+     [
+      "台達電",
+      5.65
+     ],
+     [
+      "南電",
+      5.16
+     ],
+     [
+      "台勝科",
+      4.69
+     ],
+     [
+      "高力",
+      4.26
+     ],
+     [
+      "聯發科",
+      3.92
+     ],
+     [
+      "環球晶",
+      3.71
+     ]
+    ]
+   },
+   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/Pru059",
+   "group": "台股主動型",
+   "tags": [],
+   "notes": [],
+   "etfs": [
+    {
+     "code": "00407A",
+     "name": "主動凱基台灣",
+     "market": "TW",
+     "match": "partial",
+     "note": "主動式 ETF",
+     "overlap": 43
+    },
+    {
+     "code": "00981A",
+     "name": "主動統一台股增長",
+     "market": "TW",
+     "match": "partial",
+     "note": "主動式 ETF",
+     "overlap": 42
+    },
+    {
+     "code": "00935",
+     "name": "野村臺灣新科技50",
+     "market": "TW",
+     "match": "diy",
+     "note": "被動指數 ETF",
+     "overlap": 35
+    }
+   ],
+   "mix": {
+    "stock": 90.9,
+    "bond": 0.0,
+    "tw": 98.5,
+    "cn": 0.0,
+    "tech": 73.6
    }
   },
   {
@@ -5837,9 +5616,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 24.2059,
-   "navDate": "2026/12/01",
-   "change": 1.03,
+   "nav": 24.1986,
+   "navDate": "2026/12/02",
+   "change": -0.03,
    "aum": 7668241854.45,
    "sharpe": 1.04,
    "stdev1y": 21.55,
@@ -6047,447 +5826,6 @@
    }
   },
   {
-   "id": "CSI105",
-   "name": "【好好退休】國泰泰享退系列２０４９目標日期組合證券投資信託基金R",
-   "company": "國泰證券投資信託股份有限公司",
-   "tisaType": "好好退休",
-   "fundType": "平衡型",
-   "msCategory": "目標期限 2046+",
-   "region": "全球",
-   "inception": "2021/09/23",
-   "risk": 4,
-   "morningstar": 3,
-   "currency": "TWD",
-   "nav": 24.2999,
-   "navDate": "2026/12/01",
-   "change": 1.03,
-   "aum": 7668241854.45,
-   "sharpe": 1.04,
-   "stdev1y": 21.42,
-   "ret": {
-    "quarter": -1.16,
-    "half": 3.01,
-    "one": 23.76,
-    "two": 41.17,
-    "three": 83.78,
-    "five": 77.33,
-    "beginning": 79.31
-   },
-   "ytd": 20.9019,
-   "rsp": {
-    "one": 7.45,
-    "two": 23.77,
-    "three": 34.55,
-    "five": 56.87
-   },
-   "fee": "0.81%",
-   "portfolio": {
-    "assets": [
-     [
-      "股票",
-      89.6
-     ],
-     [
-      "債券",
-      9.9
-     ],
-     [
-      "可換股債券",
-      2.7
-     ],
-     [
-      "優先股",
-      0.03
-     ],
-     [
-      "現金",
-      -0.83
-     ],
-     [
-      "其他",
-      -1.4
-     ]
-    ],
-    "date": "2026/09/30",
-    "countries": [
-     [
-      "美國",
-      50.99
-     ],
-     [
-      "台灣",
-      23.14
-     ],
-     [
-      "日本",
-      6.49
-     ],
-     [
-      "韓國",
-      4.13
-     ],
-     [
-      "中國",
-      3.11
-     ],
-     [
-      "英國",
-      1.35
-     ],
-     [
-      "印度",
-      1.0
-     ],
-     [
-      "德國",
-      0.91
-     ],
-     [
-      "澳大利亞",
-      0.79
-     ],
-     [
-      "荷蘭",
-      0.61
-     ]
-    ],
-    "sectors": [
-     [
-      "科技",
-      57.37
-     ],
-     [
-      "金融服務",
-      10.61
-     ],
-     [
-      "周期性消費",
-      6.32
-     ],
-     [
-      "工業",
-      6.22
-     ],
-     [
-      "通訊服務",
-      5.73
-     ],
-     [
-      "健康護理",
-      5.0
-     ],
-     [
-      "防禦性消費",
-      2.64
-     ],
-     [
-      "基礎原物料",
-      2.1
-     ],
-     [
-      "能源",
-      2.04
-     ],
-     [
-      "公用事業",
-      1.13
-     ]
-    ],
-    "top10": [
-     [
-      "VANGUARD S&P 500",
-      19.17
-     ],
-     [
-      "元大台灣卓越50基金",
-      9.01
-     ],
-     [
-      "富邦台灣釆吉50基金",
-      6.75
-     ],
-     [
-      "復華華人世紀基金",
-      5.72
-     ],
-     [
-      "ISHARES MSCI ACW",
-      5.35
-     ],
-     [
-      "摩根基金 - 環球新興市場機會基金 - JPM環球新興市場機會(美元) - I股(累計)",
-      4.73
-     ],
-     [
-      "VANG FTSE AL $A",
-      4.38
-     ],
-     [
-      "PIMCO美國股票增益基金-機構H級類別(累積股份)",
-      4.36
-     ],
-     [
-      "ISHARES-C S&P500",
-      4.34
-     ],
-     [
-      "WISDOMTREE JPN H",
-      3.96
-     ]
-    ]
-   },
-   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/CSI105",
-   "group": "目標日期",
-   "tags": [
-    "組合基金",
-    "中國曝險 3%"
-   ],
-   "notes": [],
-   "etfs": [
-    {
-     "code": "AOA",
-     "name": "iShares 積極配置 80/20",
-     "market": "US",
-     "match": "diy",
-     "note": "目標 2049 年，目前股票約 91%；台灣沒有目標日期 ETF，越接近目標年越該往債券多的那檔移"
-    },
-    {
-     "code": "AOR",
-     "name": "iShares 成長配置 60/40",
-     "market": "US",
-     "match": "diy",
-     "note": ""
-    }
-   ],
-   "mix": {
-    "stock": 89.6,
-    "bond": 12.6,
-    "tw": 23.1,
-    "cn": 3.1,
-    "tech": 57.4
-   }
-  },
-  {
-   "id": "ALI064",
-   "name": "【好享退-安聯積極型】安聯四季成長組合基金-P類型-新臺幣",
-   "company": "安聯證券投資信託股份有限公司",
-   "tisaType": "好享退",
-   "fundType": "股票型",
-   "msCategory": "新台幣進取型股債混合",
-   "region": "全球",
-   "inception": "2019/07/31",
-   "risk": 4,
-   "morningstar": 4,
-   "currency": "TWD",
-   "nav": 22.58,
-   "navDate": "2026/12/01",
-   "change": 0.94,
-   "aum": 18260088453.96,
-   "sharpe": 1.37,
-   "stdev1y": 14.29,
-   "ret": {
-    "quarter": 0.69,
-    "half": 4.91,
-    "one": 21.82,
-    "two": 38.24,
-    "three": 77.85,
-    "five": 76.36,
-    "beginning": 136.35
-   },
-   "ytd": 17.87342,
-   "rsp": {
-    "one": 8.18,
-    "two": 21.77,
-    "three": 32.16,
-    "five": 53.88
-   },
-   "fee": "0.50%",
-   "portfolio": {
-    "assets": [
-     [
-      "股票",
-      78.22
-     ],
-     [
-      "債券",
-      12.63
-     ],
-     [
-      "現金",
-      4.51
-     ],
-     [
-      "可換股債券",
-      4.17
-     ],
-     [
-      "其他",
-      0.4
-     ],
-     [
-      "優先股",
-      0.07
-     ]
-    ],
-    "date": "2026/09/30",
-    "countries": [
-     [
-      "美國",
-      60.43
-     ],
-     [
-      "台灣",
-      14.58
-     ],
-     [
-      "中國",
-      2.81
-     ],
-     [
-      "貝里斯",
-      2.3
-     ],
-     [
-      "日本",
-      1.95
-     ],
-     [
-      "英國",
-      1.34
-     ],
-     [
-      "墨西哥",
-      1.28
-     ],
-     [
-      "哥倫比亞",
-      0.97
-     ],
-     [
-      "波蘭",
-      0.88
-     ],
-     [
-      "捷克",
-      0.88
-     ]
-    ],
-    "sectors": [
-     [
-      "科技",
-      51.29
-     ],
-     [
-      "金融服務",
-      7.78
-     ],
-     [
-      "周期性消費",
-      7.52
-     ],
-     [
-      "通訊服務",
-      7.39
-     ],
-     [
-      "工業",
-      6.77
-     ],
-     [
-      "健康護理",
-      6.4
-     ],
-     [
-      "防禦性消費",
-      5.07
-     ],
-     [
-      "能源",
-      3.5
-     ],
-     [
-      "公用事業",
-      1.92
-     ],
-     [
-      "基礎原物料",
-      1.63
-     ]
-    ],
-    "top10": [
-     [
-      "VANGUARD S&P 500 ETF",
-      18.29
-     ],
-     [
-      "Invesco QQQ Trust Se",
-      14.69
-     ],
-     [
-      "元大台灣卓越50基金",
-      6.58
-     ],
-     [
-      "ISHARES CORE S&P 500",
-      6.19
-     ],
-     [
-      "ISHARES HIGH DIVIDEN",
-      4.98
-     ],
-     [
-      "JPMorgan BetaBuilders US Equity ETF",
-      4.64
-     ],
-     [
-      "安聯台灣科技基金",
-      4.57
-     ],
-     [
-      "施羅德環球基金系列-環球可轉換債券(美元)C-累積",
-      3.54
-     ],
-     [
-      "PIMCO新興市場債券基金-機構H級類別(累積股份)",
-      3.22
-     ],
-     [
-      "VanEck VECTORS SEMIC",
-      2.91
-     ]
-    ]
-   },
-   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/ALI064",
-   "group": "股債平衡-積極",
-   "tags": [
-    "組合基金"
-   ],
-   "notes": [],
-   "etfs": [
-    {
-     "code": "AOA",
-     "name": "iShares 積極配置 80/20",
-     "market": "US",
-     "match": "close",
-     "note": "本基金股票約 80%"
-    },
-    {
-     "code": "AOR",
-     "name": "iShares 成長配置 60/40",
-     "market": "US",
-     "match": "close",
-     "note": ""
-    }
-   ],
-   "mix": {
-    "stock": 78.2,
-    "bond": 16.8,
-    "tw": 14.6,
-    "cn": 2.8,
-    "tech": 51.3
-   }
-  },
-  {
    "id": "ALI099",
    "name": "【TISA級別】安聯四季成長組合基金-TISA類型-新臺幣",
    "company": "安聯證券投資信託股份有限公司",
@@ -6499,9 +5837,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 13.81,
-   "navDate": "2026/12/01",
-   "change": 0.95,
+   "nav": 13.8,
+   "navDate": "2026/12/02",
+   "change": -0.07,
    "aum": 18260088453.96,
    "sharpe": 1.37,
    "stdev1y": 14.22,
@@ -6708,657 +6046,6 @@
    }
   },
   {
-   "id": "FTS092",
-   "name": "【好好退休】富蘭克林華美退休傘型證券投資信託基金之目標2037組合證券投資信託基金R類型",
-   "company": "富蘭克林華美證券投資信託股份有限公司",
-   "tisaType": "好好退休",
-   "fundType": "股票型",
-   "msCategory": "目標期限 2036-2040",
-   "region": "全球",
-   "inception": "2021/09/23",
-   "risk": 4,
-   "morningstar": 3,
-   "currency": "TWD",
-   "nav": 15.23,
-   "navDate": "2026/12/01",
-   "change": 1.0,
-   "aum": 671972321.37,
-   "sharpe": 1.33,
-   "stdev1y": 14.49,
-   "ret": {
-    "quarter": 0.39,
-    "half": 5.93,
-    "one": 21.52,
-    "two": 26.78,
-    "three": 52.4,
-    "five": 51.22,
-    "beginning": 55.77
-   },
-   "ytd": 18.91271,
-   "rsp": {
-    "one": 8.92,
-    "two": 20.1,
-    "three": 25.31,
-    "five": 36.29
-   },
-   "fee": "0.50%",
-   "portfolio": {
-    "assets": [
-     [
-      "股票",
-      80.22
-     ],
-     [
-      "債券",
-      16.26
-     ],
-     [
-      "現金",
-      3.55
-     ],
-     [
-      "可換股債券",
-      0.17
-     ],
-     [
-      "其他",
-      -0.2
-     ]
-    ],
-    "date": "2026/09/30",
-    "countries": [
-     [
-      "美國",
-      61.52
-     ],
-     [
-      "台灣",
-      10.24
-     ],
-     [
-      "日本",
-      6.06
-     ],
-     [
-      "英國",
-      4.38
-     ],
-     [
-      "加拿大",
-      1.81
-     ],
-     [
-      "韓國",
-      1.55
-     ],
-     [
-      "中國",
-      1.52
-     ],
-     [
-      "澳大利亞",
-      1.4
-     ],
-     [
-      "荷蘭",
-      1.32
-     ],
-     [
-      "瑞士",
-      1.32
-     ]
-    ],
-    "sectors": [
-     [
-      "科技",
-      52.14
-     ],
-     [
-      "金融服務",
-      10.49
-     ],
-     [
-      "工業",
-      7.77
-     ],
-     [
-      "通訊服務",
-      6.77
-     ],
-     [
-      "周期性消費",
-      6.31
-     ],
-     [
-      "健康護理",
-      5.55
-     ],
-     [
-      "防禦性消費",
-      3.51
-     ],
-     [
-      "基礎原物料",
-      2.48
-     ],
-     [
-      "能源",
-      2.42
-     ],
-     [
-      "公用事業",
-      1.45
-     ]
-    ],
-    "top10": [
-     [
-      "先鋒全世界股票ETF",
-      18.26
-     ],
-     [
-      "iShares安碩核心80/20積極配置",
-      14.4
-     ],
-     [
-      "iShares MSCI ACWI ETF",
-      11.75
-     ],
-     [
-      "富蘭克林華美多重資產收益基金-美元累積型",
-      9.99
-     ],
-     [
-      "iShares Nasdaq Top 30 Stocks",
-      9.07
-     ],
-     [
-      "VanEck半導體ETF",
-      8.45
-     ],
-     [
-      "元大台灣卓越50基金",
-      7.55
-     ],
-     [
-      "PIMCO全球債券基金-機構H級類別美元(原幣曝險)-累積股",
-      5.58
-     ],
-     [
-      "景順QQQ ETF",
-      2.4
-     ],
-     [
-      "iShares MSCI日本ETF",
-      1.8
-     ]
-    ]
-   },
-   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/FTS092",
-   "group": "目標日期",
-   "tags": [
-    "組合基金"
-   ],
-   "notes": [],
-   "etfs": [
-    {
-     "code": "AOA",
-     "name": "iShares 積極配置 80/20",
-     "market": "US",
-     "match": "diy",
-     "note": "目標 2037 年，目前股票約 80%；台灣沒有目標日期 ETF，越接近目標年越該往債券多的那檔移"
-    },
-    {
-     "code": "AOR",
-     "name": "iShares 成長配置 60/40",
-     "market": "US",
-     "match": "diy",
-     "note": ""
-    }
-   ],
-   "mix": {
-    "stock": 80.2,
-    "bond": 16.4,
-    "tw": 10.2,
-    "cn": 1.5,
-    "tech": 52.1
-   }
-  },
-  {
-   "id": "ALI088",
-   "name": "【好好退休】安聯四季成長組合基金-R類型-新臺幣",
-   "company": "安聯證券投資信託股份有限公司",
-   "tisaType": "好好退休",
-   "fundType": "股票型",
-   "msCategory": "新台幣進取型股債混合",
-   "region": "全球",
-   "inception": "2021/09/23",
-   "risk": 4,
-   "morningstar": 4,
-   "currency": "TWD",
-   "nav": 17.03,
-   "navDate": "2026/12/01",
-   "change": 0.89,
-   "aum": 18260088453.96,
-   "sharpe": 1.34,
-   "stdev1y": 14.28,
-   "ret": {
-    "quarter": 0.57,
-    "half": 4.65,
-    "one": 21.34,
-    "two": 37.05,
-    "three": 75.35,
-    "five": 72.42,
-    "beginning": 76.41
-   },
-   "ytd": 17.44652,
-   "rsp": {
-    "one": 7.92,
-    "two": 21.17,
-    "three": 31.15,
-    "five": 51.91
-   },
-   "fee": "1.00%",
-   "portfolio": {
-    "assets": [
-     [
-      "股票",
-      78.22
-     ],
-     [
-      "債券",
-      12.63
-     ],
-     [
-      "現金",
-      4.51
-     ],
-     [
-      "可換股債券",
-      4.17
-     ],
-     [
-      "其他",
-      0.4
-     ],
-     [
-      "優先股",
-      0.07
-     ]
-    ],
-    "date": "2026/09/30",
-    "countries": [
-     [
-      "美國",
-      60.43
-     ],
-     [
-      "台灣",
-      14.58
-     ],
-     [
-      "中國",
-      2.81
-     ],
-     [
-      "貝里斯",
-      2.3
-     ],
-     [
-      "日本",
-      1.95
-     ],
-     [
-      "英國",
-      1.34
-     ],
-     [
-      "墨西哥",
-      1.28
-     ],
-     [
-      "哥倫比亞",
-      0.97
-     ],
-     [
-      "波蘭",
-      0.88
-     ],
-     [
-      "捷克",
-      0.88
-     ]
-    ],
-    "sectors": [
-     [
-      "科技",
-      51.29
-     ],
-     [
-      "金融服務",
-      7.78
-     ],
-     [
-      "周期性消費",
-      7.52
-     ],
-     [
-      "通訊服務",
-      7.39
-     ],
-     [
-      "工業",
-      6.77
-     ],
-     [
-      "健康護理",
-      6.4
-     ],
-     [
-      "防禦性消費",
-      5.07
-     ],
-     [
-      "能源",
-      3.5
-     ],
-     [
-      "公用事業",
-      1.92
-     ],
-     [
-      "基礎原物料",
-      1.63
-     ]
-    ],
-    "top10": [
-     [
-      "VANGUARD S&P 500 ETF",
-      18.29
-     ],
-     [
-      "Invesco QQQ Trust Se",
-      14.69
-     ],
-     [
-      "元大台灣卓越50基金",
-      6.58
-     ],
-     [
-      "ISHARES CORE S&P 500",
-      6.19
-     ],
-     [
-      "ISHARES HIGH DIVIDEN",
-      4.98
-     ],
-     [
-      "JPMorgan BetaBuilders US Equity ETF",
-      4.64
-     ],
-     [
-      "安聯台灣科技基金",
-      4.57
-     ],
-     [
-      "施羅德環球基金系列-環球可轉換債券(美元)C-累積",
-      3.54
-     ],
-     [
-      "PIMCO新興市場債券基金-機構H級類別(累積股份)",
-      3.22
-     ],
-     [
-      "VanEck VECTORS SEMIC",
-      2.91
-     ]
-    ]
-   },
-   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/ALI088",
-   "group": "股債平衡-積極",
-   "tags": [
-    "組合基金"
-   ],
-   "notes": [],
-   "etfs": [
-    {
-     "code": "AOA",
-     "name": "iShares 積極配置 80/20",
-     "market": "US",
-     "match": "close",
-     "note": "本基金股票約 80%"
-    },
-    {
-     "code": "AOR",
-     "name": "iShares 成長配置 60/40",
-     "market": "US",
-     "match": "close",
-     "note": ""
-    }
-   ],
-   "mix": {
-    "stock": 78.2,
-    "bond": 16.8,
-    "tw": 14.6,
-    "cn": 2.8,
-    "tech": 51.3
-   }
-  },
-  {
-   "id": "Pru058",
-   "name": "【好好退休】玉山策略成長ETF組合證券投資信託基金－新台幣R級別",
-   "company": "玉山證券投資信託股份有限公司",
-   "tisaType": "好好退休",
-   "fundType": "股票型",
-   "msCategory": "新台幣進取型股債混合",
-   "region": "全球",
-   "inception": "2021/09/23",
-   "risk": 4,
-   "morningstar": 4,
-   "currency": "TWD",
-   "nav": 16.7853,
-   "navDate": "2026/12/01",
-   "change": 1.35,
-   "aum": 1230507031.13,
-   "sharpe": 1.08,
-   "stdev1y": 18.01,
-   "ret": {
-    "quarter": 1.97,
-    "half": 4.26,
-    "one": 21.06,
-    "two": 34.03,
-    "three": 72.26,
-    "five": 68.47,
-    "beginning": 72.34
-   },
-   "ytd": 18.21019,
-   "rsp": {
-    "one": 8.24,
-    "two": 20.42,
-    "three": 29.74,
-    "five": 49.36
-   },
-   "fee": "0.99%",
-   "portfolio": {
-    "assets": [
-     [
-      "股票",
-      91.01
-     ],
-     [
-      "現金",
-      8.14
-     ],
-     [
-      "其他",
-      0.85
-     ]
-    ],
-    "date": "2026/09/30",
-    "countries": [
-     [
-      "美國",
-      57.92
-     ],
-     [
-      "台灣",
-      13.98
-     ],
-     [
-      "日本",
-      8.38
-     ],
-     [
-      "韓國",
-      4.71
-     ],
-     [
-      "德國",
-      2.31
-     ],
-     [
-      "法國",
-      2.3
-     ],
-     [
-      "荷蘭",
-      1.83
-     ],
-     [
-      "中國",
-      1.5
-     ],
-     [
-      "英國",
-      1.05
-     ],
-     [
-      "西班牙",
-      0.95
-     ]
-    ],
-    "sectors": [
-     [
-      "科技",
-      46.72
-     ],
-     [
-      "金融服務",
-      11.77
-     ],
-     [
-      "工業",
-      10.18
-     ],
-     [
-      "周期性消費",
-      7.28
-     ],
-     [
-      "健康護理",
-      6.5
-     ],
-     [
-      "通訊服務",
-      6.36
-     ],
-     [
-      "防禦性消費",
-      3.44
-     ],
-     [
-      "能源",
-      2.57
-     ],
-     [
-      "基礎原物料",
-      2.23
-     ],
-     [
-      "公用事業",
-      1.71
-     ]
-    ],
-    "top10": [
-     [
-      "iShares安碩核心標普500 ETF",
-      16.6
-     ],
-     [
-      "先鋒整體市場指數基金",
-      15.27
-     ],
-     [
-      "先鋒全世界股票ETF",
-      10.79
-     ],
-     [
-      "iShares MSCI ACWI ETF",
-      7.49
-     ],
-     [
-      "Amundi Euro Stoxx 50 UCITS E",
-      5.55
-     ],
-     [
-      "安聯台灣科技基金",
-      5.52
-     ],
-     [
-      "Invesco Nasdaq 100 ETF",
-      5.2
-     ],
-     [
-      "VanEck半導體ETF",
-      4.97
-     ],
-     [
-      "玉山科技島基金",
-      4.48
-     ],
-     [
-      "瀚亞投資-日本動力股票基金C(美元避險)",
-      3.87
-     ]
-    ]
-   },
-   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/Pru058",
-   "group": "全球股票",
-   "tags": [
-    "組合基金"
-   ],
-   "notes": [],
-   "etfs": [
-    {
-     "code": "VT",
-     "name": "Vanguard 全世界股票",
-     "market": "US",
-     "match": "close",
-     "note": ""
-    },
-    {
-     "code": "ACWI",
-     "name": "iShares MSCI ACWI",
-     "market": "US",
-     "match": "close",
-     "note": ""
-    },
-    {
-     "code": "00646",
-     "name": "元大S&P500",
-     "market": "TW",
-     "match": "diy",
-     "note": "台股可買的美股大盤（只有美國）"
-    }
-   ],
-   "mix": {
-    "stock": 91.0,
-    "bond": 0.0,
-    "tw": 14.0,
-    "cn": 1.5,
-    "tech": 46.7
-   }
-  },
-  {
    "id": "JPM039",
    "name": "【好好退休】摩根環球股票收益證券投資信託基金-R類型(新臺幣)",
    "company": "摩根證券投資信託股份有限公司",
@@ -7370,9 +6057,9 @@
    "risk": 3,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 12.54,
-   "navDate": "2026/12/01",
-   "change": 0.0,
+   "nav": 12.69,
+   "navDate": "2026/12/02",
+   "change": 1.2,
    "aum": 3508091188.52,
    "sharpe": 1.57,
    "stdev1y": 11.61,
@@ -7561,448 +6248,6 @@
    }
   },
   {
-   "id": "CSI096",
-   "name": "【好享退-國泰2039】國泰泰享退系列2039目標日期組合基金P",
-   "company": "國泰證券投資信託股份有限公司",
-   "tisaType": "好享退",
-   "fundType": "平衡型",
-   "msCategory": "目標期限 2036-2040",
-   "region": "全球",
-   "inception": "2019/07/25",
-   "risk": 4,
-   "morningstar": 5,
-   "currency": "TWD",
-   "nav": 23.0852,
-   "navDate": "2026/12/01",
-   "change": 0.75,
-   "aum": 6062319325.44,
-   "sharpe": 0.96,
-   "stdev1y": 19.6,
-   "ret": {
-    "quarter": -1.83,
-    "half": 1.61,
-    "one": 20.07,
-    "two": 35.34,
-    "three": 72.56,
-    "five": 71.82,
-    "beginning": 137.26
-   },
-   "ytd": 17.40165,
-   "rsp": {
-    "one": 5.7,
-    "two": 19.67,
-    "three": 29.38,
-    "five": 49.98
-   },
-   "fee": "0.35%",
-   "portfolio": {
-    "assets": [
-     [
-      "股票",
-      76.26
-     ],
-     [
-      "債券",
-      19.51
-     ],
-     [
-      "可換股債券",
-      7.64
-     ],
-     [
-      "其他",
-      0.62
-     ],
-     [
-      "優先股",
-      0.07
-     ],
-     [
-      "現金",
-      -4.1
-     ]
-    ],
-    "date": "2026/09/30",
-    "countries": [
-     [
-      "美國",
-      44.8
-     ],
-     [
-      "台灣",
-      17.37
-     ],
-     [
-      "日本",
-      5.85
-     ],
-     [
-      "韓國",
-      4.28
-     ],
-     [
-      "中國",
-      3.94
-     ],
-     [
-      "貝里斯",
-      2.65
-     ],
-     [
-      "墨西哥",
-      1.6
-     ],
-     [
-      "印度",
-      1.49
-     ],
-     [
-      "德國",
-      1.33
-     ],
-     [
-      "英國",
-      1.28
-     ]
-    ],
-    "sectors": [
-     [
-      "科技",
-      57.17
-     ],
-     [
-      "金融服務",
-      10.72
-     ],
-     [
-      "周期性消費",
-      6.4
-     ],
-     [
-      "工業",
-      6.35
-     ],
-     [
-      "通訊服務",
-      5.58
-     ],
-     [
-      "健康護理",
-      4.99
-     ],
-     [
-      "防禦性消費",
-      2.57
-     ],
-     [
-      "基礎原物料",
-      2.17
-     ],
-     [
-      "能源",
-      2.06
-     ],
-     [
-      "公用事業",
-      1.15
-     ]
-    ],
-    "top10": [
-     [
-      "VANGUARD S&P 500",
-      18.78
-     ],
-     [
-      "施羅德環球基金系列-環球可轉換債券(美元)C-累積",
-      8.23
-     ],
-     [
-      "元大台灣卓越50基金",
-      6.89
-     ],
-     [
-      "PIMCO多元收益債券基金-機構H級類別(累積股份)",
-      5.92
-     ],
-     [
-      "復華華人世紀基金",
-      5.43
-     ],
-     [
-      "摩根基金 - 環球新興市場機會基金 - JPM環球新興市場機會(美元) - I股(累計)",
-      4.6
-     ],
-     [
-      "ISHARES MSCI ACW",
-      4.41
-     ],
-     [
-      "PIMCO新興市場本地貨幣債券基金-機構H級類別-累積股份",
-      3.86
-     ],
-     [
-      "富邦台灣釆吉50基金",
-      3.55
-     ],
-     [
-      "ISHARES-C S&P500",
-      3.54
-     ]
-    ]
-   },
-   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/CSI096",
-   "group": "目標日期",
-   "tags": [
-    "組合基金",
-    "中國曝險 4%"
-   ],
-   "notes": [],
-   "etfs": [
-    {
-     "code": "AOA",
-     "name": "iShares 積極配置 80/20",
-     "market": "US",
-     "match": "diy",
-     "note": "目標 2039 年，目前股票約 80%；台灣沒有目標日期 ETF，越接近目標年越該往債券多的那檔移"
-    },
-    {
-     "code": "AOR",
-     "name": "iShares 成長配置 60/40",
-     "market": "US",
-     "match": "diy",
-     "note": ""
-    }
-   ],
-   "mix": {
-    "stock": 76.3,
-    "bond": 27.2,
-    "tw": 17.4,
-    "cn": 3.9,
-    "tech": 57.2
-   }
-  },
-  {
-   "id": "CSI104",
-   "name": "【好好退休】國泰泰享退系列２０３９目標日期組合證券投資信託基金R",
-   "company": "國泰證券投資信託股份有限公司",
-   "tisaType": "好好退休",
-   "fundType": "平衡型",
-   "msCategory": "目標期限 2036-2040",
-   "region": "全球",
-   "inception": "2021/09/23",
-   "risk": 4,
-   "morningstar": 4,
-   "currency": "TWD",
-   "nav": 22.4762,
-   "navDate": "2026/12/01",
-   "change": 0.75,
-   "aum": 6062319325.44,
-   "sharpe": 0.95,
-   "stdev1y": 19.59,
-   "ret": {
-    "quarter": -1.9,
-    "half": 1.47,
-    "one": 19.74,
-    "two": 34.59,
-    "three": 71.08,
-    "five": 69.95,
-    "beginning": 71.33
-   },
-   "ytd": 17.13162,
-   "rsp": {
-    "one": 5.54,
-    "two": 19.3,
-    "three": 28.77,
-    "five": 48.83
-   },
-   "fee": "0.63%",
-   "portfolio": {
-    "assets": [
-     [
-      "股票",
-      76.26
-     ],
-     [
-      "債券",
-      19.51
-     ],
-     [
-      "可換股債券",
-      7.64
-     ],
-     [
-      "其他",
-      0.62
-     ],
-     [
-      "優先股",
-      0.07
-     ],
-     [
-      "現金",
-      -4.1
-     ]
-    ],
-    "date": "2026/09/30",
-    "countries": [
-     [
-      "美國",
-      44.8
-     ],
-     [
-      "台灣",
-      17.37
-     ],
-     [
-      "日本",
-      5.85
-     ],
-     [
-      "韓國",
-      4.28
-     ],
-     [
-      "中國",
-      3.94
-     ],
-     [
-      "貝里斯",
-      2.65
-     ],
-     [
-      "墨西哥",
-      1.6
-     ],
-     [
-      "印度",
-      1.49
-     ],
-     [
-      "德國",
-      1.33
-     ],
-     [
-      "英國",
-      1.28
-     ]
-    ],
-    "sectors": [
-     [
-      "科技",
-      57.17
-     ],
-     [
-      "金融服務",
-      10.72
-     ],
-     [
-      "周期性消費",
-      6.4
-     ],
-     [
-      "工業",
-      6.35
-     ],
-     [
-      "通訊服務",
-      5.58
-     ],
-     [
-      "健康護理",
-      4.99
-     ],
-     [
-      "防禦性消費",
-      2.57
-     ],
-     [
-      "基礎原物料",
-      2.17
-     ],
-     [
-      "能源",
-      2.06
-     ],
-     [
-      "公用事業",
-      1.15
-     ]
-    ],
-    "top10": [
-     [
-      "VANGUARD S&P 500",
-      18.78
-     ],
-     [
-      "施羅德環球基金系列-環球可轉換債券(美元)C-累積",
-      8.23
-     ],
-     [
-      "元大台灣卓越50基金",
-      6.89
-     ],
-     [
-      "PIMCO多元收益債券基金-機構H級類別(累積股份)",
-      5.92
-     ],
-     [
-      "復華華人世紀基金",
-      5.43
-     ],
-     [
-      "摩根基金 - 環球新興市場機會基金 - JPM環球新興市場機會(美元) - I股(累計)",
-      4.6
-     ],
-     [
-      "ISHARES MSCI ACW",
-      4.41
-     ],
-     [
-      "PIMCO新興市場本地貨幣債券基金-機構H級類別-累積股份",
-      3.86
-     ],
-     [
-      "富邦台灣釆吉50基金",
-      3.55
-     ],
-     [
-      "ISHARES-C S&P500",
-      3.54
-     ]
-    ]
-   },
-   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/CSI104",
-   "group": "目標日期",
-   "tags": [
-    "組合基金",
-    "中國曝險 4%"
-   ],
-   "notes": [],
-   "etfs": [
-    {
-     "code": "AOA",
-     "name": "iShares 積極配置 80/20",
-     "market": "US",
-     "match": "diy",
-     "note": "目標 2039 年，目前股票約 80%；台灣沒有目標日期 ETF，越接近目標年越該往債券多的那檔移"
-    },
-    {
-     "code": "AOR",
-     "name": "iShares 成長配置 60/40",
-     "market": "US",
-     "match": "diy",
-     "note": ""
-    }
-   ],
-   "mix": {
-    "stock": 76.3,
-    "bond": 27.2,
-    "tw": 17.4,
-    "cn": 3.9,
-    "tech": 57.2
-   }
-  },
-  {
    "id": "KGI089",
    "name": "【TISA級別】凱基未來世代關鍵收息多重資產基金－新臺幣TISA（累積）",
    "company": "凱基證券投資信託股份有限公司",
@@ -8014,9 +6259,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 13.18,
-   "navDate": "2026/12/01",
-   "change": 1.38,
+   "nav": 13.22,
+   "navDate": "2026/12/02",
+   "change": 0.3,
    "aum": 1446189675.17,
    "sharpe": 0.97,
    "stdev1y": 18.62,
@@ -8214,9 +6459,9 @@
    "risk": 3,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 12.11,
-   "navDate": "2026/12/01",
-   "change": 1.08,
+   "nav": 12.09,
+   "navDate": "2026/12/02",
+   "change": -0.16,
    "aum": 19939479541.43,
    "sharpe": 0.96,
    "stdev1y": 18.8,
@@ -8439,9 +6684,9 @@
    "risk": 3,
    "morningstar": 3,
    "currency": "TWD",
-   "nav": 14.28,
-   "navDate": "2026/12/01",
-   "change": 0.63,
+   "nav": 14.29,
+   "navDate": "2026/12/02",
+   "change": 0.07,
    "aum": 2597343001.0,
    "sharpe": 1.69,
    "stdev1y": 10.03,
@@ -8654,9 +6899,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 13.1434,
-   "navDate": "2026/12/01",
-   "change": 1.07,
+   "nav": 13.1144,
+   "navDate": "2026/12/02",
+   "change": -0.22,
    "aum": 10460858475.19,
    "sharpe": 0.86,
    "stdev1y": 21.24,
@@ -8872,235 +7117,6 @@
    }
   },
   {
-   "id": "CIT100",
-   "name": "【好享退-群益積極型】群益全民成長樂退組合基金P(累積型-新台幣)",
-   "company": "群益證券投資信託股份有限公司",
-   "tisaType": "好享退",
-   "fundType": "平衡型",
-   "msCategory": "新台幣進取型股債混合",
-   "region": "全球",
-   "inception": "2019/07/23",
-   "risk": 4,
-   "morningstar": 3,
-   "currency": "TWD",
-   "nav": 19.2906,
-   "navDate": "2026/12/01",
-   "change": 1.07,
-   "aum": 10460858475.19,
-   "sharpe": 0.86,
-   "stdev1y": 21.24,
-   "ret": {
-    "quarter": -0.93,
-    "half": -0.2,
-    "one": 19.07,
-    "two": 31.25,
-    "three": 68.12,
-    "five": 59.43,
-    "beginning": 101.83
-   },
-   "ytd": 16.16281,
-   "rsp": {
-    "one": 4.68,
-    "two": 17.72,
-    "three": 26.71,
-    "five": 45.48
-   },
-   "fee": "0.50%",
-   "portfolio": {
-    "assets": [
-     [
-      "股票",
-      73.32
-     ],
-     [
-      "債券",
-      9.69
-     ],
-     [
-      "現金",
-      8.74
-     ],
-     [
-      "可換股債券",
-      8.63
-     ],
-     [
-      "優先股",
-      0.01
-     ],
-     [
-      "其他",
-      -0.38
-     ]
-    ],
-    "date": "2026/09/30",
-    "countries": [
-     [
-      "美國",
-      55.95
-     ],
-     [
-      "台灣",
-      19.56
-     ],
-     [
-      "韓國",
-      3.87
-     ],
-     [
-      "日本",
-      3.41
-     ],
-     [
-      "中國",
-      2.39
-     ],
-     [
-      "印度",
-      1.27
-     ],
-     [
-      "德國",
-      0.94
-     ],
-     [
-      "巴西",
-      0.68
-     ],
-     [
-      "墨西哥",
-      0.67
-     ],
-     [
-      "法國",
-      0.66
-     ]
-    ],
-    "sectors": [
-     [
-      "科技",
-      65.26
-     ],
-     [
-      "金融服務",
-      6.32
-     ],
-     [
-      "工業",
-      6.19
-     ],
-     [
-      "通訊服務",
-      5.42
-     ],
-     [
-      "周期性消費",
-      5.23
-     ],
-     [
-      "健康護理",
-      4.26
-     ],
-     [
-      "防禦性消費",
-      2.31
-     ],
-     [
-      "能源",
-      1.83
-     ],
-     [
-      "基礎原物料",
-      1.71
-     ],
-     [
-      "公用事業",
-      0.9
-     ]
-    ],
-    "top10": [
-     [
-      "iShares安碩核心標普500 ETF",
-      10.76
-     ],
-     [
-      "安聯台灣科技基金",
-      8.65
-     ],
-     [
-      "Invesco Nasdaq 100 ETF",
-      8.2
-     ],
-     [
-      "SS SPDR富時全球可轉債UCITS交易所交易基",
-      7.92
-     ],
-     [
-      "iShares MSCI ACWI ETF",
-      6.04
-     ],
-     [
-      "景順半導體ETF",
-      5.36
-     ],
-     [
-      "貝萊德美國靈活股票基金 D2 美元",
-      5.05
-     ],
-     [
-      "復華全球大趨勢基金-新臺幣",
-      4.76
-     ],
-     [
-      "iShares MSCI Emerging Mar",
-      4.19
-     ],
-     [
-      "富蘭克林坦伯頓全球投資系列-新興國家基金美元I(acc)",
-      3.37
-     ]
-    ]
-   },
-   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/CIT100",
-   "group": "股債平衡-積極",
-   "tags": [
-    "組合基金"
-   ],
-   "notes": [
-    "股票部位科技占 65%，比配置型 ETF 集中，可再搭 QQQ 近似。"
-   ],
-   "etfs": [
-    {
-     "code": "AOA",
-     "name": "iShares 積極配置 80/20",
-     "market": "US",
-     "match": "close",
-     "note": "本基金股票約 78%"
-    },
-    {
-     "code": "AOR",
-     "name": "iShares 成長配置 60/40",
-     "market": "US",
-     "match": "close",
-     "note": ""
-    },
-    {
-     "code": "QQQ",
-     "name": "Invesco 那斯達克100",
-     "market": "US",
-     "match": "diy",
-     "note": "科技部位"
-    }
-   ],
-   "mix": {
-    "stock": 73.3,
-    "bond": 18.3,
-    "tw": 19.6,
-    "cn": 2.4,
-    "tech": 65.3
-   }
-  },
-  {
    "id": "CIT126",
    "name": "【好好退休】群益全民成長樂退組合基金R(累積型-新台幣)",
    "company": "群益證券投資信託股份有限公司",
@@ -9112,9 +7128,9 @@
    "risk": 4,
    "morningstar": 3,
    "currency": "TWD",
-   "nav": 15.3592,
-   "navDate": "2026/12/01",
-   "change": 1.07,
+   "nav": 15.3251,
+   "navDate": "2026/12/02",
+   "change": -0.22,
    "aum": 10460858475.19,
    "sharpe": 0.85,
    "stdev1y": 21.23,
@@ -9330,1510 +7346,634 @@
    }
   },
   {
-   "id": "CSI101",
-   "name": "【好好退休】國泰全球積極組合證券投資信託基金R",
-   "company": "國泰證券投資信託股份有限公司",
-   "tisaType": "好好退休",
-   "fundType": "股票型",
-   "msCategory": "新台幣進取型股債混合",
-   "region": "全球",
-   "inception": "2021/09/23",
-   "risk": 4,
-   "morningstar": 3,
-   "currency": "TWD",
-   "nav": 40.88,
-   "navDate": "2026/12/01",
-   "change": 1.01,
-   "aum": 2160463520.02,
-   "sharpe": 0.92,
-   "stdev1y": 18.94,
-   "ret": {
-    "quarter": -1.01,
-    "half": 0.45,
-    "one": 18.48,
-    "two": 34.18,
-    "three": 69.16,
-    "five": 54.74,
-    "beginning": 57.05
-   },
-   "ytd": 16.70823,
-   "rsp": {
-    "one": 5.14,
-    "two": 18.49,
-    "three": 27.84,
-    "five": 46.15
-   },
-   "fee": "0.90%",
-   "portfolio": {
-    "assets": [
-     [
-      "股票",
-      90.06
-     ],
-     [
-      "現金",
-      7.62
-     ],
-     [
-      "其他",
-      1.23
-     ],
-     [
-      "債券",
-      1.08
-     ]
-    ],
-    "date": "2026/09/30",
-    "countries": [
-     [
-      "美國",
-      57.48
-     ],
-     [
-      "台灣",
-      12.55
-     ],
-     [
-      "日本",
-      7.56
-     ],
-     [
-      "韓國",
-      6.86
-     ],
-     [
-      "中國",
-      2.57
-     ],
-     [
-      "法國",
-      1.67
-     ],
-     [
-      "德國",
-      1.57
-     ],
-     [
-      "荷蘭",
-      1.3
-     ],
-     [
-      "英國",
-      1.26
-     ],
-     [
-      "加拿大",
-      1.23
-     ]
-    ],
-    "sectors": [
-     [
-      "科技",
-      45.39
-     ],
-     [
-      "金融服務",
-      11.26
-     ],
-     [
-      "工業",
-      8.03
-     ],
-     [
-      "健康護理",
-      7.38
-     ],
-     [
-      "周期性消費",
-      6.62
-     ],
-     [
-      "能源",
-      5.87
-     ],
-     [
-      "通訊服務",
-      5.66
-     ],
-     [
-      "基礎原物料",
-      3.78
-     ],
-     [
-      "防禦性消費",
-      3.15
-     ],
-     [
-      "公用事業",
-      1.79
-     ]
-    ],
-    "top10": [
-     [
-      "ISHARES-C S&P500",
-      11.09
-     ],
-     [
-      "VANGUARD S&P 500",
-      10.15
-     ],
-     [
-      "Invesco QQQ Trust Series 1",
-      5.36
-     ],
-     [
-      "VANGUARD-TOT WOR",
-      4.57
-     ],
-     [
-      "施羅德環球基金系列-新興市場美元C-累積",
-      4.22
-     ],
-     [
-      "SPDR EURO STOXX",
-      3.9
-     ],
-     [
-      "iShares Semiconductor ETF",
-      3.29
-     ],
-     [
-      "ISHARES MSCI SOU",
-      3.18
-     ],
-     [
-      "聯博-全球價值型基金I股美元",
-      2.51
-     ],
-     [
-      "ISHARES ASIA 50",
-      2.06
-     ]
-    ]
-   },
-   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/CSI101",
-   "group": "全球股票",
-   "tags": [
-    "組合基金"
-   ],
-   "notes": [],
-   "etfs": [
-    {
-     "code": "VT",
-     "name": "Vanguard 全世界股票",
-     "market": "US",
-     "match": "close",
-     "note": ""
-    },
-    {
-     "code": "ACWI",
-     "name": "iShares MSCI ACWI",
-     "market": "US",
-     "match": "close",
-     "note": ""
-    },
-    {
-     "code": "00646",
-     "name": "元大S&P500",
-     "market": "TW",
-     "match": "diy",
-     "note": "台股可買的美股大盤（只有美國）"
-    }
-   ],
-   "mix": {
-    "stock": 90.1,
-    "bond": 1.1,
-    "tw": 12.6,
-    "cn": 2.6,
-    "tech": 45.4
-   }
-  },
-  {
-   "id": "ALI063",
-   "name": "【好享退-安聯穩健型】安聯四季雙收入息組合基金-P類型(累積)-新臺幣",
-   "company": "安聯證券投資信託股份有限公司",
-   "tisaType": "好享退",
-   "fundType": "平衡型",
-   "msCategory": "新台幣平衡型股債混合",
-   "region": "全球",
-   "inception": "2019/07/31",
-   "risk": 3,
-   "morningstar": 4,
-   "currency": "TWD",
-   "nav": 18.56,
-   "navDate": "2026/12/01",
-   "change": 0.54,
-   "aum": 10944364116.05,
-   "sharpe": 1.44,
-   "stdev1y": 11.05,
-   "ret": {
-    "quarter": 0.37,
-    "half": 3.44,
-    "one": 17.94,
-    "two": 28.86,
-    "three": 55.8,
-    "five": 57.23,
-    "beginning": 90.63
-   },
-   "ytd": 13.96749,
-   "rsp": {
-    "one": 6.44,
-    "two": 17.06,
-    "three": 24.25,
-    "five": 40.09
-   },
-   "fee": "0.50%",
-   "portfolio": {
-    "assets": [
-     [
-      "股票",
-      58.88
-     ],
-     [
-      "債券",
-      34.36
-     ],
-     [
-      "現金",
-      4.97
-     ],
-     [
-      "可換股債券",
-      1.8
-     ],
-     [
-      "優先股",
-      0.02
-     ],
-     [
-      "其他",
-      -0.03
-     ]
-    ],
-    "date": "2026/09/30",
-    "countries": [
-     [
-      "美國",
-      56.68
-     ],
-     [
-      "台灣",
-      12.42
-     ],
-     [
-      "日本",
-      3.53
-     ],
-     [
-      "英國",
-      3.0
-     ],
-     [
-      "中國",
-      1.88
-     ],
-     [
-      "貝里斯",
-      1.69
-     ],
-     [
-      "德國",
-      1.3
-     ],
-     [
-      "墨西哥",
-      1.23
-     ],
-     [
-      "法國",
-      1.07
-     ],
-     [
-      "加拿大",
-      0.99
-     ]
-    ],
-    "sectors": [
-     [
-      "科技",
-      50.88
-     ],
-     [
-      "金融服務",
-      8.37
-     ],
-     [
-      "健康護理",
-      7.4
-     ],
-     [
-      "通訊服務",
-      7.16
-     ],
-     [
-      "周期性消費",
-      6.91
-     ],
-     [
-      "工業",
-      6.88
-     ],
-     [
-      "防禦性消費",
-      4.45
-     ],
-     [
-      "能源",
-      3.2
-     ],
-     [
-      "基礎原物料",
-      2.29
-     ],
-     [
-      "公用事業",
-      1.71
-     ]
-    ],
-    "top10": [
-     [
-      "VANGUARD S&P 500 ETF",
-      18.25
-     ],
-     [
-      "Invesco QQQ Trust Se",
-      7.13
-     ],
-     [
-      "ISHARES BARCLAYS 3-7",
-      6.72
-     ],
-     [
-      "元大台灣卓越50基金",
-      4.79
-     ],
-     [
-      "安聯台灣科技基金",
-      3.68
-     ],
-     [
-      "ISHARES HIGH DIVIDEN",
-      3.6
-     ],
-     [
-      "ISHARES RUSSELL 1000",
-      3.11
-     ],
-     [
-      "ISHARES MSCI JAPAN E",
-      2.62
-     ],
-     [
-      "安聯台灣大壩基金-A類型-新臺幣",
-      2.41
-     ],
-     [
-      "PIMCO全球投資級別債券基金-機構H級類別(累積股份)",
-      2.36
-     ]
-    ]
-   },
-   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/ALI063",
-   "group": "股債平衡-穩健",
-   "tags": [
-    "組合基金"
-   ],
-   "notes": [],
-   "etfs": [
-    {
-     "code": "AOR",
-     "name": "iShares 成長配置 60/40",
-     "market": "US",
-     "match": "close",
-     "note": "本基金股票約 60%"
-    },
-    {
-     "code": "AOM",
-     "name": "iShares 穩健配置 40/60",
-     "market": "US",
-     "match": "close",
-     "note": ""
-    }
-   ],
-   "mix": {
-    "stock": 58.9,
-    "bond": 36.2,
-    "tw": 12.4,
-    "cn": 1.9,
-    "tech": 50.9
-   }
-  },
-  {
-   "id": "CSI090",
-   "name": "【好享退-國泰2029】國泰泰享退系列2029目標日期組合基金P",
+   "id": "CSI093",
+   "name": "【好享退-國泰2049】國泰泰享退系列2049目標日期組合基金P",
    "company": "國泰證券投資信託股份有限公司",
    "tisaType": "好享退",
    "fundType": "平衡型",
-   "msCategory": "目標期限 2026-2030",
+   "msCategory": "目標期限 2046+",
    "region": "全球",
    "inception": "2019/07/25",
-   "risk": 3,
-   "morningstar": 5,
+   "risk": 4,
+   "morningstar": 4,
    "currency": "TWD",
-   "nav": 19.1331,
-   "navDate": "2026/12/01",
-   "change": 0.64,
-   "aum": 6952763801.76,
-   "sharpe": 0.89,
-   "stdev1y": 18.67,
+   "nav": 25.1509,
+   "navDate": "2026/12/02",
+   "change": -0.03,
+   "aum": 7668241854.45,
+   "sharpe": 0.82,
+   "stdev1y": 22.21,
    "ret": {
-    "quarter": -1.53,
-    "half": -0.69,
-    "one": 17.59,
-    "two": 29.35,
-    "three": 58.3,
-    "five": 52.16,
-    "beginning": 96.63
+    "quarter": -6.68,
+    "half": -9.67,
+    "one": 18.62,
+    "two": 32.7,
+    "three": 69.02,
+    "five": 74.16,
+    "beginning": 149.02
    },
-   "ytd": 14.00559,
+   "ytd": 16.48463,
    "rsp": {
-    "one": 3.76,
-    "two": 16.1,
-    "three": 23.9,
-    "five": 39.0
-   },
-   "fee": "0.25%",
-   "portfolio": {
-    "assets": [
-     [
-      "股票",
-      57.76
-     ],
-     [
-      "債券",
-      32.33
-     ],
-     [
-      "可換股債券",
-      10.74
-     ],
-     [
-      "其他",
-      2.32
-     ],
-     [
-      "優先股",
-      0.11
-     ],
-     [
-      "現金",
-      -3.25
-     ]
-    ],
-    "date": "2026/09/30",
-    "countries": [
-     [
-      "美國",
-      42.57
-     ],
-     [
-      "台灣",
-      14.85
-     ],
-     [
-      "日本",
-      6.07
-     ],
-     [
-      "中國",
-      4.87
-     ],
-     [
-      "韓國",
-      3.72
-     ],
-     [
-      "英國",
-      2.39
-     ],
-     [
-      "墨西哥",
-      1.57
-     ],
-     [
-      "德國",
-      1.54
-     ],
-     [
-      "澳大利亞",
-      1.37
-     ],
-     [
-      "貝里斯",
-      1.3
-     ]
-    ],
-    "sectors": [
-     [
-      "科技",
-      60.7
-     ],
-     [
-      "金融服務",
-      9.62
-     ],
-     [
-      "工業",
-      6.62
-     ],
-     [
-      "周期性消費",
-      5.83
-     ],
-     [
-      "通訊服務",
-      4.72
-     ],
-     [
-      "健康護理",
-      4.63
-     ],
-     [
-      "基礎原物料",
-      2.29
-     ],
-     [
-      "防禦性消費",
-      2.26
-     ],
-     [
-      "能源",
-      1.84
-     ],
-     [
-      "公用事業",
-      0.8
-     ]
-    ],
-    "top10": [
-     [
-      "施羅德環球基金系列-環球可轉換債券(美元)C-累積",
-      11.58
-     ],
-     [
-      "PIMCO美國股票增益基金-機構H級類別(累積股份)",
-      8.95
-     ],
-     [
-      "復華華人世紀基金",
-      7.43
-     ],
-     [
-      "VANGUARD S&P 500",
-      6.45
-     ],
-     [
-      "摩根新興市場本地貨幣債券基金",
-      5.41
-     ],
-     [
-      "PIMCO多元收益債券基金-機構H級類別(累積股份)",
-      4.66
-     ],
-     [
-      "元大台灣卓越50基金",
-      4.65
-     ],
-     [
-      "安聯台灣科技基金",
-      4.35
-     ],
-     [
-      "富達基金-亞洲成長趨勢基金 (Y股累計美元)",
-      4.14
-     ],
-     [
-      "施羅德環球基金系列-環球收息債券(美元)C-累積",
-      3.62
-     ]
-    ]
-   },
-   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/CSI090",
-   "group": "目標日期",
-   "tags": [
-    "組合基金",
-    "中國曝險 5%"
-   ],
-   "notes": [],
-   "etfs": [
-    {
-     "code": "AOR",
-     "name": "iShares 成長配置 60/40",
-     "market": "US",
-     "match": "diy",
-     "note": "目標 2029 年，目前股票約 63%；台灣沒有目標日期 ETF，越接近目標年越該往債券多的那檔移"
-    },
-    {
-     "code": "AOA",
-     "name": "iShares 積極配置 80/20",
-     "market": "US",
-     "match": "diy",
-     "note": ""
-    }
-   ],
-   "mix": {
-    "stock": 57.8,
-    "bond": 43.1,
-    "tw": 14.8,
-    "cn": 4.9,
-    "tech": 60.7
-   }
-  },
-  {
-   "id": "ALI087",
-   "name": "【好好退休】安聯四季雙收入息組合基金-R類型(累積)-新臺幣",
-   "company": "安聯證券投資信託股份有限公司",
-   "tisaType": "好好退休",
-   "fundType": "平衡型",
-   "msCategory": "新台幣平衡型股債混合",
-   "region": "全球",
-   "inception": "2021/09/23",
-   "risk": 3,
-   "morningstar": 3,
-   "currency": "TWD",
-   "nav": 15.27,
-   "navDate": "2026/12/01",
-   "change": 0.53,
-   "aum": 10944364116.05,
-   "sharpe": 1.41,
-   "stdev1y": 10.96,
-   "ret": {
-    "quarter": 0.26,
-    "half": 3.25,
-    "one": 17.48,
-    "two": 27.68,
-    "three": 53.75,
-    "five": 53.75,
-    "beginning": 57.47
-   },
-   "ytd": 13.54698,
-   "rsp": {
-    "one": 6.2,
-    "two": 16.52,
-    "three": 23.36,
-    "five": 38.36
-   },
-   "fee": "1.00%",
-   "portfolio": {
-    "assets": [
-     [
-      "股票",
-      58.88
-     ],
-     [
-      "債券",
-      34.36
-     ],
-     [
-      "現金",
-      4.97
-     ],
-     [
-      "可換股債券",
-      1.8
-     ],
-     [
-      "優先股",
-      0.02
-     ],
-     [
-      "其他",
-      -0.03
-     ]
-    ],
-    "date": "2026/09/30",
-    "countries": [
-     [
-      "美國",
-      56.68
-     ],
-     [
-      "台灣",
-      12.42
-     ],
-     [
-      "日本",
-      3.53
-     ],
-     [
-      "英國",
-      3.0
-     ],
-     [
-      "中國",
-      1.88
-     ],
-     [
-      "貝里斯",
-      1.69
-     ],
-     [
-      "德國",
-      1.3
-     ],
-     [
-      "墨西哥",
-      1.23
-     ],
-     [
-      "法國",
-      1.07
-     ],
-     [
-      "加拿大",
-      0.99
-     ]
-    ],
-    "sectors": [
-     [
-      "科技",
-      50.88
-     ],
-     [
-      "金融服務",
-      8.37
-     ],
-     [
-      "健康護理",
-      7.4
-     ],
-     [
-      "通訊服務",
-      7.16
-     ],
-     [
-      "周期性消費",
-      6.91
-     ],
-     [
-      "工業",
-      6.88
-     ],
-     [
-      "防禦性消費",
-      4.45
-     ],
-     [
-      "能源",
-      3.2
-     ],
-     [
-      "基礎原物料",
-      2.29
-     ],
-     [
-      "公用事業",
-      1.71
-     ]
-    ],
-    "top10": [
-     [
-      "VANGUARD S&P 500 ETF",
-      18.25
-     ],
-     [
-      "Invesco QQQ Trust Se",
-      7.13
-     ],
-     [
-      "ISHARES BARCLAYS 3-7",
-      6.72
-     ],
-     [
-      "元大台灣卓越50基金",
-      4.79
-     ],
-     [
-      "安聯台灣科技基金",
-      3.68
-     ],
-     [
-      "ISHARES HIGH DIVIDEN",
-      3.6
-     ],
-     [
-      "ISHARES RUSSELL 1000",
-      3.11
-     ],
-     [
-      "ISHARES MSCI JAPAN E",
-      2.62
-     ],
-     [
-      "安聯台灣大壩基金-A類型-新臺幣",
-      2.41
-     ],
-     [
-      "PIMCO全球投資級別債券基金-機構H級類別(累積股份)",
-      2.36
-     ]
-    ]
-   },
-   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/ALI087",
-   "group": "股債平衡-穩健",
-   "tags": [
-    "組合基金"
-   ],
-   "notes": [],
-   "etfs": [
-    {
-     "code": "AOR",
-     "name": "iShares 成長配置 60/40",
-     "market": "US",
-     "match": "close",
-     "note": "本基金股票約 60%"
-    },
-    {
-     "code": "AOM",
-     "name": "iShares 穩健配置 40/60",
-     "market": "US",
-     "match": "close",
-     "note": ""
-    }
-   ],
-   "mix": {
-    "stock": 58.9,
-    "bond": 36.2,
-    "tw": 12.4,
-    "cn": 1.9,
-    "tech": 50.9
-   }
-  },
-  {
-   "id": "CSI103",
-   "name": "【好好退休】國泰泰享退系列２０２９目標日期組合證券投資信託基金R",
-   "company": "國泰證券投資信託股份有限公司",
-   "tisaType": "好好退休",
-   "fundType": "平衡型",
-   "msCategory": "目標期限 2026-2030",
-   "region": "全球",
-   "inception": "2021/09/23",
-   "risk": 3,
-   "morningstar": 5,
-   "currency": "TWD",
-   "nav": 18.8406,
-   "navDate": "2026/12/01",
-   "change": 0.64,
-   "aum": 6952763801.76,
-   "sharpe": 0.88,
-   "stdev1y": 18.67,
-   "ret": {
-    "quarter": -1.58,
-    "half": -0.78,
-    "one": 17.36,
-    "two": 28.84,
-    "three": 57.31,
-    "five": 51.61,
-    "beginning": 52.9
-   },
-   "ytd": 13.8234,
-   "rsp": {
-    "one": 3.65,
-    "two": 15.85,
-    "three": 23.49,
-    "five": 38.31
+    "one": 7.67,
+    "two": 24.26,
+    "three": 35.36,
+    "five": 58.45
    },
    "fee": "0.45%",
    "portfolio": {
     "assets": [
      [
       "股票",
-      57.76
+      89.6
      ],
      [
       "債券",
-      32.33
+      9.9
      ],
      [
       "可換股債券",
-      10.74
-     ],
-     [
-      "其他",
-      2.32
+      2.7
      ],
      [
       "優先股",
-      0.11
+      0.03
      ],
      [
       "現金",
-      -3.25
+      -0.83
+     ],
+     [
+      "其他",
+      -1.4
      ]
     ],
     "date": "2026/09/30",
     "countries": [
      [
       "美國",
-      42.57
+      50.99
      ],
      [
       "台灣",
-      14.85
+      23.14
      ],
      [
       "日本",
-      6.07
-     ],
-     [
-      "中國",
-      4.87
+      6.49
      ],
      [
       "韓國",
-      3.72
+      4.13
+     ],
+     [
+      "中國",
+      3.11
      ],
      [
       "英國",
-      2.39
+      1.35
      ],
      [
-      "墨西哥",
-      1.57
+      "印度",
+      1.0
      ],
      [
       "德國",
-      1.54
+      0.91
      ],
      [
       "澳大利亞",
-      1.37
+      0.79
      ],
      [
-      "貝里斯",
-      1.3
+      "荷蘭",
+      0.61
      ]
     ],
     "sectors": [
      [
       "科技",
-      60.7
+      57.37
      ],
      [
       "金融服務",
-      9.62
-     ],
-     [
-      "工業",
-      6.62
+      10.61
      ],
      [
       "周期性消費",
-      5.83
+      6.32
+     ],
+     [
+      "工業",
+      6.22
      ],
      [
       "通訊服務",
-      4.72
+      5.73
      ],
      [
       "健康護理",
-      4.63
-     ],
-     [
-      "基礎原物料",
-      2.29
+      5.0
      ],
      [
       "防禦性消費",
-      2.26
+      2.64
+     ],
+     [
+      "基礎原物料",
+      2.1
      ],
      [
       "能源",
-      1.84
+      2.04
      ],
      [
       "公用事業",
-      0.8
+      1.13
      ]
     ],
     "top10": [
      [
-      "施羅德環球基金系列-環球可轉換債券(美元)C-累積",
-      11.58
-     ],
-     [
-      "PIMCO美國股票增益基金-機構H級類別(累積股份)",
-      8.95
-     ],
-     [
-      "復華華人世紀基金",
-      7.43
-     ],
-     [
       "VANGUARD S&P 500",
-      6.45
-     ],
-     [
-      "摩根新興市場本地貨幣債券基金",
-      5.41
-     ],
-     [
-      "PIMCO多元收益債券基金-機構H級類別(累積股份)",
-      4.66
+      19.17
      ],
      [
       "元大台灣卓越50基金",
-      4.65
+      9.01
      ],
      [
-      "安聯台灣科技基金",
-      4.35
+      "富邦台灣釆吉50基金",
+      6.75
      ],
      [
-      "富達基金-亞洲成長趨勢基金 (Y股累計美元)",
-      4.14
+      "復華華人世紀基金",
+      5.72
      ],
      [
-      "施羅德環球基金系列-環球收息債券(美元)C-累積",
-      3.62
+      "ISHARES MSCI ACW",
+      5.35
+     ],
+     [
+      "摩根基金 - 環球新興市場機會基金 - JPM環球新興市場機會(美元) - I股(累計)",
+      4.73
+     ],
+     [
+      "VANG FTSE AL $A",
+      4.38
+     ],
+     [
+      "PIMCO美國股票增益基金-機構H級類別(累積股份)",
+      4.36
+     ],
+     [
+      "ISHARES-C S&P500",
+      4.34
+     ],
+     [
+      "WISDOMTREE JPN H",
+      3.96
      ]
     ]
    },
-   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/CSI103",
+   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/CSI093",
    "group": "目標日期",
    "tags": [
     "組合基金",
-    "中國曝險 5%"
+    "中國曝險 3%"
    ],
    "notes": [],
    "etfs": [
-    {
-     "code": "AOR",
-     "name": "iShares 成長配置 60/40",
-     "market": "US",
-     "match": "diy",
-     "note": "目標 2029 年，目前股票約 63%；台灣沒有目標日期 ETF，越接近目標年越該往債券多的那檔移"
-    },
     {
      "code": "AOA",
      "name": "iShares 積極配置 80/20",
      "market": "US",
      "match": "diy",
+     "note": "目標 2049 年，目前股票約 91%；台灣沒有目標日期 ETF，越接近目標年越該往債券多的那檔移"
+    },
+    {
+     "code": "AOR",
+     "name": "iShares 成長配置 60/40",
+     "market": "US",
+     "match": "diy",
      "note": ""
     }
    ],
    "mix": {
-    "stock": 57.8,
-    "bond": 43.1,
-    "tw": 14.8,
-    "cn": 4.9,
-    "tech": 60.7
+    "stock": 89.6,
+    "bond": 12.6,
+    "tw": 23.1,
+    "cn": 3.1,
+    "tech": 57.4
    }
   },
   {
-   "id": "BRI023",
-   "name": "【好好退休】貝萊德享退休系列2050目標日期組合基金-R類型",
-   "company": "貝萊德證券投資信託股份有限公司",
+   "id": "CSI105",
+   "name": "【好好退休】國泰泰享退系列２０４９目標日期組合證券投資信託基金R",
+   "company": "國泰證券投資信託股份有限公司",
    "tisaType": "好好退休",
    "fundType": "平衡型",
    "msCategory": "目標期限 2046+",
    "region": "全球",
    "inception": "2021/09/23",
-   "risk": 3,
+   "risk": 4,
    "morningstar": 3,
    "currency": "TWD",
-   "nav": 16.3,
-   "navDate": "2026/12/01",
-   "change": 0.62,
-   "aum": 338567256.0,
-   "sharpe": 1.48,
-   "stdev1y": 10.19,
+   "nav": 24.2924,
+   "navDate": "2026/12/02",
+   "change": -0.03,
+   "aum": 7668241854.45,
+   "sharpe": 0.8,
+   "stdev1y": 22.21,
    "ret": {
-    "quarter": 0.43,
-    "half": 4.39,
-    "one": 17.06,
-    "two": 30.68,
-    "three": 63.51,
-    "five": 61.9,
-    "beginning": 64.0
+    "quarter": -6.76,
+    "half": -9.84,
+    "one": 18.19,
+    "two": 31.76,
+    "three": 67.2,
+    "five": 71.43,
+    "beginning": 72.19
    },
-   "ytd": 13.88889,
+   "ytd": 16.10568,
    "rsp": {
-    "one": 6.82,
-    "two": 17.69,
-    "three": 26.37,
-    "five": 43.61
+    "one": 7.45,
+    "two": 23.77,
+    "three": 34.55,
+    "five": 56.87
    },
-   "fee": "0.50%",
-   "portfolio": {
-    "assets": [
-     [
-      "現金",
-      49.7
-     ],
-     [
-      "股票",
-      32.61
-     ],
-     [
-      "債券",
-      17.68
-     ],
-     [
-      "其他",
-      0.01
-     ]
-    ],
-    "date": "2026/10/31",
-    "countries": [
-     [
-      "美國",
-      41.79
-     ],
-     [
-      "台灣",
-      11.28
-     ],
-     [
-      "中國",
-      7.02
-     ],
-     [
-      "韓國",
-      4.91
-     ],
-     [
-      "日本",
-      4.23
-     ],
-     [
-      "印度",
-      3.15
-     ],
-     [
-      "英國",
-      3.04
-     ],
-     [
-      "加拿大",
-      2.42
-     ],
-     [
-      "法國",
-      2.05
-     ],
-     [
-      "德國",
-      2.02
-     ]
-    ],
-    "sectors": [
-     [
-      "科技",
-      39.06
-     ],
-     [
-      "金融服務",
-      16.17
-     ],
-     [
-      "工業",
-      8.92
-     ],
-     [
-      "周期性消費",
-      7.72
-     ],
-     [
-      "健康護理",
-      7.52
-     ],
-     [
-      "通訊服務",
-      6.32
-     ],
-     [
-      "防禦性消費",
-      4.1
-     ],
-     [
-      "能源",
-      3.73
-     ],
-     [
-      "基礎原物料",
-      3.02
-     ],
-     [
-      "公用事業",
-      2.03
-     ]
-    ],
-    "top10": [
-     [
-      "ISHARES MSCI ACWI UCITS USD ETF",
-      9.52
-     ],
-     [
-      "ISHARES MSCI ACWI ETF",
-      9.47
-     ],
-     [
-      "ISHARES GLOBAL AGGREGATE BON USD_D",
-      6.23
-     ],
-     [
-      "ISHARES MSCI ALL COUNTRY ASIA EX J",
-      6.03
-     ],
-     [
-      "ISHARES JPM USD ASIA CREDIT BOND",
-      5.34
-     ],
-     [
-      "ISHARES CORE MSCI WORLD UCITS ETF",
-      4.8
-     ],
-     [
-      "iShares Core Intl Aggregate Bnd ET",
-      3.4
-     ],
-     [
-      "ISHARES US AGGREGATE BOND AG CACC",
-      2.83
-     ],
-     [
-      "BLACKROCK BAOLI FUND",
-      2.06
-     ],
-     [
-      "ISH MSCI TAIWN ETF USD DIST",
-      0.89
-     ]
-    ]
-   },
-   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/BRI023",
-   "group": "目標日期",
-   "tags": [
-    "組合基金",
-    "中國曝險 7%"
-   ],
-   "notes": [],
-   "etfs": [
-    {
-     "code": "AOK",
-     "name": "iShares 保守配置 30/70",
-     "market": "US",
-     "match": "diy",
-     "note": "目標 2050 年，目前股票約 33%；台灣沒有目標日期 ETF，越接近目標年越該往債券多的那檔移"
-    },
-    {
-     "code": "AOM",
-     "name": "iShares 穩健配置 40/60",
-     "market": "US",
-     "match": "diy",
-     "note": ""
-    }
-   ],
-   "mix": {
-    "stock": 32.6,
-    "bond": 17.7,
-    "tw": 11.3,
-    "cn": 7.0,
-    "tech": 39.1
-   }
-  },
-  {
-   "id": "FTS091",
-   "name": "【好好退休】富蘭克林華美退休傘型證券投資信託基金之目標2027組合證券投資信託基金R類型",
-   "company": "富蘭克林華美證券投資信託股份有限公司",
-   "tisaType": "好好退休",
-   "fundType": "債券型",
-   "msCategory": "目標期限 2026-2030",
-   "region": "全球",
-   "inception": "2021/09/23",
-   "risk": 3,
-   "morningstar": 4,
-   "currency": "TWD",
-   "nav": 14.19,
-   "navDate": "2026/12/01",
-   "change": 0.78,
-   "aum": 181345138.46,
-   "sharpe": 1.19,
-   "stdev1y": 12.21,
-   "ret": {
-    "quarter": 0.83,
-    "half": 3.86,
-    "one": 16.25,
-    "two": 19.9,
-    "three": 38.95,
-    "five": 43.05,
-    "beginning": 45.64
-   },
-   "ytd": 13.7931,
-   "rsp": {
-    "one": 6.28,
-    "two": 13.86,
-    "three": 18.24,
-    "five": 27.05
-   },
-   "fee": "0.40%",
+   "fee": "0.81%",
    "portfolio": {
     "assets": [
      [
       "股票",
-      61.07
+      89.6
      ],
      [
       "債券",
-      28.54
-     ],
-     [
-      "現金",
-      6.99
+      9.9
      ],
      [
       "可換股債券",
-      3.07
+      2.7
      ],
      [
       "優先股",
-      0.54
+      0.03
+     ],
+     [
+      "現金",
+      -0.83
      ],
      [
       "其他",
-      -0.21
+      -1.4
      ]
     ],
     "date": "2026/09/30",
     "countries": [
      [
       "美國",
-      62.81
+      50.99
      ],
      [
       "台灣",
-      9.46
+      23.14
      ],
      [
       "日本",
-      7.71
+      6.49
      ],
      [
       "韓國",
-      2.74
+      4.13
      ],
      [
       "中國",
-      1.78
+      3.11
      ],
      [
       "英國",
-      1.76
-     ],
-     [
-      "加拿大",
-      1.67
-     ],
-     [
-      "荷蘭",
-      1.57
-     ],
-     [
-      "澳大利亞",
-      1.25
+      1.35
      ],
      [
       "印度",
-      0.95
+      1.0
+     ],
+     [
+      "德國",
+      0.91
+     ],
+     [
+      "澳大利亞",
+      0.79
+     ],
+     [
+      "荷蘭",
+      0.61
      ]
     ],
     "sectors": [
      [
       "科技",
-      56.06
+      57.37
      ],
      [
       "金融服務",
-      9.14
-     ],
-     [
-      "工業",
-      8.82
-     ],
-     [
-      "通訊服務",
-      5.76
+      10.61
      ],
      [
       "周期性消費",
-      5.41
+      6.32
+     ],
+     [
+      "工業",
+      6.22
+     ],
+     [
+      "通訊服務",
+      5.73
      ],
      [
       "健康護理",
-      5.04
+      5.0
      ],
      [
       "防禦性消費",
-      2.86
+      2.64
      ],
      [
       "基礎原物料",
-      2.52
+      2.1
      ],
      [
       "能源",
-      2.08
+      2.04
      ],
      [
       "公用事業",
-      1.37
+      1.13
      ]
     ],
     "top10": [
      [
-      "iShares安碩核心40/60穩健配置",
-      18.82
-     ],
-     [
-      "富蘭克林華美多重資產收益基金-美元累積型",
-      13.02
-     ],
-     [
-      "富蘭克林華美亞太平衡基金-美元(累積型)",
-      10.94
-     ],
-     [
-      "iShares安碩核心80/20積極配置",
-      10.25
-     ],
-     [
-      "iShares安碩iBoxx美元高收益公",
-      8.81
-     ],
-     [
-      "先鋒全世界股票ETF",
-      7.76
-     ],
-     [
-      "VanEck半導體ETF",
-      4.98
-     ],
-     [
-      "iShares Nasdaq Top 30 Stocks",
-      4.82
+      "VANGUARD S&P 500",
+      19.17
      ],
      [
       "元大台灣卓越50基金",
-      4.01
+      9.01
      ],
      [
-      "State Street SPDR彭博可轉換",
-      3.55
+      "富邦台灣釆吉50基金",
+      6.75
+     ],
+     [
+      "復華華人世紀基金",
+      5.72
+     ],
+     [
+      "ISHARES MSCI ACW",
+      5.35
+     ],
+     [
+      "摩根基金 - 環球新興市場機會基金 - JPM環球新興市場機會(美元) - I股(累計)",
+      4.73
+     ],
+     [
+      "VANG FTSE AL $A",
+      4.38
+     ],
+     [
+      "PIMCO美國股票增益基金-機構H級類別(累積股份)",
+      4.36
+     ],
+     [
+      "ISHARES-C S&P500",
+      4.34
+     ],
+     [
+      "WISDOMTREE JPN H",
+      3.96
      ]
     ]
    },
-   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/FTS091",
+   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/CSI105",
+   "group": "目標日期",
+   "tags": [
+    "組合基金",
+    "中國曝險 3%"
+   ],
+   "notes": [],
+   "etfs": [
+    {
+     "code": "AOA",
+     "name": "iShares 積極配置 80/20",
+     "market": "US",
+     "match": "diy",
+     "note": "目標 2049 年，目前股票約 91%；台灣沒有目標日期 ETF，越接近目標年越該往債券多的那檔移"
+    },
+    {
+     "code": "AOR",
+     "name": "iShares 成長配置 60/40",
+     "market": "US",
+     "match": "diy",
+     "note": ""
+    }
+   ],
+   "mix": {
+    "stock": 89.6,
+    "bond": 12.6,
+    "tw": 23.1,
+    "cn": 3.1,
+    "tech": 57.4
+   }
+  },
+  {
+   "id": "FTS092",
+   "name": "【好好退休】富蘭克林華美退休傘型證券投資信託基金之目標2037組合證券投資信託基金R類型",
+   "company": "富蘭克林華美證券投資信託股份有限公司",
+   "tisaType": "好好退休",
+   "fundType": "股票型",
+   "msCategory": "目標期限 2036-2040",
+   "region": "全球",
+   "inception": "2021/09/23",
+   "risk": 4,
+   "morningstar": 3,
+   "currency": "TWD",
+   "nav": 15.21,
+   "navDate": "2026/12/02",
+   "change": -0.13,
+   "aum": 671972321.37,
+   "sharpe": 0.99,
+   "stdev1y": 15.21,
+   "ret": {
+    "quarter": -3.46,
+    "half": -3.33,
+    "one": 16.36,
+    "two": 19.87,
+    "three": 42.94,
+    "five": 48.28,
+    "beginning": 51.25
+   },
+   "ytd": 15.46708,
+   "rsp": {
+    "one": 8.92,
+    "two": 20.1,
+    "three": 25.31,
+    "five": 36.29
+   },
+   "fee": "0.50%",
+   "portfolio": {
+    "assets": [
+     [
+      "股票",
+      80.22
+     ],
+     [
+      "債券",
+      16.26
+     ],
+     [
+      "現金",
+      3.55
+     ],
+     [
+      "可換股債券",
+      0.17
+     ],
+     [
+      "其他",
+      -0.2
+     ]
+    ],
+    "date": "2026/09/30",
+    "countries": [
+     [
+      "美國",
+      61.52
+     ],
+     [
+      "台灣",
+      10.24
+     ],
+     [
+      "日本",
+      6.06
+     ],
+     [
+      "英國",
+      4.38
+     ],
+     [
+      "加拿大",
+      1.81
+     ],
+     [
+      "韓國",
+      1.55
+     ],
+     [
+      "中國",
+      1.52
+     ],
+     [
+      "澳大利亞",
+      1.4
+     ],
+     [
+      "荷蘭",
+      1.32
+     ],
+     [
+      "瑞士",
+      1.32
+     ]
+    ],
+    "sectors": [
+     [
+      "科技",
+      52.14
+     ],
+     [
+      "金融服務",
+      10.49
+     ],
+     [
+      "工業",
+      7.77
+     ],
+     [
+      "通訊服務",
+      6.77
+     ],
+     [
+      "周期性消費",
+      6.31
+     ],
+     [
+      "健康護理",
+      5.55
+     ],
+     [
+      "防禦性消費",
+      3.51
+     ],
+     [
+      "基礎原物料",
+      2.48
+     ],
+     [
+      "能源",
+      2.42
+     ],
+     [
+      "公用事業",
+      1.45
+     ]
+    ],
+    "top10": [
+     [
+      "先鋒全世界股票ETF",
+      18.26
+     ],
+     [
+      "iShares安碩核心80/20積極配置",
+      14.4
+     ],
+     [
+      "iShares MSCI ACWI ETF",
+      11.75
+     ],
+     [
+      "富蘭克林華美多重資產收益基金-美元累積型",
+      9.99
+     ],
+     [
+      "iShares Nasdaq Top 30 Stocks",
+      9.07
+     ],
+     [
+      "VanEck半導體ETF",
+      8.45
+     ],
+     [
+      "元大台灣卓越50基金",
+      7.55
+     ],
+     [
+      "PIMCO全球債券基金-機構H級類別美元(原幣曝險)-累積股",
+      5.58
+     ],
+     [
+      "景順QQQ ETF",
+      2.4
+     ],
+     [
+      "iShares MSCI日本ETF",
+      1.8
+     ]
+    ]
+   },
+   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/FTS092",
    "group": "目標日期",
    "tags": [
     "組合基金"
@@ -10841,26 +7981,688 @@
    "notes": [],
    "etfs": [
     {
-     "code": "AOR",
-     "name": "iShares 成長配置 60/40",
-     "market": "US",
-     "match": "diy",
-     "note": "目標 2027 年，目前股票約 63%；台灣沒有目標日期 ETF，越接近目標年越該往債券多的那檔移"
-    },
-    {
      "code": "AOA",
      "name": "iShares 積極配置 80/20",
+     "market": "US",
+     "match": "diy",
+     "note": "目標 2037 年，目前股票約 80%；台灣沒有目標日期 ETF，越接近目標年越該往債券多的那檔移"
+    },
+    {
+     "code": "AOR",
+     "name": "iShares 成長配置 60/40",
      "market": "US",
      "match": "diy",
      "note": ""
     }
    ],
    "mix": {
-    "stock": 61.1,
-    "bond": 31.6,
-    "tw": 9.5,
-    "cn": 1.8,
-    "tech": 56.1
+    "stock": 80.2,
+    "bond": 16.4,
+    "tw": 10.2,
+    "cn": 1.5,
+    "tech": 52.1
+   }
+  },
+  {
+   "id": "CSI096",
+   "name": "【好享退-國泰2039】國泰泰享退系列2039目標日期組合基金P",
+   "company": "國泰證券投資信託股份有限公司",
+   "tisaType": "好享退",
+   "fundType": "平衡型",
+   "msCategory": "目標期限 2036-2040",
+   "region": "全球",
+   "inception": "2019/07/25",
+   "risk": 4,
+   "morningstar": 5,
+   "currency": "TWD",
+   "nav": 23.0966,
+   "navDate": "2026/12/02",
+   "change": 0.05,
+   "aum": 6062319325.44,
+   "sharpe": 0.73,
+   "stdev1y": 20.24,
+   "ret": {
+    "quarter": -6.43,
+    "half": -9.6,
+    "one": 15.29,
+    "two": 27.0,
+    "three": 59.25,
+    "five": 67.34,
+    "beginning": 129.13
+   },
+   "ytd": 13.37919,
+   "rsp": {
+    "one": 5.7,
+    "two": 19.67,
+    "three": 29.38,
+    "five": 49.98
+   },
+   "fee": "0.35%",
+   "portfolio": {
+    "assets": [
+     [
+      "股票",
+      76.26
+     ],
+     [
+      "債券",
+      19.51
+     ],
+     [
+      "可換股債券",
+      7.64
+     ],
+     [
+      "其他",
+      0.62
+     ],
+     [
+      "優先股",
+      0.07
+     ],
+     [
+      "現金",
+      -4.1
+     ]
+    ],
+    "date": "2026/09/30",
+    "countries": [
+     [
+      "美國",
+      44.8
+     ],
+     [
+      "台灣",
+      17.37
+     ],
+     [
+      "日本",
+      5.85
+     ],
+     [
+      "韓國",
+      4.28
+     ],
+     [
+      "中國",
+      3.94
+     ],
+     [
+      "貝里斯",
+      2.65
+     ],
+     [
+      "墨西哥",
+      1.6
+     ],
+     [
+      "印度",
+      1.49
+     ],
+     [
+      "德國",
+      1.33
+     ],
+     [
+      "英國",
+      1.28
+     ]
+    ],
+    "sectors": [
+     [
+      "科技",
+      57.17
+     ],
+     [
+      "金融服務",
+      10.72
+     ],
+     [
+      "周期性消費",
+      6.4
+     ],
+     [
+      "工業",
+      6.35
+     ],
+     [
+      "通訊服務",
+      5.58
+     ],
+     [
+      "健康護理",
+      4.99
+     ],
+     [
+      "防禦性消費",
+      2.57
+     ],
+     [
+      "基礎原物料",
+      2.17
+     ],
+     [
+      "能源",
+      2.06
+     ],
+     [
+      "公用事業",
+      1.15
+     ]
+    ],
+    "top10": [
+     [
+      "VANGUARD S&P 500",
+      18.78
+     ],
+     [
+      "施羅德環球基金系列-環球可轉換債券(美元)C-累積",
+      8.23
+     ],
+     [
+      "元大台灣卓越50基金",
+      6.89
+     ],
+     [
+      "PIMCO多元收益債券基金-機構H級類別(累積股份)",
+      5.92
+     ],
+     [
+      "復華華人世紀基金",
+      5.43
+     ],
+     [
+      "摩根基金 - 環球新興市場機會基金 - JPM環球新興市場機會(美元) - I股(累計)",
+      4.6
+     ],
+     [
+      "ISHARES MSCI ACW",
+      4.41
+     ],
+     [
+      "PIMCO新興市場本地貨幣債券基金-機構H級類別-累積股份",
+      3.86
+     ],
+     [
+      "富邦台灣釆吉50基金",
+      3.55
+     ],
+     [
+      "ISHARES-C S&P500",
+      3.54
+     ]
+    ]
+   },
+   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/CSI096",
+   "group": "目標日期",
+   "tags": [
+    "組合基金",
+    "中國曝險 4%"
+   ],
+   "notes": [],
+   "etfs": [
+    {
+     "code": "AOA",
+     "name": "iShares 積極配置 80/20",
+     "market": "US",
+     "match": "diy",
+     "note": "目標 2039 年，目前股票約 80%；台灣沒有目標日期 ETF，越接近目標年越該往債券多的那檔移"
+    },
+    {
+     "code": "AOR",
+     "name": "iShares 成長配置 60/40",
+     "market": "US",
+     "match": "diy",
+     "note": ""
+    }
+   ],
+   "mix": {
+    "stock": 76.3,
+    "bond": 27.2,
+    "tw": 17.4,
+    "cn": 3.9,
+    "tech": 57.2
+   }
+  },
+  {
+   "id": "CSI104",
+   "name": "【好好退休】國泰泰享退系列２０３９目標日期組合證券投資信託基金R",
+   "company": "國泰證券投資信託股份有限公司",
+   "tisaType": "好好退休",
+   "fundType": "平衡型",
+   "msCategory": "目標期限 2036-2040",
+   "region": "全球",
+   "inception": "2021/09/23",
+   "risk": 4,
+   "morningstar": 4,
+   "currency": "TWD",
+   "nav": 22.4871,
+   "navDate": "2026/12/02",
+   "change": 0.05,
+   "aum": 6062319325.44,
+   "sharpe": 0.72,
+   "stdev1y": 20.24,
+   "ret": {
+    "quarter": -6.5,
+    "half": -9.73,
+    "one": 14.97,
+    "two": 26.3,
+    "three": 57.89,
+    "five": 65.51,
+    "beginning": 65.42
+   },
+   "ytd": 13.09179,
+   "rsp": {
+    "one": 5.54,
+    "two": 19.3,
+    "three": 28.77,
+    "five": 48.83
+   },
+   "fee": "0.63%",
+   "portfolio": {
+    "assets": [
+     [
+      "股票",
+      76.26
+     ],
+     [
+      "債券",
+      19.51
+     ],
+     [
+      "可換股債券",
+      7.64
+     ],
+     [
+      "其他",
+      0.62
+     ],
+     [
+      "優先股",
+      0.07
+     ],
+     [
+      "現金",
+      -4.1
+     ]
+    ],
+    "date": "2026/09/30",
+    "countries": [
+     [
+      "美國",
+      44.8
+     ],
+     [
+      "台灣",
+      17.37
+     ],
+     [
+      "日本",
+      5.85
+     ],
+     [
+      "韓國",
+      4.28
+     ],
+     [
+      "中國",
+      3.94
+     ],
+     [
+      "貝里斯",
+      2.65
+     ],
+     [
+      "墨西哥",
+      1.6
+     ],
+     [
+      "印度",
+      1.49
+     ],
+     [
+      "德國",
+      1.33
+     ],
+     [
+      "英國",
+      1.28
+     ]
+    ],
+    "sectors": [
+     [
+      "科技",
+      57.17
+     ],
+     [
+      "金融服務",
+      10.72
+     ],
+     [
+      "周期性消費",
+      6.4
+     ],
+     [
+      "工業",
+      6.35
+     ],
+     [
+      "通訊服務",
+      5.58
+     ],
+     [
+      "健康護理",
+      4.99
+     ],
+     [
+      "防禦性消費",
+      2.57
+     ],
+     [
+      "基礎原物料",
+      2.17
+     ],
+     [
+      "能源",
+      2.06
+     ],
+     [
+      "公用事業",
+      1.15
+     ]
+    ],
+    "top10": [
+     [
+      "VANGUARD S&P 500",
+      18.78
+     ],
+     [
+      "施羅德環球基金系列-環球可轉換債券(美元)C-累積",
+      8.23
+     ],
+     [
+      "元大台灣卓越50基金",
+      6.89
+     ],
+     [
+      "PIMCO多元收益債券基金-機構H級類別(累積股份)",
+      5.92
+     ],
+     [
+      "復華華人世紀基金",
+      5.43
+     ],
+     [
+      "摩根基金 - 環球新興市場機會基金 - JPM環球新興市場機會(美元) - I股(累計)",
+      4.6
+     ],
+     [
+      "ISHARES MSCI ACW",
+      4.41
+     ],
+     [
+      "PIMCO新興市場本地貨幣債券基金-機構H級類別-累積股份",
+      3.86
+     ],
+     [
+      "富邦台灣釆吉50基金",
+      3.55
+     ],
+     [
+      "ISHARES-C S&P500",
+      3.54
+     ]
+    ]
+   },
+   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/CSI104",
+   "group": "目標日期",
+   "tags": [
+    "組合基金",
+    "中國曝險 4%"
+   ],
+   "notes": [],
+   "etfs": [
+    {
+     "code": "AOA",
+     "name": "iShares 積極配置 80/20",
+     "market": "US",
+     "match": "diy",
+     "note": "目標 2039 年，目前股票約 80%；台灣沒有目標日期 ETF，越接近目標年越該往債券多的那檔移"
+    },
+    {
+     "code": "AOR",
+     "name": "iShares 成長配置 60/40",
+     "market": "US",
+     "match": "diy",
+     "note": ""
+    }
+   ],
+   "mix": {
+    "stock": 76.3,
+    "bond": 27.2,
+    "tw": 17.4,
+    "cn": 3.9,
+    "tech": 57.2
+   }
+  },
+  {
+   "id": "ALI064",
+   "name": "【好享退-安聯積極型】安聯四季成長組合基金-P類型-新臺幣",
+   "company": "安聯證券投資信託股份有限公司",
+   "tisaType": "好享退",
+   "fundType": "股票型",
+   "msCategory": "新台幣進取型股債混合",
+   "region": "全球",
+   "inception": "2019/07/31",
+   "risk": 4,
+   "morningstar": 4,
+   "currency": "TWD",
+   "nav": 22.57,
+   "navDate": "2026/12/02",
+   "change": -0.04,
+   "aum": 18260088453.96,
+   "sharpe": 0.89,
+   "stdev1y": 15.36,
+   "ret": {
+    "quarter": -4.77,
+    "half": -5.49,
+    "one": 14.84,
+    "two": 28.34,
+    "three": 63.4,
+    "five": 70.37,
+    "beginning": 127.11
+   },
+   "ytd": 13.26582,
+   "rsp": {
+    "one": 8.18,
+    "two": 21.77,
+    "three": 32.16,
+    "five": 53.88
+   },
+   "fee": "0.50%",
+   "portfolio": {
+    "assets": [
+     [
+      "股票",
+      78.22
+     ],
+     [
+      "債券",
+      12.63
+     ],
+     [
+      "現金",
+      4.51
+     ],
+     [
+      "可換股債券",
+      4.17
+     ],
+     [
+      "其他",
+      0.4
+     ],
+     [
+      "優先股",
+      0.07
+     ]
+    ],
+    "date": "2026/09/30",
+    "countries": [
+     [
+      "美國",
+      60.43
+     ],
+     [
+      "台灣",
+      14.58
+     ],
+     [
+      "中國",
+      2.81
+     ],
+     [
+      "貝里斯",
+      2.3
+     ],
+     [
+      "日本",
+      1.95
+     ],
+     [
+      "英國",
+      1.34
+     ],
+     [
+      "墨西哥",
+      1.28
+     ],
+     [
+      "哥倫比亞",
+      0.97
+     ],
+     [
+      "波蘭",
+      0.88
+     ],
+     [
+      "捷克",
+      0.88
+     ]
+    ],
+    "sectors": [
+     [
+      "科技",
+      51.29
+     ],
+     [
+      "金融服務",
+      7.78
+     ],
+     [
+      "周期性消費",
+      7.52
+     ],
+     [
+      "通訊服務",
+      7.39
+     ],
+     [
+      "工業",
+      6.77
+     ],
+     [
+      "健康護理",
+      6.4
+     ],
+     [
+      "防禦性消費",
+      5.07
+     ],
+     [
+      "能源",
+      3.5
+     ],
+     [
+      "公用事業",
+      1.92
+     ],
+     [
+      "基礎原物料",
+      1.63
+     ]
+    ],
+    "top10": [
+     [
+      "VANGUARD S&P 500 ETF",
+      18.29
+     ],
+     [
+      "Invesco QQQ Trust Se",
+      14.69
+     ],
+     [
+      "元大台灣卓越50基金",
+      6.58
+     ],
+     [
+      "ISHARES CORE S&P 500",
+      6.19
+     ],
+     [
+      "ISHARES HIGH DIVIDEN",
+      4.98
+     ],
+     [
+      "JPMorgan BetaBuilders US Equity ETF",
+      4.64
+     ],
+     [
+      "安聯台灣科技基金",
+      4.57
+     ],
+     [
+      "施羅德環球基金系列-環球可轉換債券(美元)C-累積",
+      3.54
+     ],
+     [
+      "PIMCO新興市場債券基金-機構H級類別(累積股份)",
+      3.22
+     ],
+     [
+      "VanEck VECTORS SEMIC",
+      2.91
+     ]
+    ]
+   },
+   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/ALI064",
+   "group": "股債平衡-積極",
+   "tags": [
+    "組合基金"
+   ],
+   "notes": [],
+   "etfs": [
+    {
+     "code": "AOA",
+     "name": "iShares 積極配置 80/20",
+     "market": "US",
+     "match": "close",
+     "note": "本基金股票約 80%"
+    },
+    {
+     "code": "AOR",
+     "name": "iShares 成長配置 60/40",
+     "market": "US",
+     "match": "close",
+     "note": ""
+    }
+   ],
+   "mix": {
+    "stock": 78.2,
+    "bond": 16.8,
+    "tw": 14.6,
+    "cn": 2.8,
+    "tech": 51.3
    }
   },
   {
@@ -10875,9 +8677,9 @@
    "risk": 3,
    "morningstar": 4,
    "currency": "TWD",
-   "nav": 13.62,
-   "navDate": "2026/12/01",
-   "change": 0.89,
+   "nav": 13.66,
+   "navDate": "2026/12/02",
+   "change": 0.29,
    "aum": 5689470139.44,
    "sharpe": 1.0,
    "stdev1y": 13.3,
@@ -11076,224 +8878,438 @@
    }
   },
   {
-   "id": "CIT110",
-   "name": "【好享退-群益穩健型】群益全民優質樂退組合基金P(累積型-新台幣)",
-   "company": "群益證券投資信託股份有限公司",
-   "tisaType": "好享退",
-   "fundType": "平衡型",
-   "msCategory": "新台幣平衡型股債混合",
+   "id": "Pru058",
+   "name": "【好好退休】玉山策略成長ETF組合證券投資信託基金－新台幣R級別",
+   "company": "玉山證券投資信託股份有限公司",
+   "tisaType": "好好退休",
+   "fundType": "股票型",
+   "msCategory": "新台幣進取型股債混合",
    "region": "全球",
-   "inception": "2019/07/23",
-   "risk": 3,
-   "morningstar": 3,
+   "inception": "2021/09/23",
+   "risk": 4,
+   "morningstar": 4,
    "currency": "TWD",
-   "nav": 16.5091,
-   "navDate": "2026/12/01",
-   "change": 0.79,
-   "aum": 4318264838.5,
-   "sharpe": 0.87,
-   "stdev1y": 15.4,
+   "nav": 16.7951,
+   "navDate": "2026/12/02",
+   "change": 0.06,
+   "aum": 1230507031.13,
+   "sharpe": 0.74,
+   "stdev1y": 18.87,
    "ret": {
-    "quarter": -1.74,
-    "half": -0.02,
-    "one": 14.49,
-    "two": 22.44,
-    "three": 50.76,
-    "five": 45.19,
-    "beginning": 70.27
+    "quarter": -5.56,
+    "half": -6.32,
+    "one": 14.47,
+    "two": 24.36,
+    "three": 58.38,
+    "five": 64.89,
+    "beginning": 65.62
    },
-   "ytd": 11.34491,
+   "ytd": 13.6002,
    "rsp": {
-    "one": 3.15,
-    "two": 12.87,
-    "three": 19.64,
-    "five": 33.73
+    "one": 8.24,
+    "two": 20.42,
+    "three": 29.74,
+    "five": 49.36
    },
-   "fee": "0.40%",
+   "fee": "0.99%",
    "portfolio": {
     "assets": [
      [
       "股票",
-      54.29
-     ],
-     [
-      "可換股債券",
-      20.0
-     ],
-     [
-      "債券",
-      18.6
+      91.01
      ],
      [
       "現金",
-      7.58
-     ],
-     [
-      "優先股",
-      0.06
+      8.14
      ],
      [
       "其他",
-      -0.53
+      0.85
      ]
     ],
     "date": "2026/09/30",
     "countries": [
      [
       "美國",
-      46.58
+      57.92
      ],
      [
       "台灣",
-      12.22
-     ],
-     [
-      "中國",
-      4.82
+      13.98
      ],
      [
       "日本",
-      3.83
+      8.38
      ],
      [
       "韓國",
-      3.42
-     ],
-     [
-      "貝里斯",
-      2.83
-     ],
-     [
-      "印度",
-      1.82
+      4.71
      ],
      [
       "德國",
-      1.68
+      2.31
      ],
      [
-      "墨西哥",
-      1.6
+      "法國",
+      2.3
      ],
      [
-      "哥倫比亞",
-      1.35
+      "荷蘭",
+      1.83
+     ],
+     [
+      "中國",
+      1.5
+     ],
+     [
+      "英國",
+      1.05
+     ],
+     [
+      "西班牙",
+      0.95
      ]
     ],
     "sectors": [
      [
       "科技",
-      62.46
+      46.72
      ],
      [
       "金融服務",
-      7.44
+      11.77
      ],
      [
       "工業",
-      6.06
+      10.18
      ],
      [
       "周期性消費",
-      5.81
-     ],
-     [
-      "通訊服務",
-      5.59
+      7.28
      ],
      [
       "健康護理",
-      4.59
+      6.5
+     ],
+     [
+      "通訊服務",
+      6.36
      ],
      [
       "防禦性消費",
-      2.49
+      3.44
      ],
      [
       "能源",
-      2.03
+      2.57
      ],
      [
       "基礎原物料",
-      1.82
+      2.23
      ],
      [
       "公用事業",
-      1.0
+      1.71
      ]
     ],
     "top10": [
      [
-      "SS SPDR富時全球可轉債UCITS交易所交易基",
-      13.98
+      "iShares安碩核心標普500 ETF",
+      16.6
+     ],
+     [
+      "先鋒整體市場指數基金",
+      15.27
+     ],
+     [
+      "先鋒全世界股票ETF",
+      10.79
      ],
      [
       "iShares MSCI ACWI ETF",
-      10.61
+      7.49
      ],
      [
-      "iShares安碩核心標普500 ETF",
-      8.17
-     ],
-     [
-      "施羅德環球基金系列-環球可轉換債券(美元)C-累積",
-      6.7
-     ],
-     [
-      "Invesco Nasdaq 100 ETF",
-      6.5
-     ],
-     [
-      "瑞銀 (盧森堡) 新興市場債券基金 (美元) I-A1-累積",
-      4.77
+      "Amundi Euro Stoxx 50 UCITS E",
+      5.55
      ],
      [
       "安聯台灣科技基金",
-      4.7
+      5.52
      ],
      [
-      "富蘭克林坦伯頓全球投資系列-新興國家基金美元I(acc)",
-      4.4
+      "Invesco Nasdaq 100 ETF",
+      5.2
      ],
      [
-      "景順半導體ETF",
-      4.34
+      "VanEck半導體ETF",
+      4.97
      ],
      [
-      "瑞士隆奧亞洲價值債券基金-N累積(美元)",
-      3.93
+      "玉山科技島基金",
+      4.48
+     ],
+     [
+      "瀚亞投資-日本動力股票基金C(美元避險)",
+      3.87
      ]
     ]
    },
-   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/CIT110",
-   "group": "股債平衡-穩健",
+   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/Pru058",
+   "group": "全球股票",
    "tags": [
-    "組合基金",
-    "中國曝險 5%"
+    "組合基金"
    ],
    "notes": [],
    "etfs": [
     {
-     "code": "AOR",
-     "name": "iShares 成長配置 60/40",
+     "code": "VT",
+     "name": "Vanguard 全世界股票",
      "market": "US",
      "match": "close",
-     "note": "本基金股票約 64%"
+     "note": ""
     },
+    {
+     "code": "ACWI",
+     "name": "iShares MSCI ACWI",
+     "market": "US",
+     "match": "close",
+     "note": ""
+    },
+    {
+     "code": "00646",
+     "name": "元大S&P500",
+     "market": "TW",
+     "match": "diy",
+     "note": "台股可買的美股大盤（只有美國）"
+    }
+   ],
+   "mix": {
+    "stock": 91.0,
+    "bond": 0.0,
+    "tw": 14.0,
+    "cn": 1.5,
+    "tech": 46.7
+   }
+  },
+  {
+   "id": "ALI088",
+   "name": "【好好退休】安聯四季成長組合基金-R類型-新臺幣",
+   "company": "安聯證券投資信託股份有限公司",
+   "tisaType": "好好退休",
+   "fundType": "股票型",
+   "msCategory": "新台幣進取型股債混合",
+   "region": "全球",
+   "inception": "2021/09/23",
+   "risk": 4,
+   "morningstar": 4,
+   "currency": "TWD",
+   "nav": 17.02,
+   "navDate": "2026/12/02",
+   "change": -0.06,
+   "aum": 18260088453.96,
+   "sharpe": 0.86,
+   "stdev1y": 15.34,
+   "ret": {
+    "quarter": -4.85,
+    "half": -5.7,
+    "one": 14.36,
+    "two": 27.2,
+    "three": 61.22,
+    "five": 66.63,
+    "beginning": 69.48
+   },
+   "ytd": 12.83422,
+   "rsp": {
+    "one": 7.92,
+    "two": 21.17,
+    "three": 31.15,
+    "five": 51.91
+   },
+   "fee": "1.00%",
+   "portfolio": {
+    "assets": [
+     [
+      "股票",
+      78.22
+     ],
+     [
+      "債券",
+      12.63
+     ],
+     [
+      "現金",
+      4.51
+     ],
+     [
+      "可換股債券",
+      4.17
+     ],
+     [
+      "其他",
+      0.4
+     ],
+     [
+      "優先股",
+      0.07
+     ]
+    ],
+    "date": "2026/09/30",
+    "countries": [
+     [
+      "美國",
+      60.43
+     ],
+     [
+      "台灣",
+      14.58
+     ],
+     [
+      "中國",
+      2.81
+     ],
+     [
+      "貝里斯",
+      2.3
+     ],
+     [
+      "日本",
+      1.95
+     ],
+     [
+      "英國",
+      1.34
+     ],
+     [
+      "墨西哥",
+      1.28
+     ],
+     [
+      "哥倫比亞",
+      0.97
+     ],
+     [
+      "波蘭",
+      0.88
+     ],
+     [
+      "捷克",
+      0.88
+     ]
+    ],
+    "sectors": [
+     [
+      "科技",
+      51.29
+     ],
+     [
+      "金融服務",
+      7.78
+     ],
+     [
+      "周期性消費",
+      7.52
+     ],
+     [
+      "通訊服務",
+      7.39
+     ],
+     [
+      "工業",
+      6.77
+     ],
+     [
+      "健康護理",
+      6.4
+     ],
+     [
+      "防禦性消費",
+      5.07
+     ],
+     [
+      "能源",
+      3.5
+     ],
+     [
+      "公用事業",
+      1.92
+     ],
+     [
+      "基礎原物料",
+      1.63
+     ]
+    ],
+    "top10": [
+     [
+      "VANGUARD S&P 500 ETF",
+      18.29
+     ],
+     [
+      "Invesco QQQ Trust Se",
+      14.69
+     ],
+     [
+      "元大台灣卓越50基金",
+      6.58
+     ],
+     [
+      "ISHARES CORE S&P 500",
+      6.19
+     ],
+     [
+      "ISHARES HIGH DIVIDEN",
+      4.98
+     ],
+     [
+      "JPMorgan BetaBuilders US Equity ETF",
+      4.64
+     ],
+     [
+      "安聯台灣科技基金",
+      4.57
+     ],
+     [
+      "施羅德環球基金系列-環球可轉換債券(美元)C-累積",
+      3.54
+     ],
+     [
+      "PIMCO新興市場債券基金-機構H級類別(累積股份)",
+      3.22
+     ],
+     [
+      "VanEck VECTORS SEMIC",
+      2.91
+     ]
+    ]
+   },
+   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/ALI088",
+   "group": "股債平衡-積極",
+   "tags": [
+    "組合基金"
+   ],
+   "notes": [],
+   "etfs": [
     {
      "code": "AOA",
      "name": "iShares 積極配置 80/20",
+     "market": "US",
+     "match": "close",
+     "note": "本基金股票約 80%"
+    },
+    {
+     "code": "AOR",
+     "name": "iShares 成長配置 60/40",
      "market": "US",
      "match": "close",
      "note": ""
     }
    ],
    "mix": {
-    "stock": 54.3,
-    "bond": 38.6,
-    "tw": 12.2,
-    "cn": 4.8,
-    "tech": 62.5
+    "stock": 78.2,
+    "bond": 16.8,
+    "tw": 14.6,
+    "cn": 2.8,
+    "tech": 51.3
    }
   },
   {
@@ -11308,9 +9324,9 @@
    "risk": 3,
    "morningstar": 3,
    "currency": "TWD",
-   "nav": 14.0733,
-   "navDate": "2026/12/01",
-   "change": 0.79,
+   "nav": 14.0515,
+   "navDate": "2026/12/02",
+   "change": -0.16,
    "aum": 4318264838.5,
    "sharpe": 0.85,
    "stdev1y": 15.4,
@@ -11518,80 +9534,92 @@
    }
   },
   {
-   "id": "YUI091",
-   "name": "【好好退休】元大全球ETF穩健組合證券投資信託基金-新台幣R類型",
-   "company": "元大證券投資信託股份有限公司",
+   "id": "BRI023",
+   "name": "【好好退休】貝萊德享退休系列2050目標日期組合基金-R類型",
+   "company": "貝萊德證券投資信託股份有限公司",
    "tisaType": "好好退休",
    "fundType": "平衡型",
-   "msCategory": "新台幣平衡型股債混合",
+   "msCategory": "目標期限 2046+",
    "region": "全球",
    "inception": "2021/09/23",
    "risk": 3,
    "morningstar": 3,
    "currency": "TWD",
-   "nav": 22.28,
-   "navDate": "2026/12/01",
-   "change": 0.36,
-   "aum": 1879737943.0,
-   "sharpe": 1.19,
-   "stdev1y": 9.11,
+   "nav": 16.29,
+   "navDate": "2026/12/02",
+   "change": -0.06,
+   "aum": 338567256.0,
+   "sharpe": 1.16,
+   "stdev1y": 10.5,
    "ret": {
-    "quarter": -0.66,
-    "half": 1.8,
-    "one": 12.39,
-    "two": 20.19,
-    "three": 42.73,
-    "five": 38.97,
-    "beginning": 40.52
+    "quarter": -2.11,
+    "half": -0.8,
+    "one": 13.76,
+    "two": 26.56,
+    "three": 55.47,
+    "five": 62.16,
+    "beginning": 62.0
    },
-   "ytd": 9.77735,
+   "ytd": 12.5,
    "rsp": {
-    "one": 3.81,
-    "two": 11.98,
-    "three": 17.51,
-    "five": 28.16
+    "one": 6.82,
+    "two": 17.69,
+    "three": 26.37,
+    "five": 43.61
    },
-   "fee": "0.90%",
+   "fee": "0.50%",
    "portfolio": {
     "assets": [
      [
+      "現金",
+      49.7
+     ],
+     [
       "股票",
-      60.7
+      32.61
      ],
      [
       "債券",
-      26.91
-     ],
-     [
-      "現金",
-      6.75
+      17.68
      ],
      [
       "其他",
-      5.63
-     ],
-     [
-      "優先股",
       0.01
      ]
     ],
-    "date": "2026/09/30",
+    "date": "2026/10/31",
     "countries": [
      [
       "美國",
-      66.21
-     ],
-     [
-      "韓國",
-      6.61
-     ],
-     [
-      "日本",
-      3.74
+      41.79
      ],
      [
       "台灣",
-      3.44
+      11.28
+     ],
+     [
+      "中國",
+      7.02
+     ],
+     [
+      "韓國",
+      4.91
+     ],
+     [
+      "日本",
+      4.23
+     ],
+     [
+      "印度",
+      3.15
+     ],
+     [
+      "英國",
+      3.04
+     ],
+     [
+      "加拿大",
+      2.42
      ],
      [
       "法國",
@@ -11599,111 +9627,535 @@
      ],
      [
       "德國",
-      1.88
-     ],
-     [
-      "加拿大",
-      1.69
-     ],
-     [
-      "英國",
-      1.58
-     ],
-     [
-      "中國",
-      1.18
-     ],
-     [
-      "印度",
-      0.98
+      2.02
      ]
     ],
     "sectors": [
      [
       "科技",
-      33.75
-     ],
-     [
-      "工業",
-      13.54
-     ],
-     [
-      "健康護理",
-      11.14
+      39.06
      ],
      [
       "金融服務",
-      11.07
+      16.17
+     ],
+     [
+      "工業",
+      8.92
      ],
      [
       "周期性消費",
-      5.97
+      7.72
+     ],
+     [
+      "健康護理",
+      7.52
      ],
      [
       "通訊服務",
-      5.34
-     ],
-     [
-      "基礎原物料",
-      4.63
-     ],
-     [
-      "能源",
-      4.6
+      6.32
      ],
      [
       "防禦性消費",
-      4.49
+      4.1
+     ],
+     [
+      "能源",
+      3.73
+     ],
+     [
+      "基礎原物料",
+      3.02
      ],
      [
       "公用事業",
-      4.35
+      2.03
      ]
     ],
     "top10": [
      [
-      "ISHR CR UNVRSE USD BD ETF-UI",
-      12.68
+      "ISHARES MSCI ACWI UCITS USD ETF",
+      9.52
      ],
      [
-      "SS SPDR S&P 500 ETF TRUST-US",
-      10.91
+      "ISHARES MSCI ACWI ETF",
+      9.47
      ],
      [
-      "ISHARES CORE U.S. AGGREGATE",
-      6.52
+      "ISHARES GLOBAL AGGREGATE BON USD_D",
+      6.23
      ],
      [
-      "ISHARES MSCI USA VALUE FACTO",
-      4.85
+      "ISHARES MSCI ALL COUNTRY ASIA EX J",
+      6.03
      ],
      [
-      "ISHARES MSCI SOUTH KOREA ETF",
-      4.72
+      "ISHARES JPM USD ASIA CREDIT BOND",
+      5.34
      ],
      [
-      "ISHARES CORE MSCI EMERGING",
-      4.46
+      "ISHARES CORE MSCI WORLD UCITS ETF",
+      4.8
      ],
      [
-      "FIRST TRST NASD CL EDG SGIIF",
-      4.46
+      "iShares Core Intl Aggregate Bnd ET",
+      3.4
      ],
      [
-      "INVESCO QQQ TRUST SERIES 1",
-      3.82
+      "ISHARES US AGGREGATE BOND AG CACC",
+      2.83
      ],
      [
-      "VANECK DEV MKT DVD LEADERS",
-      3.57
+      "BLACKROCK BAOLI FUND",
+      2.06
      ],
      [
-      "SS SPDR PF LNG TRM TSY E-USD",
-      3.0
+      "ISH MSCI TAIWN ETF USD DIST",
+      0.89
      ]
     ]
    },
-   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/YUI091",
+   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/BRI023",
+   "group": "目標日期",
+   "tags": [
+    "組合基金",
+    "中國曝險 7%"
+   ],
+   "notes": [],
+   "etfs": [
+    {
+     "code": "AOK",
+     "name": "iShares 保守配置 30/70",
+     "market": "US",
+     "match": "diy",
+     "note": "目標 2050 年，目前股票約 33%；台灣沒有目標日期 ETF，越接近目標年越該往債券多的那檔移"
+    },
+    {
+     "code": "AOM",
+     "name": "iShares 穩健配置 40/60",
+     "market": "US",
+     "match": "diy",
+     "note": ""
+    }
+   ],
+   "mix": {
+    "stock": 32.6,
+    "bond": 17.7,
+    "tw": 11.3,
+    "cn": 7.0,
+    "tech": 39.1
+   }
+  },
+  {
+   "id": "CSI101",
+   "name": "【好好退休】國泰全球積極組合證券投資信託基金R",
+   "company": "國泰證券投資信託股份有限公司",
+   "tisaType": "好好退休",
+   "fundType": "股票型",
+   "msCategory": "新台幣進取型股債混合",
+   "region": "全球",
+   "inception": "2021/09/23",
+   "risk": 4,
+   "morningstar": 3,
+   "currency": "TWD",
+   "nav": 40.94,
+   "navDate": "2026/12/02",
+   "change": 0.15,
+   "aum": 2160463520.02,
+   "sharpe": 0.65,
+   "stdev1y": 19.71,
+   "ret": {
+    "quarter": -6.67,
+    "half": -10.09,
+    "one": 13.11,
+    "two": 24.1,
+    "three": 55.95,
+    "five": 50.17,
+    "beginning": 50.89
+   },
+   "ytd": 12.13633,
+   "rsp": {
+    "one": 5.14,
+    "two": 18.49,
+    "three": 27.84,
+    "five": 46.15
+   },
+   "fee": "0.90%",
+   "portfolio": {
+    "assets": [
+     [
+      "股票",
+      90.06
+     ],
+     [
+      "現金",
+      7.62
+     ],
+     [
+      "其他",
+      1.23
+     ],
+     [
+      "債券",
+      1.08
+     ]
+    ],
+    "date": "2026/09/30",
+    "countries": [
+     [
+      "美國",
+      57.48
+     ],
+     [
+      "台灣",
+      12.55
+     ],
+     [
+      "日本",
+      7.56
+     ],
+     [
+      "韓國",
+      6.86
+     ],
+     [
+      "中國",
+      2.57
+     ],
+     [
+      "法國",
+      1.67
+     ],
+     [
+      "德國",
+      1.57
+     ],
+     [
+      "荷蘭",
+      1.3
+     ],
+     [
+      "英國",
+      1.26
+     ],
+     [
+      "加拿大",
+      1.23
+     ]
+    ],
+    "sectors": [
+     [
+      "科技",
+      45.39
+     ],
+     [
+      "金融服務",
+      11.26
+     ],
+     [
+      "工業",
+      8.03
+     ],
+     [
+      "健康護理",
+      7.38
+     ],
+     [
+      "周期性消費",
+      6.62
+     ],
+     [
+      "能源",
+      5.87
+     ],
+     [
+      "通訊服務",
+      5.66
+     ],
+     [
+      "基礎原物料",
+      3.78
+     ],
+     [
+      "防禦性消費",
+      3.15
+     ],
+     [
+      "公用事業",
+      1.79
+     ]
+    ],
+    "top10": [
+     [
+      "ISHARES-C S&P500",
+      11.09
+     ],
+     [
+      "VANGUARD S&P 500",
+      10.15
+     ],
+     [
+      "Invesco QQQ Trust Series 1",
+      5.36
+     ],
+     [
+      "VANGUARD-TOT WOR",
+      4.57
+     ],
+     [
+      "施羅德環球基金系列-新興市場美元C-累積",
+      4.22
+     ],
+     [
+      "SPDR EURO STOXX",
+      3.9
+     ],
+     [
+      "iShares Semiconductor ETF",
+      3.29
+     ],
+     [
+      "ISHARES MSCI SOU",
+      3.18
+     ],
+     [
+      "聯博-全球價值型基金I股美元",
+      2.51
+     ],
+     [
+      "ISHARES ASIA 50",
+      2.06
+     ]
+    ]
+   },
+   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/CSI101",
+   "group": "全球股票",
+   "tags": [
+    "組合基金"
+   ],
+   "notes": [],
+   "etfs": [
+    {
+     "code": "VT",
+     "name": "Vanguard 全世界股票",
+     "market": "US",
+     "match": "close",
+     "note": ""
+    },
+    {
+     "code": "ACWI",
+     "name": "iShares MSCI ACWI",
+     "market": "US",
+     "match": "close",
+     "note": ""
+    },
+    {
+     "code": "00646",
+     "name": "元大S&P500",
+     "market": "TW",
+     "match": "diy",
+     "note": "台股可買的美股大盤（只有美國）"
+    }
+   ],
+   "mix": {
+    "stock": 90.1,
+    "bond": 1.1,
+    "tw": 12.6,
+    "cn": 2.6,
+    "tech": 45.4
+   }
+  },
+  {
+   "id": "ALI063",
+   "name": "【好享退-安聯穩健型】安聯四季雙收入息組合基金-P類型(累積)-新臺幣",
+   "company": "安聯證券投資信託股份有限公司",
+   "tisaType": "好享退",
+   "fundType": "平衡型",
+   "msCategory": "新台幣平衡型股債混合",
+   "region": "全球",
+   "inception": "2019/07/31",
+   "risk": 3,
+   "morningstar": 4,
+   "currency": "TWD",
+   "nav": 18.56,
+   "navDate": "2026/12/02",
+   "change": 0.0,
+   "aum": 10944364116.05,
+   "sharpe": 0.95,
+   "stdev1y": 11.66,
+   "ret": {
+    "quarter": -3.1,
+    "half": -3.9,
+    "one": 12.42,
+    "two": 22.25,
+    "three": 48.04,
+    "five": 54.61,
+    "beginning": 85.9
+   },
+   "ytd": 11.13787,
+   "rsp": {
+    "one": 6.44,
+    "two": 17.06,
+    "three": 24.25,
+    "five": 40.09
+   },
+   "fee": "0.50%",
+   "portfolio": {
+    "assets": [
+     [
+      "股票",
+      58.88
+     ],
+     [
+      "債券",
+      34.36
+     ],
+     [
+      "現金",
+      4.97
+     ],
+     [
+      "可換股債券",
+      1.8
+     ],
+     [
+      "優先股",
+      0.02
+     ],
+     [
+      "其他",
+      -0.03
+     ]
+    ],
+    "date": "2026/09/30",
+    "countries": [
+     [
+      "美國",
+      56.68
+     ],
+     [
+      "台灣",
+      12.42
+     ],
+     [
+      "日本",
+      3.53
+     ],
+     [
+      "英國",
+      3.0
+     ],
+     [
+      "中國",
+      1.88
+     ],
+     [
+      "貝里斯",
+      1.69
+     ],
+     [
+      "德國",
+      1.3
+     ],
+     [
+      "墨西哥",
+      1.23
+     ],
+     [
+      "法國",
+      1.07
+     ],
+     [
+      "加拿大",
+      0.99
+     ]
+    ],
+    "sectors": [
+     [
+      "科技",
+      50.88
+     ],
+     [
+      "金融服務",
+      8.37
+     ],
+     [
+      "健康護理",
+      7.4
+     ],
+     [
+      "通訊服務",
+      7.16
+     ],
+     [
+      "周期性消費",
+      6.91
+     ],
+     [
+      "工業",
+      6.88
+     ],
+     [
+      "防禦性消費",
+      4.45
+     ],
+     [
+      "能源",
+      3.2
+     ],
+     [
+      "基礎原物料",
+      2.29
+     ],
+     [
+      "公用事業",
+      1.71
+     ]
+    ],
+    "top10": [
+     [
+      "VANGUARD S&P 500 ETF",
+      18.25
+     ],
+     [
+      "Invesco QQQ Trust Se",
+      7.13
+     ],
+     [
+      "ISHARES BARCLAYS 3-7",
+      6.72
+     ],
+     [
+      "元大台灣卓越50基金",
+      4.79
+     ],
+     [
+      "安聯台灣科技基金",
+      3.68
+     ],
+     [
+      "ISHARES HIGH DIVIDEN",
+      3.6
+     ],
+     [
+      "ISHARES RUSSELL 1000",
+      3.11
+     ],
+     [
+      "ISHARES MSCI JAPAN E",
+      2.62
+     ],
+     [
+      "安聯台灣大壩基金-A類型-新臺幣",
+      2.41
+     ],
+     [
+      "PIMCO全球投資級別債券基金-機構H級類別(累積股份)",
+      2.36
+     ]
+    ]
+   },
+   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/ALI063",
    "group": "股債平衡-穩健",
    "tags": [
     "組合基金"
@@ -11715,22 +10167,22 @@
      "name": "iShares 成長配置 60/40",
      "market": "US",
      "match": "close",
-     "note": "本基金股票約 61%"
+     "note": "本基金股票約 60%"
     },
     {
-     "code": "AOA",
-     "name": "iShares 積極配置 80/20",
+     "code": "AOM",
+     "name": "iShares 穩健配置 40/60",
      "market": "US",
      "match": "close",
      "note": ""
     }
    ],
    "mix": {
-    "stock": 60.7,
-    "bond": 26.9,
-    "tw": 3.4,
-    "cn": 1.2,
-    "tech": 33.8
+    "stock": 58.9,
+    "bond": 36.2,
+    "tw": 12.4,
+    "cn": 1.9,
+    "tech": 50.9
    }
   },
   {
@@ -11745,9 +10197,9 @@
    "risk": 3,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 10.9787,
-   "navDate": "2026/12/01",
-   "change": 1.43,
+   "nav": 10.9595,
+   "navDate": "2026/12/02",
+   "change": -0.18,
    "aum": 4708168431.0,
    "sharpe": 0.87,
    "stdev1y": 12.6,
@@ -11954,199 +10406,200 @@
    }
   },
   {
-   "id": "NOM143",
-   "name": "【好好退休】野村多元收益多重資產證券投資信託基金（Ｓ級別）",
-   "company": "野村證券投資信託股份有限公司",
-   "tisaType": "好好退休",
+   "id": "CSI090",
+   "name": "【好享退-國泰2029】國泰泰享退系列2029目標日期組合基金P",
+   "company": "國泰證券投資信託股份有限公司",
+   "tisaType": "好享退",
    "fundType": "平衡型",
-   "msCategory": "新台幣平衡型股債混合",
+   "msCategory": "目標期限 2026-2030",
    "region": "全球",
-   "inception": "2018/05/23",
+   "inception": "2019/07/25",
    "risk": 3,
-   "morningstar": 2,
+   "morningstar": 5,
    "currency": "TWD",
-   "nav": 12.4866,
-   "navDate": "2026/12/01",
-   "change": 1.43,
-   "aum": 4708168431.0,
-   "sharpe": 0.86,
-   "stdev1y": 12.49,
+   "nav": 19.1459,
+   "navDate": "2026/12/02",
+   "change": 0.07,
+   "aum": 6952763801.76,
+   "sharpe": 0.61,
+   "stdev1y": 19.28,
    "ret": {
-    "quarter": -1.24,
-    "half": 3.71,
-    "one": 11.92,
-    "two": 18.08,
-    "three": 44.44,
-    "five": 28.38,
-    "beginning": 28.38
+    "quarter": -6.17,
+    "half": -10.78,
+    "one": 11.94,
+    "two": 21.84,
+    "three": 47.84,
+    "five": 48.32,
+    "beginning": 90.12
    },
-   "ytd": 10.74898,
+   "ytd": 10.22937,
    "rsp": {
-    "one": 4.85,
-    "two": 11.32,
-    "three": 16.41,
-    "five": 27.1
+    "one": 3.76,
+    "two": 16.1,
+    "three": 23.9,
+    "five": 39.0
    },
-   "fee": "0.99%",
+   "fee": "0.25%",
    "portfolio": {
     "assets": [
      [
       "股票",
-      57.42
+      57.76
      ],
      [
       "債券",
-      28.23
-     ],
-     [
-      "現金",
-      6.79
+      32.33
      ],
      [
       "可換股債券",
-      6.06
+      10.74
      ],
      [
       "其他",
-      1.06
+      2.32
      ],
      [
       "優先股",
-      0.45
+      0.11
+     ],
+     [
+      "現金",
+      -3.25
      ]
     ],
     "date": "2026/09/30",
     "countries": [
      [
       "美國",
-      77.77
+      42.57
      ],
      [
       "台灣",
-      9.34
+      14.85
      ],
      [
-      "澳大利亞",
-      2.77
+      "日本",
+      6.07
      ],
      [
-      "荷蘭",
-      2.55
+      "中國",
+      4.87
+     ],
+     [
+      "韓國",
+      3.72
      ],
      [
       "英國",
-      1.42
+      2.39
      ],
      [
-      "中國",
-      0.85
+      "墨西哥",
+      1.57
      ],
      [
-      "加拿大",
-      0.53
+      "德國",
+      1.54
      ],
      [
-      "日本",
-      0.32
+      "澳大利亞",
+      1.37
      ],
      [
-      "韓國",
-      0.24
-     ],
-     [
-      "智利",
-      0.21
+      "貝里斯",
+      1.3
      ]
     ],
     "sectors": [
      [
       "科技",
-      50.42
-     ],
-     [
-      "工業",
-      10.96
-     ],
-     [
-      "通訊服務",
-      10.56
+      60.7
      ],
      [
       "金融服務",
-      9.08
+      9.62
      ],
      [
-      "健康護理",
-      5.66
-     ],
-     [
-      "能源",
-      5.5
+      "工業",
+      6.62
      ],
      [
       "周期性消費",
-      4.61
+      5.83
+     ],
+     [
+      "通訊服務",
+      4.72
+     ],
+     [
+      "健康護理",
+      4.63
      ],
      [
       "基礎原物料",
-      2.6
+      2.29
      ],
      [
       "防禦性消費",
-      0.27
+      2.26
+     ],
+     [
+      "能源",
+      1.84
      ],
      [
       "公用事業",
-      0.25
+      0.8
      ]
     ],
     "top10": [
      [
-      "SS SPDR BB ST HI YIELD ETF",
-      5.66
+      "施羅德環球基金系列-環球可轉換債券(美元)C-累積",
+      11.58
      ],
      [
-      "ISHARES CONVERTIBLE BOND ETF",
-      4.41
+      "PIMCO美國股票增益基金-機構H級類別(累積股份)",
+      8.95
      ],
      [
-      "MICROSOFT CORP",
-      3.94
+      "復華華人世紀基金",
+      7.43
      ],
      [
-      "NVIDIA CORP",
-      3.31
+      "VANGUARD S&P 500",
+      6.45
      ],
      [
-      "ISHARES 0-5 YR HY CORP BOND",
-      3.3
+      "摩根新興市場本地貨幣債券基金",
+      5.41
      ],
      [
-      "ISHARES CORE S&P 500 ETF",
-      3.24
+      "PIMCO多元收益債券基金-機構H級類別(累積股份)",
+      4.66
      ],
      [
-      "ALPHABET INC-CL C",
-      3.13
+      "元大台灣卓越50基金",
+      4.65
      ],
      [
-      "SS SPDR BB CONV SEC ETF",
-      2.93
+      "安聯台灣科技基金",
+      4.35
      ],
      [
-      "ISHARES EXPANDED TECH-SOFTWARE",
-      2.77
+      "富達基金-亞洲成長趨勢基金 (Y股累計美元)",
+      4.14
      ],
      [
-      "LAM RESEARCH CORP",
-      2.76
+      "施羅德環球基金系列-環球收息債券(美元)C-累積",
+      3.62
      ]
     ]
    },
-   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/NOM143",
-   "group": "股債平衡-穩健",
+   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/CSI090",
+   "group": "目標日期",
    "tags": [
-    "多重資產"
+    "組合基金",
+    "中國曝險 5%"
    ],
    "notes": [],
    "etfs": [
@@ -12154,430 +10607,220 @@
      "code": "AOR",
      "name": "iShares 成長配置 60/40",
      "market": "US",
-     "match": "close",
-     "note": "本基金股票約 60%"
+     "match": "diy",
+     "note": "目標 2029 年，目前股票約 63%；台灣沒有目標日期 ETF，越接近目標年越該往債券多的那檔移"
     },
     {
      "code": "AOA",
      "name": "iShares 積極配置 80/20",
      "market": "US",
-     "match": "close",
+     "match": "diy",
      "note": ""
     }
    ],
    "mix": {
-    "stock": 57.4,
-    "bond": 34.3,
-    "tw": 9.3,
-    "cn": 0.8,
-    "tech": 50.4
+    "stock": 57.8,
+    "bond": 43.1,
+    "tw": 14.8,
+    "cn": 4.9,
+    "tech": 60.7
    }
   },
   {
-   "id": "NOM124",
-   "name": "【好好退休】野村動態配置多重資產證券投資信託基金(S級別)",
-   "company": "野村證券投資信託股份有限公司",
+   "id": "ALI087",
+   "name": "【好好退休】安聯四季雙收入息組合基金-R類型(累積)-新臺幣",
+   "company": "安聯證券投資信託股份有限公司",
    "tisaType": "好好退休",
    "fundType": "平衡型",
    "msCategory": "新台幣平衡型股債混合",
    "region": "全球",
-   "inception": "2018/05/23",
-   "risk": 3,
-   "morningstar": 2,
-   "currency": "TWD",
-   "nav": 16.0457,
-   "navDate": "2026/12/01",
-   "change": 1.42,
-   "aum": 895617510.34,
-   "sharpe": 0.55,
-   "stdev1y": 18.86,
-   "ret": {
-    "quarter": -1.57,
-    "half": -0.13,
-    "one": 10.47,
-    "two": 14.43,
-    "three": 46.52,
-    "five": 13.53,
-    "beginning": 65.9
-   },
-   "ytd": 9.30989,
-   "rsp": {
-    "one": 2.7,
-    "two": 10.03,
-    "three": 14.39,
-    "five": 23.88
-   },
-   "fee": "0.99%",
-   "portfolio": {
-    "assets": [
-     [
-      "股票",
-      69.28
-     ],
-     [
-      "債券",
-      20.79
-     ],
-     [
-      "現金",
-      6.32
-     ],
-     [
-      "可換股債券",
-      3.05
-     ],
-     [
-      "優先股",
-      0.56
-     ],
-     [
-      "其他",
-      -0.01
-     ]
-    ],
-    "date": "2026/09/30",
-    "countries": [
-     [
-      "美國",
-      61.53
-     ],
-     [
-      "台灣",
-      15.12
-     ],
-     [
-      "日本",
-      3.93
-     ],
-     [
-      "韓國",
-      3.57
-     ],
-     [
-      "中國",
-      2.75
-     ],
-     [
-      "印度",
-      1.59
-     ],
-     [
-      "澳大利亞",
-      1.43
-     ],
-     [
-      "加拿大",
-      1.36
-     ],
-     [
-      "瑞士",
-      1.26
-     ],
-     [
-      "法國",
-      1.25
-     ]
-    ],
-    "sectors": [
-     [
-      "科技",
-      48.84
-     ],
-     [
-      "金融服務",
-      13.0
-     ],
-     [
-      "工業",
-      8.63
-     ],
-     [
-      "通訊服務",
-      8.33
-     ],
-     [
-      "健康護理",
-      8.14
-     ],
-     [
-      "周期性消費",
-      5.38
-     ],
-     [
-      "能源",
-      4.06
-     ],
-     [
-      "防禦性消費",
-      1.71
-     ],
-     [
-      "基礎原物料",
-      1.69
-     ],
-     [
-      "房地產",
-      0.12
-     ]
-    ],
-    "top10": [
-     [
-      "ISHARES JP MORGAN USD EMERGI",
-      5.21
-     ],
-     [
-      "TAIWAN SEMICONDUCTOR-SP ADR",
-      4.13
-     ],
-     [
-      "ALPHABET INC-CL C",
-      3.82
-     ],
-     [
-      "SS SPDR BB CONV SEC ETF",
-      3.8
-     ],
-     [
-      "高盛大中華股票基金X股美元",
-      3.42
-     ],
-     [
-      "NVIDIA CORP",
-      3.25
-     ],
-     [
-      "野村全球品牌基金-累積類型新臺幣計價",
-      3.2
-     ],
-     [
-      "VALERO ENERGY CORP",
-      2.75
-     ],
-     [
-      "CITIGROUP INC",
-      2.65
-     ],
-     [
-      "聯發科",
-      2.59
-     ]
-    ]
-   },
-   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/NOM124",
-   "group": "股債平衡-積極",
-   "tags": [
-    "多重資產"
-   ],
-   "notes": [],
-   "etfs": [
-    {
-     "code": "AOA",
-     "name": "iShares 積極配置 80/20",
-     "market": "US",
-     "match": "close",
-     "note": "本基金股票約 71%"
-    },
-    {
-     "code": "AOR",
-     "name": "iShares 成長配置 60/40",
-     "market": "US",
-     "match": "close",
-     "note": ""
-    }
-   ],
-   "mix": {
-    "stock": 69.3,
-    "bond": 23.8,
-    "tw": 15.1,
-    "cn": 2.8,
-    "tech": 48.8
-   }
-  },
-  {
-   "id": "CSI100",
-   "name": "【好好退休】國泰全球多重收益平衡基金R",
-   "company": "國泰證券投資信託股份有限公司",
-   "tisaType": "好好退休",
-   "fundType": "平衡型",
-   "msCategory": "新台幣進取型股債混合",
-   "region": "全球",
    "inception": "2021/09/23",
    "risk": 3,
-   "morningstar": 2,
+   "morningstar": 3,
    "currency": "TWD",
-   "nav": 16.64,
-   "navDate": "2026/12/01",
-   "change": 0.48,
-   "aum": 4129956478.15,
-   "sharpe": 1.0,
-   "stdev1y": 9.09,
+   "nav": 15.27,
+   "navDate": "2026/12/02",
+   "change": 0.0,
+   "aum": 10944364116.05,
+   "sharpe": 0.91,
+   "stdev1y": 11.58,
    "ret": {
-    "quarter": -2.28,
-    "half": 2.96,
-    "one": 10.44,
-    "two": 20.91,
-    "three": 43.56,
-    "five": 32.94,
-    "beginning": 32.62
+    "quarter": -3.19,
+    "half": -4.1,
+    "one": 11.86,
+    "two": 21.13,
+    "three": 46.06,
+    "five": 51.14,
+    "beginning": 53.43
    },
-   "ytd": 8.29553,
+   "ytd": 10.63365,
    "rsp": {
-    "one": 3.58,
-    "two": 11.27,
-    "three": 17.18,
-    "five": 27.52
+    "one": 6.2,
+    "two": 16.52,
+    "three": 23.36,
+    "five": 38.36
    },
    "fee": "1.00%",
    "portfolio": {
     "assets": [
      [
       "股票",
-      59.94
+      58.88
      ],
      [
       "債券",
-      30.22
+      34.36
      ],
      [
       "現金",
-      9.42
+      4.97
+     ],
+     [
+      "可換股債券",
+      1.8
+     ],
+     [
+      "優先股",
+      0.02
      ],
      [
       "其他",
-      0.41
+      -0.03
      ]
     ],
     "date": "2026/09/30",
     "countries": [
      [
       "美國",
-      65.77
-     ],
-     [
-      "英國",
-      6.18
+      56.68
      ],
      [
       "台灣",
-      4.6
-     ],
-     [
-      "法國",
-      4.11
+      12.42
      ],
      [
       "日本",
-      3.55
+      3.53
+     ],
+     [
+      "英國",
+      3.0
+     ],
+     [
+      "中國",
+      1.88
+     ],
+     [
+      "貝里斯",
+      1.69
      ],
      [
       "德國",
-      3.1
-     ],
-     [
-      "加拿大",
-      2.5
-     ],
-     [
-      "義大利",
-      2.28
+      1.3
      ],
      [
       "墨西哥",
-      1.7
+      1.23
      ],
      [
-      "荷蘭",
-      1.68
+      "法國",
+      1.07
+     ],
+     [
+      "加拿大",
+      0.99
      ]
     ],
     "sectors": [
      [
       "科技",
-      43.57
+      50.88
      ],
      [
       "金融服務",
-      16.67
-     ],
-     [
-      "周期性消費",
-      11.03
-     ],
-     [
-      "通訊服務",
-      10.16
-     ],
-     [
-      "工業",
-      8.82
+      8.37
      ],
      [
       "健康護理",
-      6.47
+      7.4
+     ],
+     [
+      "通訊服務",
+      7.16
+     ],
+     [
+      "周期性消費",
+      6.91
+     ],
+     [
+      "工業",
+      6.88
      ],
      [
       "防禦性消費",
-      1.17
+      4.45
      ],
      [
       "能源",
-      1.02
+      3.2
      ],
      [
       "基礎原物料",
-      0.59
+      2.29
      ],
      [
       "公用事業",
-      0.35
+      1.71
      ]
     ],
     "top10": [
      [
-      "NVIDIA CORP",
-      4.73
+      "VANGUARD S&P 500 ETF",
+      18.25
      ],
      [
-      "MICROSOFT CORP",
-      3.85
+      "Invesco QQQ Trust Se",
+      7.13
      ],
      [
-      "ALPHABET INC-CL C",
-      3.0
+      "ISHARES BARCLAYS 3-7",
+      6.72
      ],
      [
-      "APPLE INC",
-      2.86
+      "元大台灣卓越50基金",
+      4.79
      ],
      [
-      "CCO HLDGS LLC/CAP CORP",
-      2.58
+      "安聯台灣科技基金",
+      3.68
      ],
      [
-      "AMAZON.COM INC",
-      2.51
+      "ISHARES HIGH DIVIDEN",
+      3.6
      ],
      [
-      "ISHARES EURO HY CORP BND",
-      2.31
+      "ISHARES RUSSELL 1000",
+      3.11
      ],
      [
-      "ISHARES MSCI CANADA ETF",
-      2.24
+      "ISHARES MSCI JAPAN E",
+      2.62
      ],
      [
-      "Meta平台公司",
-      1.97
+      "安聯台灣大壩基金-A類型-新臺幣",
+      2.41
      ],
      [
-      "台積電",
-      1.91
+      "PIMCO全球投資級別債券基金-機構H級類別(累積股份)",
+      2.36
      ]
     ]
    },
-   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/CSI100",
+   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/ALI087",
    "group": "股債平衡-穩健",
-   "tags": [],
+   "tags": [
+    "組合基金"
+   ],
    "notes": [],
    "etfs": [
     {
@@ -12596,11 +10839,1118 @@
     }
    ],
    "mix": {
-    "stock": 59.9,
-    "bond": 30.2,
-    "tw": 4.6,
-    "cn": 0.0,
-    "tech": 43.6
+    "stock": 58.9,
+    "bond": 36.2,
+    "tw": 12.4,
+    "cn": 1.9,
+    "tech": 50.9
+   }
+  },
+  {
+   "id": "CSI103",
+   "name": "【好好退休】國泰泰享退系列２０２９目標日期組合證券投資信託基金R",
+   "company": "國泰證券投資信託股份有限公司",
+   "tisaType": "好好退休",
+   "fundType": "平衡型",
+   "msCategory": "目標期限 2026-2030",
+   "region": "全球",
+   "inception": "2021/09/23",
+   "risk": 3,
+   "morningstar": 5,
+   "currency": "TWD",
+   "nav": 18.8531,
+   "navDate": "2026/12/02",
+   "change": 0.07,
+   "aum": 6952763801.76,
+   "sharpe": 0.6,
+   "stdev1y": 19.27,
+   "ret": {
+    "quarter": -6.22,
+    "half": -10.87,
+    "one": 11.73,
+    "two": 21.37,
+    "three": 46.92,
+    "five": 47.78,
+    "beginning": 47.81
+   },
+   "ytd": 10.03474,
+   "rsp": {
+    "one": 3.65,
+    "two": 15.85,
+    "three": 23.49,
+    "five": 38.31
+   },
+   "fee": "0.45%",
+   "portfolio": {
+    "assets": [
+     [
+      "股票",
+      57.76
+     ],
+     [
+      "債券",
+      32.33
+     ],
+     [
+      "可換股債券",
+      10.74
+     ],
+     [
+      "其他",
+      2.32
+     ],
+     [
+      "優先股",
+      0.11
+     ],
+     [
+      "現金",
+      -3.25
+     ]
+    ],
+    "date": "2026/09/30",
+    "countries": [
+     [
+      "美國",
+      42.57
+     ],
+     [
+      "台灣",
+      14.85
+     ],
+     [
+      "日本",
+      6.07
+     ],
+     [
+      "中國",
+      4.87
+     ],
+     [
+      "韓國",
+      3.72
+     ],
+     [
+      "英國",
+      2.39
+     ],
+     [
+      "墨西哥",
+      1.57
+     ],
+     [
+      "德國",
+      1.54
+     ],
+     [
+      "澳大利亞",
+      1.37
+     ],
+     [
+      "貝里斯",
+      1.3
+     ]
+    ],
+    "sectors": [
+     [
+      "科技",
+      60.7
+     ],
+     [
+      "金融服務",
+      9.62
+     ],
+     [
+      "工業",
+      6.62
+     ],
+     [
+      "周期性消費",
+      5.83
+     ],
+     [
+      "通訊服務",
+      4.72
+     ],
+     [
+      "健康護理",
+      4.63
+     ],
+     [
+      "基礎原物料",
+      2.29
+     ],
+     [
+      "防禦性消費",
+      2.26
+     ],
+     [
+      "能源",
+      1.84
+     ],
+     [
+      "公用事業",
+      0.8
+     ]
+    ],
+    "top10": [
+     [
+      "施羅德環球基金系列-環球可轉換債券(美元)C-累積",
+      11.58
+     ],
+     [
+      "PIMCO美國股票增益基金-機構H級類別(累積股份)",
+      8.95
+     ],
+     [
+      "復華華人世紀基金",
+      7.43
+     ],
+     [
+      "VANGUARD S&P 500",
+      6.45
+     ],
+     [
+      "摩根新興市場本地貨幣債券基金",
+      5.41
+     ],
+     [
+      "PIMCO多元收益債券基金-機構H級類別(累積股份)",
+      4.66
+     ],
+     [
+      "元大台灣卓越50基金",
+      4.65
+     ],
+     [
+      "安聯台灣科技基金",
+      4.35
+     ],
+     [
+      "富達基金-亞洲成長趨勢基金 (Y股累計美元)",
+      4.14
+     ],
+     [
+      "施羅德環球基金系列-環球收息債券(美元)C-累積",
+      3.62
+     ]
+    ]
+   },
+   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/CSI103",
+   "group": "目標日期",
+   "tags": [
+    "組合基金",
+    "中國曝險 5%"
+   ],
+   "notes": [],
+   "etfs": [
+    {
+     "code": "AOR",
+     "name": "iShares 成長配置 60/40",
+     "market": "US",
+     "match": "diy",
+     "note": "目標 2029 年，目前股票約 63%；台灣沒有目標日期 ETF，越接近目標年越該往債券多的那檔移"
+    },
+    {
+     "code": "AOA",
+     "name": "iShares 積極配置 80/20",
+     "market": "US",
+     "match": "diy",
+     "note": ""
+    }
+   ],
+   "mix": {
+    "stock": 57.8,
+    "bond": 43.1,
+    "tw": 14.8,
+    "cn": 4.9,
+    "tech": 60.7
+   }
+  },
+  {
+   "id": "CIT100",
+   "name": "【好享退-群益積極型】群益全民成長樂退組合基金P(累積型-新台幣)",
+   "company": "群益證券投資信託股份有限公司",
+   "tisaType": "好享退",
+   "fundType": "平衡型",
+   "msCategory": "新台幣進取型股債混合",
+   "region": "全球",
+   "inception": "2019/07/23",
+   "risk": 4,
+   "morningstar": 3,
+   "currency": "TWD",
+   "nav": 19.2481,
+   "navDate": "2026/12/02",
+   "change": -0.22,
+   "aum": 10460858475.19,
+   "sharpe": 0.52,
+   "stdev1y": 22.41,
+   "ret": {
+    "quarter": -8.6,
+    "half": -13.65,
+    "one": 11.29,
+    "two": 20.72,
+    "three": 50.97,
+    "five": 52.9,
+    "beginning": 90.71
+   },
+   "ytd": 9.76348,
+   "rsp": {
+    "one": 4.68,
+    "two": 17.72,
+    "three": 26.71,
+    "five": 45.48
+   },
+   "fee": "0.50%",
+   "portfolio": {
+    "assets": [
+     [
+      "股票",
+      73.32
+     ],
+     [
+      "債券",
+      9.69
+     ],
+     [
+      "現金",
+      8.74
+     ],
+     [
+      "可換股債券",
+      8.63
+     ],
+     [
+      "優先股",
+      0.01
+     ],
+     [
+      "其他",
+      -0.38
+     ]
+    ],
+    "date": "2026/09/30",
+    "countries": [
+     [
+      "美國",
+      55.95
+     ],
+     [
+      "台灣",
+      19.56
+     ],
+     [
+      "韓國",
+      3.87
+     ],
+     [
+      "日本",
+      3.41
+     ],
+     [
+      "中國",
+      2.39
+     ],
+     [
+      "印度",
+      1.27
+     ],
+     [
+      "德國",
+      0.94
+     ],
+     [
+      "巴西",
+      0.68
+     ],
+     [
+      "墨西哥",
+      0.67
+     ],
+     [
+      "法國",
+      0.66
+     ]
+    ],
+    "sectors": [
+     [
+      "科技",
+      65.26
+     ],
+     [
+      "金融服務",
+      6.32
+     ],
+     [
+      "工業",
+      6.19
+     ],
+     [
+      "通訊服務",
+      5.42
+     ],
+     [
+      "周期性消費",
+      5.23
+     ],
+     [
+      "健康護理",
+      4.26
+     ],
+     [
+      "防禦性消費",
+      2.31
+     ],
+     [
+      "能源",
+      1.83
+     ],
+     [
+      "基礎原物料",
+      1.71
+     ],
+     [
+      "公用事業",
+      0.9
+     ]
+    ],
+    "top10": [
+     [
+      "iShares安碩核心標普500 ETF",
+      10.76
+     ],
+     [
+      "安聯台灣科技基金",
+      8.65
+     ],
+     [
+      "Invesco Nasdaq 100 ETF",
+      8.2
+     ],
+     [
+      "SS SPDR富時全球可轉債UCITS交易所交易基",
+      7.92
+     ],
+     [
+      "iShares MSCI ACWI ETF",
+      6.04
+     ],
+     [
+      "景順半導體ETF",
+      5.36
+     ],
+     [
+      "貝萊德美國靈活股票基金 D2 美元",
+      5.05
+     ],
+     [
+      "復華全球大趨勢基金-新臺幣",
+      4.76
+     ],
+     [
+      "iShares MSCI Emerging Mar",
+      4.19
+     ],
+     [
+      "富蘭克林坦伯頓全球投資系列-新興國家基金美元I(acc)",
+      3.37
+     ]
+    ]
+   },
+   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/CIT100",
+   "group": "股債平衡-積極",
+   "tags": [
+    "組合基金"
+   ],
+   "notes": [
+    "股票部位科技占 65%，比配置型 ETF 集中，可再搭 QQQ 近似。"
+   ],
+   "etfs": [
+    {
+     "code": "AOA",
+     "name": "iShares 積極配置 80/20",
+     "market": "US",
+     "match": "close",
+     "note": "本基金股票約 78%"
+    },
+    {
+     "code": "AOR",
+     "name": "iShares 成長配置 60/40",
+     "market": "US",
+     "match": "close",
+     "note": ""
+    },
+    {
+     "code": "QQQ",
+     "name": "Invesco 那斯達克100",
+     "market": "US",
+     "match": "diy",
+     "note": "科技部位"
+    }
+   ],
+   "mix": {
+    "stock": 73.3,
+    "bond": 18.3,
+    "tw": 19.6,
+    "cn": 2.4,
+    "tech": 65.3
+   }
+  },
+  {
+   "id": "FTS091",
+   "name": "【好好退休】富蘭克林華美退休傘型證券投資信託基金之目標2027組合證券投資信託基金R類型",
+   "company": "富蘭克林華美證券投資信託股份有限公司",
+   "tisaType": "好好退休",
+   "fundType": "債券型",
+   "msCategory": "目標期限 2026-2030",
+   "region": "全球",
+   "inception": "2021/09/23",
+   "risk": 3,
+   "morningstar": 4,
+   "currency": "TWD",
+   "nav": 14.22,
+   "navDate": "2026/12/02",
+   "change": 0.21,
+   "aum": 181345138.46,
+   "sharpe": 0.75,
+   "stdev1y": 12.94,
+   "ret": {
+    "quarter": -3.56,
+    "half": -4.54,
+    "one": 10.69,
+    "two": 12.73,
+    "three": 31.84,
+    "five": 40.24,
+    "beginning": 41.22
+   },
+   "ytd": 10.34483,
+   "rsp": {
+    "one": 6.28,
+    "two": 13.86,
+    "three": 18.24,
+    "five": 27.05
+   },
+   "fee": "0.40%",
+   "portfolio": {
+    "assets": [
+     [
+      "股票",
+      61.07
+     ],
+     [
+      "債券",
+      28.54
+     ],
+     [
+      "現金",
+      6.99
+     ],
+     [
+      "可換股債券",
+      3.07
+     ],
+     [
+      "優先股",
+      0.54
+     ],
+     [
+      "其他",
+      -0.21
+     ]
+    ],
+    "date": "2026/09/30",
+    "countries": [
+     [
+      "美國",
+      62.81
+     ],
+     [
+      "台灣",
+      9.46
+     ],
+     [
+      "日本",
+      7.71
+     ],
+     [
+      "韓國",
+      2.74
+     ],
+     [
+      "中國",
+      1.78
+     ],
+     [
+      "英國",
+      1.76
+     ],
+     [
+      "加拿大",
+      1.67
+     ],
+     [
+      "荷蘭",
+      1.57
+     ],
+     [
+      "澳大利亞",
+      1.25
+     ],
+     [
+      "印度",
+      0.95
+     ]
+    ],
+    "sectors": [
+     [
+      "科技",
+      56.06
+     ],
+     [
+      "金融服務",
+      9.14
+     ],
+     [
+      "工業",
+      8.82
+     ],
+     [
+      "通訊服務",
+      5.76
+     ],
+     [
+      "周期性消費",
+      5.41
+     ],
+     [
+      "健康護理",
+      5.04
+     ],
+     [
+      "防禦性消費",
+      2.86
+     ],
+     [
+      "基礎原物料",
+      2.52
+     ],
+     [
+      "能源",
+      2.08
+     ],
+     [
+      "公用事業",
+      1.37
+     ]
+    ],
+    "top10": [
+     [
+      "iShares安碩核心40/60穩健配置",
+      18.82
+     ],
+     [
+      "富蘭克林華美多重資產收益基金-美元累積型",
+      13.02
+     ],
+     [
+      "富蘭克林華美亞太平衡基金-美元(累積型)",
+      10.94
+     ],
+     [
+      "iShares安碩核心80/20積極配置",
+      10.25
+     ],
+     [
+      "iShares安碩iBoxx美元高收益公",
+      8.81
+     ],
+     [
+      "先鋒全世界股票ETF",
+      7.76
+     ],
+     [
+      "VanEck半導體ETF",
+      4.98
+     ],
+     [
+      "iShares Nasdaq Top 30 Stocks",
+      4.82
+     ],
+     [
+      "元大台灣卓越50基金",
+      4.01
+     ],
+     [
+      "State Street SPDR彭博可轉換",
+      3.55
+     ]
+    ]
+   },
+   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/FTS091",
+   "group": "目標日期",
+   "tags": [
+    "組合基金"
+   ],
+   "notes": [],
+   "etfs": [
+    {
+     "code": "AOR",
+     "name": "iShares 成長配置 60/40",
+     "market": "US",
+     "match": "diy",
+     "note": "目標 2027 年，目前股票約 63%；台灣沒有目標日期 ETF，越接近目標年越該往債券多的那檔移"
+    },
+    {
+     "code": "AOA",
+     "name": "iShares 積極配置 80/20",
+     "market": "US",
+     "match": "diy",
+     "note": ""
+    }
+   ],
+   "mix": {
+    "stock": 61.1,
+    "bond": 31.6,
+    "tw": 9.5,
+    "cn": 1.8,
+    "tech": 56.1
+   }
+  },
+  {
+   "id": "CIT110",
+   "name": "【好享退-群益穩健型】群益全民優質樂退組合基金P(累積型-新台幣)",
+   "company": "群益證券投資信託股份有限公司",
+   "tisaType": "好享退",
+   "fundType": "平衡型",
+   "msCategory": "新台幣平衡型股債混合",
+   "region": "全球",
+   "inception": "2019/07/23",
+   "risk": 3,
+   "morningstar": 3,
+   "currency": "TWD",
+   "nav": 16.4836,
+   "navDate": "2026/12/02",
+   "change": -0.15,
+   "aum": 4318264838.5,
+   "sharpe": 0.49,
+   "stdev1y": 16.22,
+   "ret": {
+    "quarter": -6.62,
+    "half": -9.81,
+    "one": 8.4,
+    "two": 14.88,
+    "three": 39.72,
+    "five": 41.19,
+    "beginning": 63.63
+   },
+   "ytd": 7.00777,
+   "rsp": {
+    "one": 3.15,
+    "two": 12.87,
+    "three": 19.64,
+    "five": 33.73
+   },
+   "fee": "0.40%",
+   "portfolio": {
+    "assets": [
+     [
+      "股票",
+      54.29
+     ],
+     [
+      "可換股債券",
+      20.0
+     ],
+     [
+      "債券",
+      18.6
+     ],
+     [
+      "現金",
+      7.58
+     ],
+     [
+      "優先股",
+      0.06
+     ],
+     [
+      "其他",
+      -0.53
+     ]
+    ],
+    "date": "2026/09/30",
+    "countries": [
+     [
+      "美國",
+      46.58
+     ],
+     [
+      "台灣",
+      12.22
+     ],
+     [
+      "中國",
+      4.82
+     ],
+     [
+      "日本",
+      3.83
+     ],
+     [
+      "韓國",
+      3.42
+     ],
+     [
+      "貝里斯",
+      2.83
+     ],
+     [
+      "印度",
+      1.82
+     ],
+     [
+      "德國",
+      1.68
+     ],
+     [
+      "墨西哥",
+      1.6
+     ],
+     [
+      "哥倫比亞",
+      1.35
+     ]
+    ],
+    "sectors": [
+     [
+      "科技",
+      62.46
+     ],
+     [
+      "金融服務",
+      7.44
+     ],
+     [
+      "工業",
+      6.06
+     ],
+     [
+      "周期性消費",
+      5.81
+     ],
+     [
+      "通訊服務",
+      5.59
+     ],
+     [
+      "健康護理",
+      4.59
+     ],
+     [
+      "防禦性消費",
+      2.49
+     ],
+     [
+      "能源",
+      2.03
+     ],
+     [
+      "基礎原物料",
+      1.82
+     ],
+     [
+      "公用事業",
+      1.0
+     ]
+    ],
+    "top10": [
+     [
+      "SS SPDR富時全球可轉債UCITS交易所交易基",
+      13.98
+     ],
+     [
+      "iShares MSCI ACWI ETF",
+      10.61
+     ],
+     [
+      "iShares安碩核心標普500 ETF",
+      8.17
+     ],
+     [
+      "施羅德環球基金系列-環球可轉換債券(美元)C-累積",
+      6.7
+     ],
+     [
+      "Invesco Nasdaq 100 ETF",
+      6.5
+     ],
+     [
+      "瑞銀 (盧森堡) 新興市場債券基金 (美元) I-A1-累積",
+      4.77
+     ],
+     [
+      "安聯台灣科技基金",
+      4.7
+     ],
+     [
+      "富蘭克林坦伯頓全球投資系列-新興國家基金美元I(acc)",
+      4.4
+     ],
+     [
+      "景順半導體ETF",
+      4.34
+     ],
+     [
+      "瑞士隆奧亞洲價值債券基金-N累積(美元)",
+      3.93
+     ]
+    ]
+   },
+   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/CIT110",
+   "group": "股債平衡-穩健",
+   "tags": [
+    "組合基金",
+    "中國曝險 5%"
+   ],
+   "notes": [],
+   "etfs": [
+    {
+     "code": "AOR",
+     "name": "iShares 成長配置 60/40",
+     "market": "US",
+     "match": "close",
+     "note": "本基金股票約 64%"
+    },
+    {
+     "code": "AOA",
+     "name": "iShares 積極配置 80/20",
+     "market": "US",
+     "match": "close",
+     "note": ""
+    }
+   ],
+   "mix": {
+    "stock": 54.3,
+    "bond": 38.6,
+    "tw": 12.2,
+    "cn": 4.8,
+    "tech": 62.5
+   }
+  },
+  {
+   "id": "YUI091",
+   "name": "【好好退休】元大全球ETF穩健組合證券投資信託基金-新台幣R類型",
+   "company": "元大證券投資信託股份有限公司",
+   "tisaType": "好好退休",
+   "fundType": "平衡型",
+   "msCategory": "新台幣平衡型股債混合",
+   "region": "全球",
+   "inception": "2021/09/23",
+   "risk": 3,
+   "morningstar": 3,
+   "currency": "TWD",
+   "nav": 22.31,
+   "navDate": "2026/12/02",
+   "change": 0.14,
+   "aum": 1879737943.0,
+   "sharpe": 0.73,
+   "stdev1y": 9.58,
+   "ret": {
+    "quarter": -3.77,
+    "half": -3.56,
+    "one": 8.13,
+    "two": 14.32,
+    "three": 36.03,
+    "five": 37.89,
+    "beginning": 37.55
+   },
+   "ytd": 7.45402,
+   "rsp": {
+    "one": 3.81,
+    "two": 11.98,
+    "three": 17.51,
+    "five": 28.16
+   },
+   "fee": "0.90%",
+   "portfolio": {
+    "assets": [
+     [
+      "股票",
+      60.7
+     ],
+     [
+      "債券",
+      26.91
+     ],
+     [
+      "現金",
+      6.75
+     ],
+     [
+      "其他",
+      5.63
+     ],
+     [
+      "優先股",
+      0.01
+     ]
+    ],
+    "date": "2026/09/30",
+    "countries": [
+     [
+      "美國",
+      66.21
+     ],
+     [
+      "韓國",
+      6.61
+     ],
+     [
+      "日本",
+      3.74
+     ],
+     [
+      "台灣",
+      3.44
+     ],
+     [
+      "法國",
+      2.05
+     ],
+     [
+      "德國",
+      1.88
+     ],
+     [
+      "加拿大",
+      1.69
+     ],
+     [
+      "英國",
+      1.58
+     ],
+     [
+      "中國",
+      1.18
+     ],
+     [
+      "印度",
+      0.98
+     ]
+    ],
+    "sectors": [
+     [
+      "科技",
+      33.75
+     ],
+     [
+      "工業",
+      13.54
+     ],
+     [
+      "健康護理",
+      11.14
+     ],
+     [
+      "金融服務",
+      11.07
+     ],
+     [
+      "周期性消費",
+      5.97
+     ],
+     [
+      "通訊服務",
+      5.34
+     ],
+     [
+      "基礎原物料",
+      4.63
+     ],
+     [
+      "能源",
+      4.6
+     ],
+     [
+      "防禦性消費",
+      4.49
+     ],
+     [
+      "公用事業",
+      4.35
+     ]
+    ],
+    "top10": [
+     [
+      "ISHR CR UNVRSE USD BD ETF-UI",
+      12.68
+     ],
+     [
+      "SS SPDR S&P 500 ETF TRUST-US",
+      10.91
+     ],
+     [
+      "ISHARES CORE U.S. AGGREGATE",
+      6.52
+     ],
+     [
+      "ISHARES MSCI USA VALUE FACTO",
+      4.85
+     ],
+     [
+      "ISHARES MSCI SOUTH KOREA ETF",
+      4.72
+     ],
+     [
+      "ISHARES CORE MSCI EMERGING",
+      4.46
+     ],
+     [
+      "FIRST TRST NASD CL EDG SGIIF",
+      4.46
+     ],
+     [
+      "INVESCO QQQ TRUST SERIES 1",
+      3.82
+     ],
+     [
+      "VANECK DEV MKT DVD LEADERS",
+      3.57
+     ],
+     [
+      "SS SPDR PF LNG TRM TSY E-USD",
+      3.0
+     ]
+    ]
+   },
+   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/YUI091",
+   "group": "股債平衡-穩健",
+   "tags": [
+    "組合基金"
+   ],
+   "notes": [],
+   "etfs": [
+    {
+     "code": "AOR",
+     "name": "iShares 成長配置 60/40",
+     "market": "US",
+     "match": "close",
+     "note": "本基金股票約 61%"
+    },
+    {
+     "code": "AOA",
+     "name": "iShares 積極配置 80/20",
+     "market": "US",
+     "match": "close",
+     "note": ""
+    }
+   ],
+   "mix": {
+    "stock": 60.7,
+    "bond": 26.9,
+    "tw": 3.4,
+    "cn": 1.2,
+    "tech": 33.8
    }
   },
   {
@@ -12615,9 +11965,9 @@
    "risk": 3,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 11.8084,
-   "navDate": "2026/12/01",
-   "change": 1.5,
+   "nav": 11.7675,
+   "navDate": "2026/12/02",
+   "change": -0.35,
    "aum": 5864961425.4,
    "sharpe": 0.43,
    "stdev1y": 19.28,
@@ -12825,208 +12175,198 @@
    }
   },
   {
-   "id": "CIT105",
-   "name": "【好享退-群益保守型】群益全民安穩樂退組合基金P(累積型-新台幣)",
-   "company": "群益證券投資信託股份有限公司",
-   "tisaType": "好享退",
-   "fundType": "債券型",
-   "msCategory": "新台幣保守型股債混合",
+   "id": "CSI100",
+   "name": "【好好退休】國泰全球多重收益平衡基金R",
+   "company": "國泰證券投資信託股份有限公司",
+   "tisaType": "好好退休",
+   "fundType": "平衡型",
+   "msCategory": "新台幣進取型股債混合",
    "region": "全球",
-   "inception": "2019/07/23",
-   "risk": 2,
-   "morningstar": 3,
+   "inception": "2021/09/23",
+   "risk": 3,
+   "morningstar": 2,
    "currency": "TWD",
-   "nav": 11.9187,
-   "navDate": "2026/12/01",
-   "change": -0.09,
-   "aum": 844548534.98,
-   "sharpe": 0.77,
-   "stdev1y": 4.61,
+   "nav": 16.69,
+   "navDate": "2026/12/02",
+   "change": 0.3,
+   "aum": 4129956478.15,
+   "sharpe": 0.73,
+   "stdev1y": 9.23,
    "ret": {
-    "quarter": -0.71,
-    "half": 0.85,
-    "one": 4.82,
-    "two": 7.67,
-    "three": 20.41,
-    "five": 20.09,
-    "beginning": 18.88
+    "quarter": -2.93,
+    "half": -1.08,
+    "one": 7.95,
+    "two": 15.4,
+    "three": 37.2,
+    "five": 33.76,
+    "beginning": 31.43
    },
-   "ytd": 2.40793,
+   "ytd": 7.3234,
    "rsp": {
-    "one": 1.13,
-    "two": 4.15,
-    "three": 7.06,
-    "five": 13.69
+    "one": 3.58,
+    "two": 11.27,
+    "three": 17.18,
+    "five": 27.52
    },
-   "fee": "0.30%",
+   "fee": "1.00%",
    "portfolio": {
     "assets": [
      [
-      "債券",
-      68.56
-     ],
-     [
-      "其他",
-      13.86
-     ],
-     [
       "股票",
-      9.26
+      59.94
      ],
      [
-      "可換股債券",
-      5.23
+      "債券",
+      30.22
      ],
      [
       "現金",
-      2.79
+      9.42
      ],
      [
-      "優先股",
-      0.31
+      "其他",
+      0.41
      ]
     ],
     "date": "2026/09/30",
     "countries": [
      [
       "美國",
-      53.25
+      65.77
      ],
      [
       "英國",
-      5.37
+      6.18
      ],
      [
       "台灣",
-      2.98
+      4.6
      ],
      [
       "法國",
-      2.78
-     ],
-     [
-      "德國",
-      2.64
-     ],
-     [
-      "中國",
-      2.3
-     ],
-     [
-      "加拿大",
-      2.09
+      4.11
      ],
      [
       "日本",
-      2.09
+      3.55
      ],
      [
-      "西班牙",
-      1.38
+      "德國",
+      3.1
+     ],
+     [
+      "加拿大",
+      2.5
+     ],
+     [
+      "義大利",
+      2.28
      ],
      [
       "墨西哥",
-      1.2
+      1.7
+     ],
+     [
+      "荷蘭",
+      1.68
      ]
     ],
     "sectors": [
      [
       "科技",
-      61.37
-     ],
-     [
-      "通訊服務",
-      8.03
-     ],
-     [
-      "周期性消費",
-      7.09
+      43.57
      ],
      [
       "金融服務",
-      5.66
+      16.67
      ],
      [
-      "健康護理",
-      5.46
+      "周期性消費",
+      11.03
+     ],
+     [
+      "通訊服務",
+      10.16
      ],
      [
       "工業",
-      4.56
+      8.82
      ],
      [
-      "基礎原物料",
-      2.02
+      "健康護理",
+      6.47
      ],
      [
       "防禦性消費",
-      1.83
+      1.17
      ],
      [
       "能源",
-      1.83
+      1.02
      ],
      [
-      "房地產",
-      1.1
+      "基礎原物料",
+      0.59
+     ],
+     [
+      "公用事業",
+      0.35
      ]
     ],
     "top10": [
      [
-      "施羅德環球基金系列-環球收息債券(美元)C-累積",
-      9.15
-     ],
-     [
-      "東方匯理基金策略收益債券 I2 美元",
-      7.08
-     ],
-     [
-      "法巴永續高評等企業債券基金 I (美元)",
-      6.6
-     ],
-     [
-      "野村基金(愛爾蘭系列)-全球多元收益債券基金(TI美元類",
-      5.52
-     ],
-     [
-      "東方匯理基金美元短期債券 I2 美元",
-      5.39
-     ],
-     [
-      "PIMCO短年期債券基金-機構H級類別(累積股份)",
-      4.92
-     ],
-     [
-      "施羅德環球基金系列-環球可轉換債券(美元)C-累積",
-      4.82
-     ],
-     [
-      "瀚亞投資-美國優質債券基金C(美元)",
+      "NVIDIA CORP",
       4.73
      ],
      [
-      "普徠仕全球收益非投資等級債券基金I級別(美元)",
-      4.35
+      "MICROSOFT CORP",
+      3.85
      ],
      [
-      "富蘭克林坦伯頓全球投資系列-精選收益基金美元I(acc)",
-      3.86
+      "ALPHABET INC-CL C",
+      3.0
+     ],
+     [
+      "APPLE INC",
+      2.86
+     ],
+     [
+      "CCO HLDGS LLC/CAP CORP",
+      2.58
+     ],
+     [
+      "AMAZON.COM INC",
+      2.51
+     ],
+     [
+      "ISHARES EURO HY CORP BND",
+      2.31
+     ],
+     [
+      "ISHARES MSCI CANADA ETF",
+      2.24
+     ],
+     [
+      "Meta平台公司",
+      1.97
+     ],
+     [
+      "台積電",
+      1.91
      ]
     ]
    },
-   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/CIT105",
-   "group": "股債平衡-保守",
-   "tags": [
-    "組合基金"
-   ],
+   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/CSI100",
+   "group": "股債平衡-穩健",
+   "tags": [],
    "notes": [],
    "etfs": [
     {
-     "code": "AOK",
-     "name": "iShares 保守配置 30/70",
+     "code": "AOR",
+     "name": "iShares 成長配置 60/40",
      "market": "US",
      "match": "close",
-     "note": "本基金股票約 12%"
+     "note": "本基金股票約 60%"
     },
     {
      "code": "AOM",
@@ -13034,230 +12374,234 @@
      "market": "US",
      "match": "close",
      "note": ""
-    },
-    {
-     "code": "BNDW",
-     "name": "Vanguard 全世界債券",
-     "market": "US",
-     "match": "diy",
-     "note": "股票很少，接近純債"
     }
    ],
    "mix": {
-    "stock": 9.3,
-    "bond": 73.8,
-    "tw": 3.0,
-    "cn": 2.3,
-    "tech": 61.4
+    "stock": 59.9,
+    "bond": 30.2,
+    "tw": 4.6,
+    "cn": 0.0,
+    "tech": 43.6
    }
   },
   {
-   "id": "CSI102",
-   "name": "【好好退休】國泰豐益債券組合證券投資信託基金R",
-   "company": "國泰證券投資信託股份有限公司",
+   "id": "NOM143",
+   "name": "【好好退休】野村多元收益多重資產證券投資信託基金（Ｓ級別）",
+   "company": "野村證券投資信託股份有限公司",
    "tisaType": "好好退休",
-   "fundType": "債券型",
-   "msCategory": "環球債券-靈活策略",
+   "fundType": "平衡型",
+   "msCategory": "新台幣平衡型股債混合",
    "region": "全球",
-   "inception": "2021/09/23",
+   "inception": "2018/05/23",
    "risk": 3,
    "morningstar": 2,
    "currency": "TWD",
-   "nav": 14.3181,
-   "navDate": "2026/12/01",
-   "change": -0.06,
-   "aum": 644194271.21,
-   "sharpe": 0.84,
-   "stdev1y": 4.11,
+   "nav": 12.4654,
+   "navDate": "2026/12/02",
+   "change": -0.17,
+   "aum": 4708168431.0,
+   "sharpe": 0.35,
+   "stdev1y": 13.43,
    "ret": {
-    "quarter": -1.33,
-    "half": 0.87,
-    "one": 4.76,
-    "two": 7.61,
-    "three": 14.63,
-    "five": 8.41,
-    "beginning": 7.57
+    "quarter": -7.47,
+    "half": -4.88,
+    "one": 5.34,
+    "two": 9.13,
+    "three": 31.81,
+    "five": 23.11,
+    "beginning": 23.11
    },
-   "ytd": 2.5517,
+   "ytd": 6.20094,
    "rsp": {
-    "one": 1.25,
-    "two": 4.42,
-    "three": 6.29,
-    "five": 9.25
+    "one": 4.85,
+    "two": 11.32,
+    "three": 16.41,
+    "five": 27.1
    },
-   "fee": "0.90%",
+   "fee": "0.99%",
    "portfolio": {
     "assets": [
      [
-      "債券",
-      90.0
+      "股票",
+      57.42
      ],
      [
-      "可換股債券",
-      4.59
+      "債券",
+      28.23
      ],
      [
       "現金",
-      4.46
+      6.79
+     ],
+     [
+      "可換股債券",
+      6.06
      ],
      [
       "其他",
-      0.76
+      1.06
      ],
      [
       "優先股",
-      0.16
-     ],
-     [
-      "股票",
-      0.02
+      0.45
      ]
     ],
     "date": "2026/09/30",
     "countries": [
      [
       "美國",
-      38.9
+      77.77
+     ],
+     [
+      "台灣",
+      9.34
+     ],
+     [
+      "澳大利亞",
+      2.77
+     ],
+     [
+      "荷蘭",
+      2.55
      ],
      [
       "英國",
-      3.89
+      1.42
      ],
      [
       "中國",
-      3.08
+      0.85
      ],
      [
-      "德國",
-      2.24
+      "加拿大",
+      0.53
      ],
      [
-      "墨西哥",
-      2.13
+      "日本",
+      0.32
      ],
      [
-      "愛爾蘭",
-      2.05
+      "韓國",
+      0.24
      ],
      [
-      "義大利",
-      1.71
-     ],
-     [
-      "阿根廷",
-      1.65
-     ],
-     [
-      "巴西",
-      1.43
-     ],
-     [
-      "哥倫比亞",
-      1.34
+      "智利",
+      0.21
      ]
     ],
     "sectors": [
      [
-      "衍生性工具",
-      27.42
+      "科技",
+      50.42
      ],
      [
-      "政府債券",
-      27.12
+      "工業",
+      10.96
      ],
      [
-      "企業債券",
-      24.86
+      "通訊服務",
+      10.56
      ],
      [
-      "現金及約當現金",
-      12.61
+      "金融服務",
+      9.08
      ],
      [
-      "證券化債券",
-      7.98
+      "健康護理",
+      5.66
+     ],
+     [
+      "能源",
+      5.5
+     ],
+     [
+      "周期性消費",
+      4.61
+     ],
+     [
+      "基礎原物料",
+      2.6
+     ],
+     [
+      "防禦性消費",
+      0.27
+     ],
+     [
+      "公用事業",
+      0.25
      ]
     ],
     "top10": [
      [
-      "安本基金 - 前緣市場債券基金 I 累積 美元",
-      12.44
+      "SS SPDR BB ST HI YIELD ETF",
+      5.66
      ],
      [
-      "東方匯理基金新興市場債券 I2 美元",
-      10.11
+      "ISHARES CONVERTIBLE BOND ETF",
+      4.41
      ],
      [
-      "施羅德環球基金系列-歐元非投資等級債券(美元避險)C-累積",
-      8.98
+      "MICROSOFT CORP",
+      3.94
      ],
      [
-      "施羅德環球基金系列-證券化債券(美元)C-累積",
-      8.73
+      "NVIDIA CORP",
+      3.31
      ],
      [
-      "瑞聯UBAM全球增益策略債券基金美元AC",
-      8.11
+      "ISHARES 0-5 YR HY CORP BOND",
+      3.3
      ],
      [
-      "MFS全盛基金系列-MFS全盛全球非投資等級債券基金 I1(美元)",
-      7.17
+      "ISHARES CORE S&P 500 ETF",
+      3.24
      ],
      [
-      "PIMCO新興市場債券基金-機構H級類別(累積股份)",
-      5.95
+      "ALPHABET INC-CL C",
+      3.13
      ],
      [
-      "摩根環球債券收益美元I股累計",
-      5.36
+      "SS SPDR BB CONV SEC ETF",
+      2.93
      ],
      [
-      "富蘭克林坦伯頓全球投資系列-新興國家固定收益基金美元I(acc)股",
-      5.07
+      "ISHARES EXPANDED TECH-SOFTWARE",
+      2.77
      ],
      [
-      "施羅德環球基金系列-環球高收益(美元)C-累積",
-      4.96
+      "LAM RESEARCH CORP",
+      2.76
      ]
     ]
    },
-   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/CSI102",
-   "group": "全球債券",
+   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/NOM143",
+   "group": "股債平衡-穩健",
    "tags": [
-    "組合基金",
-    "中國曝險 3%",
-    "含非投資等級／新興債"
+    "多重資產"
    ],
    "notes": [],
    "etfs": [
     {
-     "code": "EMB",
-     "name": "iShares 新興市場美元債",
+     "code": "AOR",
+     "name": "iShares 成長配置 60/40",
      "market": "US",
-     "match": "diy",
-     "note": "前十大有約 55% 是新興市場／非投資等級債基金"
+     "match": "close",
+     "note": "本基金股票約 60%"
     },
     {
-     "code": "HYG",
-     "name": "iShares 非投資等級公司債",
+     "code": "AOA",
+     "name": "iShares 積極配置 80/20",
      "market": "US",
-     "match": "diy",
+     "match": "close",
      "note": ""
-    },
-    {
-     "code": "BNDW",
-     "name": "Vanguard 全世界債券",
-     "market": "US",
-     "match": "diy",
-     "note": "投資級部分"
     }
    ],
    "mix": {
-    "stock": 0.0,
-    "bond": 94.6,
-    "tw": 0.0,
-    "cn": 3.1,
-    "tech": 0.0
+    "stock": 57.4,
+    "bond": 34.3,
+    "tw": 9.3,
+    "cn": 0.8,
+    "tech": 50.4
    }
   },
   {
@@ -13272,9 +12616,9 @@
    "risk": 2,
    "morningstar": 3,
    "currency": "TWD",
-   "nav": 12.0365,
-   "navDate": "2026/12/01",
-   "change": -0.09,
+   "nav": 12.0415,
+   "navDate": "2026/12/02",
+   "change": 0.04,
    "aum": 844548534.98,
    "sharpe": 0.7,
    "stdev1y": 4.62,
@@ -13488,6 +12832,662 @@
    }
   },
   {
+   "id": "NOM124",
+   "name": "【好好退休】野村動態配置多重資產證券投資信託基金(S級別)",
+   "company": "野村證券投資信託股份有限公司",
+   "tisaType": "好好退休",
+   "fundType": "平衡型",
+   "msCategory": "新台幣平衡型股債混合",
+   "region": "全球",
+   "inception": "2018/05/23",
+   "risk": 3,
+   "morningstar": 2,
+   "currency": "TWD",
+   "nav": 16.0282,
+   "navDate": "2026/12/02",
+   "change": -0.11,
+   "aum": 895617510.34,
+   "sharpe": 0.22,
+   "stdev1y": 19.66,
+   "ret": {
+    "quarter": -8.5,
+    "half": -9.48,
+    "one": 3.98,
+    "two": 7.52,
+    "three": 28.0,
+    "five": 9.87,
+    "beginning": 58.21
+   },
+   "ytd": 4.24117,
+   "rsp": {
+    "one": 2.7,
+    "two": 10.03,
+    "three": 14.39,
+    "five": 23.88
+   },
+   "fee": "0.99%",
+   "portfolio": {
+    "assets": [
+     [
+      "股票",
+      69.28
+     ],
+     [
+      "債券",
+      20.79
+     ],
+     [
+      "現金",
+      6.32
+     ],
+     [
+      "可換股債券",
+      3.05
+     ],
+     [
+      "優先股",
+      0.56
+     ],
+     [
+      "其他",
+      -0.01
+     ]
+    ],
+    "date": "2026/09/30",
+    "countries": [
+     [
+      "美國",
+      61.53
+     ],
+     [
+      "台灣",
+      15.12
+     ],
+     [
+      "日本",
+      3.93
+     ],
+     [
+      "韓國",
+      3.57
+     ],
+     [
+      "中國",
+      2.75
+     ],
+     [
+      "印度",
+      1.59
+     ],
+     [
+      "澳大利亞",
+      1.43
+     ],
+     [
+      "加拿大",
+      1.36
+     ],
+     [
+      "瑞士",
+      1.26
+     ],
+     [
+      "法國",
+      1.25
+     ]
+    ],
+    "sectors": [
+     [
+      "科技",
+      48.84
+     ],
+     [
+      "金融服務",
+      13.0
+     ],
+     [
+      "工業",
+      8.63
+     ],
+     [
+      "通訊服務",
+      8.33
+     ],
+     [
+      "健康護理",
+      8.14
+     ],
+     [
+      "周期性消費",
+      5.38
+     ],
+     [
+      "能源",
+      4.06
+     ],
+     [
+      "防禦性消費",
+      1.71
+     ],
+     [
+      "基礎原物料",
+      1.69
+     ],
+     [
+      "房地產",
+      0.12
+     ]
+    ],
+    "top10": [
+     [
+      "ISHARES JP MORGAN USD EMERGI",
+      5.21
+     ],
+     [
+      "TAIWAN SEMICONDUCTOR-SP ADR",
+      4.13
+     ],
+     [
+      "ALPHABET INC-CL C",
+      3.82
+     ],
+     [
+      "SS SPDR BB CONV SEC ETF",
+      3.8
+     ],
+     [
+      "高盛大中華股票基金X股美元",
+      3.42
+     ],
+     [
+      "NVIDIA CORP",
+      3.25
+     ],
+     [
+      "野村全球品牌基金-累積類型新臺幣計價",
+      3.2
+     ],
+     [
+      "VALERO ENERGY CORP",
+      2.75
+     ],
+     [
+      "CITIGROUP INC",
+      2.65
+     ],
+     [
+      "聯發科",
+      2.59
+     ]
+    ]
+   },
+   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/NOM124",
+   "group": "股債平衡-積極",
+   "tags": [
+    "多重資產"
+   ],
+   "notes": [],
+   "etfs": [
+    {
+     "code": "AOA",
+     "name": "iShares 積極配置 80/20",
+     "market": "US",
+     "match": "close",
+     "note": "本基金股票約 71%"
+    },
+    {
+     "code": "AOR",
+     "name": "iShares 成長配置 60/40",
+     "market": "US",
+     "match": "close",
+     "note": ""
+    }
+   ],
+   "mix": {
+    "stock": 69.3,
+    "bond": 23.8,
+    "tw": 15.1,
+    "cn": 2.8,
+    "tech": 48.8
+   }
+  },
+  {
+   "id": "CSI102",
+   "name": "【好好退休】國泰豐益債券組合證券投資信託基金R",
+   "company": "國泰證券投資信託股份有限公司",
+   "tisaType": "好好退休",
+   "fundType": "債券型",
+   "msCategory": "環球債券-靈活策略",
+   "region": "全球",
+   "inception": "2021/09/23",
+   "risk": 3,
+   "morningstar": 2,
+   "currency": "TWD",
+   "nav": 14.3259,
+   "navDate": "2026/12/02",
+   "change": 0.05,
+   "aum": 644194271.21,
+   "sharpe": 0.62,
+   "stdev1y": 3.92,
+   "ret": {
+    "quarter": -0.41,
+    "half": 0.98,
+    "one": 3.72,
+    "two": 6.97,
+    "three": 14.14,
+    "five": 10.15,
+    "beginning": 8.17
+   },
+   "ytd": 3.11962,
+   "rsp": {
+    "one": 1.25,
+    "two": 4.42,
+    "three": 6.29,
+    "five": 9.25
+   },
+   "fee": "0.90%",
+   "portfolio": {
+    "assets": [
+     [
+      "債券",
+      90.0
+     ],
+     [
+      "可換股債券",
+      4.59
+     ],
+     [
+      "現金",
+      4.46
+     ],
+     [
+      "其他",
+      0.76
+     ],
+     [
+      "優先股",
+      0.16
+     ],
+     [
+      "股票",
+      0.02
+     ]
+    ],
+    "date": "2026/09/30",
+    "countries": [
+     [
+      "美國",
+      38.9
+     ],
+     [
+      "英國",
+      3.89
+     ],
+     [
+      "中國",
+      3.08
+     ],
+     [
+      "德國",
+      2.24
+     ],
+     [
+      "墨西哥",
+      2.13
+     ],
+     [
+      "愛爾蘭",
+      2.05
+     ],
+     [
+      "義大利",
+      1.71
+     ],
+     [
+      "阿根廷",
+      1.65
+     ],
+     [
+      "巴西",
+      1.43
+     ],
+     [
+      "哥倫比亞",
+      1.34
+     ]
+    ],
+    "sectors": [
+     [
+      "衍生性工具",
+      27.42
+     ],
+     [
+      "政府債券",
+      27.12
+     ],
+     [
+      "企業債券",
+      24.86
+     ],
+     [
+      "現金及約當現金",
+      12.61
+     ],
+     [
+      "證券化債券",
+      7.98
+     ]
+    ],
+    "top10": [
+     [
+      "安本基金 - 前緣市場債券基金 I 累積 美元",
+      12.44
+     ],
+     [
+      "東方匯理基金新興市場債券 I2 美元",
+      10.11
+     ],
+     [
+      "施羅德環球基金系列-歐元非投資等級債券(美元避險)C-累積",
+      8.98
+     ],
+     [
+      "施羅德環球基金系列-證券化債券(美元)C-累積",
+      8.73
+     ],
+     [
+      "瑞聯UBAM全球增益策略債券基金美元AC",
+      8.11
+     ],
+     [
+      "MFS全盛基金系列-MFS全盛全球非投資等級債券基金 I1(美元)",
+      7.17
+     ],
+     [
+      "PIMCO新興市場債券基金-機構H級類別(累積股份)",
+      5.95
+     ],
+     [
+      "摩根環球債券收益美元I股累計",
+      5.36
+     ],
+     [
+      "富蘭克林坦伯頓全球投資系列-新興國家固定收益基金美元I(acc)股",
+      5.07
+     ],
+     [
+      "施羅德環球基金系列-環球高收益(美元)C-累積",
+      4.96
+     ]
+    ]
+   },
+   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/CSI102",
+   "group": "全球債券",
+   "tags": [
+    "組合基金",
+    "中國曝險 3%",
+    "含非投資等級／新興債"
+   ],
+   "notes": [],
+   "etfs": [
+    {
+     "code": "EMB",
+     "name": "iShares 新興市場美元債",
+     "market": "US",
+     "match": "diy",
+     "note": "前十大有約 55% 是新興市場／非投資等級債基金"
+    },
+    {
+     "code": "HYG",
+     "name": "iShares 非投資等級公司債",
+     "market": "US",
+     "match": "diy",
+     "note": ""
+    },
+    {
+     "code": "BNDW",
+     "name": "Vanguard 全世界債券",
+     "market": "US",
+     "match": "diy",
+     "note": "投資級部分"
+    }
+   ],
+   "mix": {
+    "stock": 0.0,
+    "bond": 94.6,
+    "tw": 0.0,
+    "cn": 3.1,
+    "tech": 0.0
+   }
+  },
+  {
+   "id": "CIT105",
+   "name": "【好享退-群益保守型】群益全民安穩樂退組合基金P(累積型-新台幣)",
+   "company": "群益證券投資信託股份有限公司",
+   "tisaType": "好享退",
+   "fundType": "債券型",
+   "msCategory": "新台幣保守型股債混合",
+   "region": "全球",
+   "inception": "2019/07/23",
+   "risk": 2,
+   "morningstar": 3,
+   "currency": "TWD",
+   "nav": 11.9237,
+   "navDate": "2026/12/02",
+   "change": 0.04,
+   "aum": 844548534.98,
+   "sharpe": 0.39,
+   "stdev1y": 4.3,
+   "ret": {
+    "quarter": -0.1,
+    "half": -0.33,
+    "one": 2.89,
+    "two": 5.93,
+    "three": 20.01,
+    "five": 21.19,
+    "beginning": 18.97
+   },
+   "ytd": 2.48267,
+   "rsp": {
+    "one": 1.13,
+    "two": 4.15,
+    "three": 7.06,
+    "five": 13.69
+   },
+   "fee": "0.30%",
+   "portfolio": {
+    "assets": [
+     [
+      "債券",
+      68.56
+     ],
+     [
+      "其他",
+      13.86
+     ],
+     [
+      "股票",
+      9.26
+     ],
+     [
+      "可換股債券",
+      5.23
+     ],
+     [
+      "現金",
+      2.79
+     ],
+     [
+      "優先股",
+      0.31
+     ]
+    ],
+    "date": "2026/09/30",
+    "countries": [
+     [
+      "美國",
+      53.25
+     ],
+     [
+      "英國",
+      5.37
+     ],
+     [
+      "台灣",
+      2.98
+     ],
+     [
+      "法國",
+      2.78
+     ],
+     [
+      "德國",
+      2.64
+     ],
+     [
+      "中國",
+      2.3
+     ],
+     [
+      "加拿大",
+      2.09
+     ],
+     [
+      "日本",
+      2.09
+     ],
+     [
+      "西班牙",
+      1.38
+     ],
+     [
+      "墨西哥",
+      1.2
+     ]
+    ],
+    "sectors": [
+     [
+      "科技",
+      61.37
+     ],
+     [
+      "通訊服務",
+      8.03
+     ],
+     [
+      "周期性消費",
+      7.09
+     ],
+     [
+      "金融服務",
+      5.66
+     ],
+     [
+      "健康護理",
+      5.46
+     ],
+     [
+      "工業",
+      4.56
+     ],
+     [
+      "基礎原物料",
+      2.02
+     ],
+     [
+      "防禦性消費",
+      1.83
+     ],
+     [
+      "能源",
+      1.83
+     ],
+     [
+      "房地產",
+      1.1
+     ]
+    ],
+    "top10": [
+     [
+      "施羅德環球基金系列-環球收息債券(美元)C-累積",
+      9.15
+     ],
+     [
+      "東方匯理基金策略收益債券 I2 美元",
+      7.08
+     ],
+     [
+      "法巴永續高評等企業債券基金 I (美元)",
+      6.6
+     ],
+     [
+      "野村基金(愛爾蘭系列)-全球多元收益債券基金(TI美元類",
+      5.52
+     ],
+     [
+      "東方匯理基金美元短期債券 I2 美元",
+      5.39
+     ],
+     [
+      "PIMCO短年期債券基金-機構H級類別(累積股份)",
+      4.92
+     ],
+     [
+      "施羅德環球基金系列-環球可轉換債券(美元)C-累積",
+      4.82
+     ],
+     [
+      "瀚亞投資-美國優質債券基金C(美元)",
+      4.73
+     ],
+     [
+      "普徠仕全球收益非投資等級債券基金I級別(美元)",
+      4.35
+     ],
+     [
+      "富蘭克林坦伯頓全球投資系列-精選收益基金美元I(acc)",
+      3.86
+     ]
+    ]
+   },
+   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/CIT105",
+   "group": "股債平衡-保守",
+   "tags": [
+    "組合基金"
+   ],
+   "notes": [],
+   "etfs": [
+    {
+     "code": "AOK",
+     "name": "iShares 保守配置 30/70",
+     "market": "US",
+     "match": "close",
+     "note": "本基金股票約 12%"
+    },
+    {
+     "code": "AOM",
+     "name": "iShares 穩健配置 40/60",
+     "market": "US",
+     "match": "close",
+     "note": ""
+    },
+    {
+     "code": "BNDW",
+     "name": "Vanguard 全世界債券",
+     "market": "US",
+     "match": "diy",
+     "note": "股票很少，接近純債"
+    }
+   ],
+   "mix": {
+    "stock": 9.3,
+    "bond": 73.8,
+    "tw": 3.0,
+    "cn": 2.3,
+    "tech": 61.4
+   }
+  },
+  {
    "id": "SKI069",
    "name": "【好好退休】台新全球債券基金(R類型)新台幣",
    "company": "台新證券投資信託股份有限公司",
@@ -13499,9 +13499,9 @@
    "risk": 2,
    "morningstar": 1,
    "currency": "TWD",
-   "nav": 11.5948,
-   "navDate": "2026/12/01",
-   "change": -0.46,
+   "nav": 11.6141,
+   "navDate": "2026/12/02",
+   "change": 0.17,
    "aum": 2162288251.07,
    "sharpe": 0.26,
    "stdev1y": 5.16,
@@ -13641,22 +13641,22 @@
    "risk": 3,
    "morningstar": 2,
    "currency": "TWD",
-   "nav": 10.8751,
-   "navDate": "2026/12/01",
-   "change": -0.25,
+   "nav": 10.8748,
+   "navDate": "2026/12/02",
+   "change": 0.0,
    "aum": 9440777148.18,
-   "sharpe": 0.29,
-   "stdev1y": 4.08,
+   "sharpe": 0.14,
+   "stdev1y": 3.93,
    "ret": {
-    "quarter": -1.22,
-    "half": 0.32,
-    "one": 2.41,
-    "two": 5.46,
-    "three": 15.23,
-    "five": 6.03,
-    "beginning": 7.96
+    "quarter": 0.1,
+    "half": 0.86,
+    "one": 1.76,
+    "two": 4.92,
+    "three": 13.87,
+    "five": 7.9,
+    "beginning": 8.74
    },
-   "ytd": 0.72023,
+   "ytd": 1.45164,
    "rsp": {
     "one": 0.32,
     "two": 2.57,
@@ -13853,22 +13853,22 @@
    "risk": 3,
    "morningstar": 1,
    "currency": "TWD",
-   "nav": 10.4363,
-   "navDate": "2026/12/01",
-   "change": -0.25,
+   "nav": 10.4359,
+   "navDate": "2026/12/02",
+   "change": 0.0,
    "aum": 9440777148.18,
-   "sharpe": 0.21,
-   "stdev1y": 4.08,
+   "sharpe": 0.06,
+   "stdev1y": 3.93,
    "ret": {
-    "quarter": -1.29,
-    "half": 0.17,
-    "one": 2.1,
-    "two": 4.83,
-    "three": 14.2,
-    "five": 4.47,
-    "beginning": 3.94
+    "quarter": 0.03,
+    "half": 0.7,
+    "one": 1.45,
+    "two": 4.28,
+    "three": 12.85,
+    "five": 6.31,
+    "beginning": 4.67
    },
-   "ytd": 0.46899,
+   "ytd": 1.17199,
    "rsp": {
     "one": 0.16,
     "two": 2.24,
@@ -14065,9 +14065,9 @@
    "risk": 2,
    "morningstar": 1,
    "currency": "TWD",
-   "nav": 10.6667,
-   "navDate": "2026/12/01",
-   "change": -0.43,
+   "nav": 10.6738,
+   "navDate": "2026/12/02",
+   "change": 0.07,
    "aum": 1779572512.72,
    "sharpe": -0.13,
    "stdev1y": 4.98,
@@ -14250,9 +14250,9 @@
    "risk": 4,
    "morningstar": 1,
    "currency": "TWD",
-   "nav": 12.3956,
-   "navDate": "2026/12/01",
-   "change": 2.82,
+   "nav": 12.3673,
+   "navDate": "2026/12/02",
+   "change": -0.23,
    "aum": 718353959.0,
    "sharpe": 0.05,
    "stdev1y": 24.98,
@@ -14469,9 +14469,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 8.97,
-   "navDate": "2026/12/01",
-   "change": 2.63,
+   "nav": 8.88,
+   "navDate": "2026/12/02",
+   "change": -1.0,
    "aum": 694251445.65,
    "sharpe": -0.37,
    "stdev1y": 17.45,
@@ -14690,22 +14690,22 @@
    "risk": 4,
    "morningstar": 1,
    "currency": "TWD",
-   "nav": 10.71,
-   "navDate": "2026/12/01",
-   "change": 3.28,
+   "nav": 10.56,
+   "navDate": "2026/12/02",
+   "change": -1.4,
    "aum": 404183646.09,
-   "sharpe": -0.17,
-   "stdev1y": 29.06,
+   "sharpe": -0.54,
+   "stdev1y": 30.81,
    "ret": {
-    "quarter": -4.52,
-    "half": -20.25,
-    "one": -7.26,
-    "two": -4.91,
-    "three": 14.82,
-    "five": 12.71,
-    "beginning": 17.14
+    "quarter": -18.35,
+    "half": -23.64,
+    "one": -18.15,
+    "two": -17.37,
+    "three": -1.05,
+    "five": 1.37,
+    "beginning": 4.54
    },
-   "ytd": -8.21485,
+   "ytd": -18.08847,
    "rsp": {
     "one": -11.64,
     "two": -6.66,
@@ -14904,9 +14904,9 @@
    "risk": 5,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 17.41,
-   "navDate": "2026/12/02",
-   "change": -1.97,
+   "nav": 18.38,
+   "navDate": "2026/12/03",
+   "change": 5.57,
    "aum": 2036516531.0,
    "sharpe": null,
    "stdev1y": null,
@@ -15066,9 +15066,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 12.85,
-   "navDate": "2026/12/02",
-   "change": -2.21,
+   "nav": 13.51,
+   "navDate": "2026/12/03",
+   "change": 5.14,
    "aum": 6188805279.0,
    "sharpe": null,
    "stdev1y": null,
@@ -15236,9 +15236,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 14.82,
-   "navDate": "2026/12/02",
-   "change": -0.94,
+   "nav": 15.2,
+   "navDate": "2026/12/03",
+   "change": 2.56,
    "aum": 2741808823.0,
    "sharpe": null,
    "stdev1y": null,
@@ -15406,9 +15406,9 @@
    "risk": 3,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 11.16,
-   "navDate": "2026/12/01",
-   "change": 1.36,
+   "nav": 11.22,
+   "navDate": "2026/12/02",
+   "change": 0.54,
    "aum": 2307120210.93,
    "sharpe": null,
    "stdev1y": null,
@@ -15619,9 +15619,9 @@
    "risk": 2,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 9.9977,
-   "navDate": "2026/12/01",
-   "change": -0.73,
+   "nav": 10.0062,
+   "navDate": "2026/12/02",
+   "change": 0.08,
    "aum": 4054065308.69,
    "sharpe": null,
    "stdev1y": null,
@@ -15788,9 +15788,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 10.74,
-   "navDate": "2026/12/02",
-   "change": -2.36,
+   "nav": 11.4,
+   "navDate": "2026/12/03",
+   "change": 6.14,
    "aum": 14156119916.0,
    "sharpe": null,
    "stdev1y": null,
@@ -15950,9 +15950,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 12.6,
-   "navDate": "2026/12/02",
-   "change": -2.48,
+   "nav": 13.37,
+   "navDate": "2026/12/03",
+   "change": 6.11,
    "aum": 2441562200.0,
    "sharpe": null,
    "stdev1y": null,
@@ -16112,9 +16112,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 7.62,
-   "navDate": "2026/12/02",
-   "change": -2.43,
+   "nav": 7.99,
+   "navDate": "2026/12/03",
+   "change": 4.86,
    "aum": 5800236108.0,
    "sharpe": null,
    "stdev1y": null,
@@ -16291,9 +16291,9 @@
    "risk": 3,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 10.1514,
-   "navDate": "2026/12/01",
-   "change": -0.09,
+   "nav": 10.1567,
+   "navDate": "2026/12/02",
+   "change": 0.05,
    "aum": null,
    "sharpe": null,
    "stdev1y": null,
@@ -16484,9 +16484,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 189.33,
-   "navDate": "2026/12/02",
-   "change": -2.13,
+   "nav": 200.78,
+   "navDate": "2026/12/03",
+   "change": 6.05,
    "aum": 6562409308.0,
    "sharpe": null,
    "stdev1y": null,
@@ -16639,9 +16639,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 304.33,
-   "navDate": "2026/12/02",
-   "change": -1.93,
+   "nav": 322.12,
+   "navDate": "2026/12/03",
+   "change": 5.85,
    "aum": 8000325234.0,
    "sharpe": null,
    "stdev1y": null,
@@ -16794,9 +16794,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 34.62,
-   "navDate": "2026/12/02",
-   "change": -3.86,
+   "nav": 36.98,
+   "navDate": "2026/12/03",
+   "change": 6.82,
    "aum": 1226738742.0,
    "sharpe": null,
    "stdev1y": null,
@@ -16945,9 +16945,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 27.27,
-   "navDate": "2026/12/02",
-   "change": -2.43,
+   "nav": 28.83,
+   "navDate": "2026/12/03",
+   "change": 5.72,
    "aum": 2457466840.0,
    "sharpe": null,
    "stdev1y": null,
@@ -17102,9 +17102,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 8.17,
-   "navDate": "2026/12/01",
-   "change": 3.16,
+   "nav": 8.22,
+   "navDate": "2026/12/02",
+   "change": 0.61,
    "aum": 1344069690.0,
    "sharpe": null,
    "stdev1y": null,
@@ -17269,9 +17269,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 7.66,
-   "navDate": "2026/12/02",
-   "change": -2.54,
+   "nav": 8.1,
+   "navDate": "2026/12/03",
+   "change": 5.74,
    "aum": 988533293.0,
    "sharpe": null,
    "stdev1y": null,
@@ -17432,9 +17432,9 @@
    "risk": 5,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 198.4,
-   "navDate": "2026/12/02",
-   "change": -2.24,
+   "nav": 211.14,
+   "navDate": "2026/12/03",
+   "change": 6.42,
    "aum": 1815190323.0,
    "sharpe": null,
    "stdev1y": null,
@@ -17587,9 +17587,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 110.0721,
-   "navDate": "2026/12/02",
-   "change": -2.26,
+   "nav": 114.0854,
+   "navDate": "2026/12/03",
+   "change": 3.65,
    "aum": 1304193884.0,
    "sharpe": null,
    "stdev1y": null,
@@ -17752,9 +17752,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 142.34,
-   "navDate": "2026/12/02",
-   "change": -2.36,
+   "nav": 150.9,
+   "navDate": "2026/12/03",
+   "change": 6.01,
    "aum": 3084093814.0,
    "sharpe": null,
    "stdev1y": null,
@@ -17907,9 +17907,9 @@
    "risk": 5,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 326.28,
-   "navDate": "2026/12/02",
-   "change": -2.62,
+   "nav": 348.14,
+   "navDate": "2026/12/03",
+   "change": 6.7,
    "aum": 2681750813.0,
    "sharpe": null,
    "stdev1y": null,
@@ -18069,9 +18069,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 148.76,
-   "navDate": "2026/12/02",
-   "change": -1.91,
+   "nav": 157.49,
+   "navDate": "2026/12/03",
+   "change": 5.87,
    "aum": 1666771834.0,
    "sharpe": null,
    "stdev1y": null,
@@ -18224,9 +18224,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 111.82,
-   "navDate": "2026/12/02",
-   "change": -2.62,
+   "nav": 118.54,
+   "navDate": "2026/12/03",
+   "change": 6.01,
    "aum": 1348734687.0,
    "sharpe": null,
    "stdev1y": null,
@@ -18382,10 +18382,10 @@
    "risk": 3,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 9.85,
-   "navDate": "2026/12/01",
-   "change": 0.51,
-   "aum": 4573063059.35,
+   "nav": 9.87,
+   "navDate": "2026/12/02",
+   "change": 0.2,
+   "aum": 4604969177.0,
    "sharpe": null,
    "stdev1y": null,
    "ret": {
@@ -18603,9 +18603,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 7.77,
-   "navDate": "2026/12/02",
-   "change": -2.39,
+   "nav": 8.17,
+   "navDate": "2026/12/03",
+   "change": 5.15,
    "aum": 1530102852.0,
    "sharpe": null,
    "stdev1y": null,
@@ -18773,9 +18773,9 @@
    "risk": 3,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 7.85,
-   "navDate": "2026/12/02",
-   "change": -2.36,
+   "nav": 8.28,
+   "navDate": "2026/12/03",
+   "change": 5.48,
    "aum": 896441364.0,
    "sharpe": null,
    "stdev1y": null,
@@ -18933,9 +18933,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 8.91,
-   "navDate": "2026/12/02",
-   "change": -2.52,
+   "nav": 9.34,
+   "navDate": "2026/12/03",
+   "change": 4.83,
    "aum": 743373222.0,
    "sharpe": null,
    "stdev1y": null,
@@ -19084,9 +19084,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 10.0,
-   "navDate": "2026/12/02",
-   "change": -3.38,
+   "nav": 10.63,
+   "navDate": "2026/12/03",
+   "change": 6.3,
    "aum": 20630411613.0,
    "sharpe": null,
    "stdev1y": null,
