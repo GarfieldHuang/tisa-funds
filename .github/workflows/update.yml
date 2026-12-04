@@ -17,14 +17,14 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: 抓台股 ETF 持股（算重疊度用，失敗就沿用舊檔）
         run: python scripts/etf_holdings.py || true
-      - name: 抓基金資料
-        run: python scripts/fetch_funds.py
+      - name: 抓基金資料（基富通偶爾逾時，失敗等 10 分鐘再試一次）
+        run: python scripts/fetch_funds.py || (sleep 600 && python scripts/fetch_funds.py)
       - name: 有變動才 commit
         run: |
           git config user.name "github-actions[bot]"

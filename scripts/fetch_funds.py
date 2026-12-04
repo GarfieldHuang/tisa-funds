@@ -37,7 +37,7 @@ HEADERS = {
 PERIODS = ["threeMonths", "sixMonths", "sinceThisYear", "oneYear", "twoYears", "threeYears", "fiveYears", "tenYears", "sinceEstablished"]
 
 
-def post(path: str, data: dict, retries: int = 3) -> dict:
+def post(path: str, data: dict, retries: int = 5) -> dict:
     body = json.dumps({"data": data}).encode()
     for attempt in range(retries):
         try:
@@ -51,7 +51,7 @@ def post(path: str, data: dict, retries: int = 3) -> dict:
             if attempt == retries - 1:
                 raise
             print(f"  retry {path} ({e})", file=sys.stderr)
-            time.sleep(2 * (attempt + 1))
+            time.sleep(5 * 2 ** attempt)  # 5, 10, 20, 40 秒，撐過基富通短暫逾時
     raise AssertionError
 
 
