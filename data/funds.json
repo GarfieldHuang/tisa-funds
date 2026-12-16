@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T19:39+08:00",
+ "updatedAt": "2026-12-16T15:09+08:00",
  "source": "基富通 TISA 專案基金",
  "etfHoldingsDate": "2026/11/30",
  "funds": [
@@ -349,7 +349,7 @@
      "market": "TW",
      "match": "partial",
      "note": "主動式 ETF",
-     "overlap": 53
+     "overlap": 49
     },
     {
      "code": "00995A",
@@ -822,20 +822,20 @@
    "notes": [],
    "etfs": [
     {
-     "code": "00407A",
-     "name": "主動凱基台灣",
-     "market": "TW",
-     "match": "partial",
-     "note": "主動式 ETF",
-     "overlap": 66
-    },
-    {
      "code": "00991A",
      "name": "主動復華未來50",
      "market": "TW",
      "match": "partial",
      "note": "主動式 ETF",
      "overlap": 66
+    },
+    {
+     "code": "00407A",
+     "name": "主動凱基台灣",
+     "market": "TW",
+     "match": "partial",
+     "note": "主動式 ETF",
+     "overlap": 63
     },
     {
      "code": "00881",
@@ -1297,8 +1297,8 @@
      "overlap": 81
     },
     {
-     "code": "00407A",
-     "name": "主動凱基台灣",
+     "code": "00991A",
+     "name": "主動復華未來50",
      "market": "TW",
      "match": "close",
      "note": "主動式 ETF",
@@ -1464,7 +1464,7 @@
      "market": "TW",
      "match": "partial",
      "note": "主動式 ETF",
-     "overlap": 60
+     "overlap": 59
     },
     {
      "code": "00881",
@@ -1788,8 +1788,8 @@
      "overlap": 60
     },
     {
-     "code": "00407A",
-     "name": "主動凱基台灣",
+     "code": "00981A",
+     "name": "主動統一台股增長",
      "market": "TW",
      "match": "partial",
      "note": "主動式 ETF",
@@ -2134,12 +2134,12 @@
      "overlap": 82
     },
     {
-     "code": "00407A",
-     "name": "主動凱基台灣",
+     "code": "00406A",
+     "name": "主動中信台灣收益",
      "market": "TW",
      "match": "close",
      "note": "主動式 ETF",
-     "overlap": 81
+     "overlap": 80
     },
     {
      "code": "00881",
@@ -2289,12 +2289,12 @@
      "overlap": 62
     },
     {
-     "code": "00996A",
-     "name": "主動兆豐台灣豐收",
+     "code": "00407A",
+     "name": "主動凱基台灣",
      "market": "TW",
      "match": "partial",
      "note": "主動式 ETF",
-     "overlap": 56
+     "overlap": 60
     },
     {
      "code": "00935",
@@ -3286,20 +3286,20 @@
    "notes": [],
    "etfs": [
     {
-     "code": "00407A",
-     "name": "主動凱基台灣",
-     "market": "TW",
-     "match": "partial",
-     "note": "主動式 ETF",
-     "overlap": 69
-    },
-    {
      "code": "00994A",
      "name": "主動第一金台股優",
      "market": "TW",
      "match": "partial",
      "note": "主動式 ETF",
      "overlap": 67
+    },
+    {
+     "code": "00987A",
+     "name": "主動台新優勢成長",
+     "market": "TW",
+     "match": "partial",
+     "note": "主動式 ETF",
+     "overlap": 66
     },
     {
      "code": "00935",
@@ -3500,9 +3500,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 17.94,
-   "navDate": "2026/12/14",
-   "change": -1.7,
+   "nav": 17.55,
+   "navDate": "2026/12/15",
+   "change": -2.17,
    "aum": 22120836115.0,
    "sharpe": 1.03,
    "stdev1y": 49.11,
@@ -3635,7 +3635,7 @@
      "market": "TW",
      "match": "partial",
      "note": "主動式 ETF",
-     "overlap": 67
+     "overlap": 70
     },
     {
      "code": "00987A",
@@ -3797,20 +3797,20 @@
    "notes": [],
    "etfs": [
     {
-     "code": "00407A",
-     "name": "主動凱基台灣",
-     "market": "TW",
-     "match": "close",
-     "note": "主動式 ETF",
-     "overlap": 80
-    },
-    {
      "code": "00991A",
      "name": "主動復華未來50",
      "market": "TW",
      "match": "close",
      "note": "主動式 ETF",
      "overlap": 73
+    },
+    {
+     "code": "00407A",
+     "name": "主動凱基台灣",
+     "market": "TW",
+     "match": "close",
+     "note": "主動式 ETF",
+     "overlap": 72
     },
     {
      "code": "00881",
@@ -4736,8 +4736,8 @@
      "overlap": 76
     },
     {
-     "code": "00407A",
-     "name": "主動凱基台灣",
+     "code": "00994A",
+     "name": "主動第一金台股優",
      "market": "TW",
      "match": "close",
      "note": "主動式 ETF",
@@ -5054,20 +5054,20 @@
    "notes": [],
    "etfs": [
     {
-     "code": "00407A",
-     "name": "主動凱基台灣",
-     "market": "TW",
-     "match": "partial",
-     "note": "主動式 ETF",
-     "overlap": 62
-    },
-    {
      "code": "00992A",
      "name": "主動群益科技創新",
      "market": "TW",
      "match": "partial",
      "note": "主動式 ETF",
      "overlap": 60
+    },
+    {
+     "code": "00407A",
+     "name": "主動凱基台灣",
+     "market": "TW",
+     "match": "partial",
+     "note": "主動式 ETF",
+     "overlap": 59
     },
     {
      "code": "00881",
@@ -5212,12 +5212,12 @@
    "notes": [],
    "etfs": [
     {
-     "code": "00407A",
-     "name": "主動凱基台灣",
+     "code": "00405A",
+     "name": "主動富邦台灣龍耀",
      "market": "TW",
      "match": "diy",
      "note": "股票部位參考",
-     "overlap": 61
+     "overlap": 59
     },
     {
      "code": "00720B",
@@ -5383,12 +5383,12 @@
    "notes": [],
    "etfs": [
     {
-     "code": "00407A",
-     "name": "主動凱基台灣",
+     "code": "00400A",
+     "name": "主動國泰動能高息",
      "market": "TW",
      "match": "diy",
      "note": "股票部位參考",
-     "overlap": 71
+     "overlap": 70
     },
     {
      "code": "00720B",
@@ -5538,16 +5538,16 @@
    "notes": [],
    "etfs": [
     {
-     "code": "00405A",
-     "name": "主動富邦台灣龍耀",
+     "code": "00407A",
+     "name": "主動凱基台灣",
      "market": "TW",
      "match": "partial",
      "note": "主動式 ETF",
-     "overlap": 44
+     "overlap": 45
     },
     {
-     "code": "00994A",
-     "name": "主動第一金台股優",
+     "code": "00405A",
+     "name": "主動富邦台灣龍耀",
      "market": "TW",
      "match": "partial",
      "note": "主動式 ETF",
@@ -8211,50 +8211,50 @@
     "assets": [
      [
       "現金",
-      49.7
+      49.98
      ],
      [
       "股票",
-      32.61
+      32.01
      ],
      [
       "債券",
-      17.68
+      17.99
      ],
      [
       "其他",
-      0.01
+      0.02
      ]
     ],
-    "date": "2026/10/31",
+    "date": "2026/11/30",
     "countries": [
      [
       "美國",
-      41.79
+      42.06
      ],
      [
       "台灣",
-      11.28
+      10.09
      ],
      [
       "中國",
-      7.02
+      6.64
      ],
      [
       "韓國",
-      4.91
+      4.72
      ],
      [
       "日本",
-      4.23
+      4.25
      ],
      [
       "印度",
-      3.15
+      3.44
      ],
      [
       "英國",
-      3.04
+      3.16
      ],
      [
       "加拿大",
@@ -8262,95 +8262,95 @@
      ],
      [
       "法國",
-      2.05
+      2.1
      ],
      [
       "德國",
-      2.02
+      1.99
      ]
     ],
     "sectors": [
      [
       "科技",
-      39.06
+      36.87
      ],
      [
       "金融服務",
-      16.17
+      16.6
      ],
      [
       "工業",
-      8.92
+      9.07
      ],
      [
       "周期性消費",
-      7.72
+      8.31
      ],
      [
       "健康護理",
-      7.52
+      7.89
      ],
      [
       "通訊服務",
-      6.32
+      6.77
      ],
      [
       "防禦性消費",
-      4.1
+      4.34
      ],
      [
       "能源",
-      3.73
+      3.52
      ],
      [
       "基礎原物料",
-      3.02
+      3.06
      ],
      [
       "公用事業",
-      2.03
+      2.16
      ]
     ],
     "top10": [
      [
       "ISHARES MSCI ACWI UCITS USD ETF",
-      9.52
+      9.41
      ],
      [
       "ISHARES MSCI ACWI ETF",
-      9.47
+      9.4
      ],
      [
       "ISHARES GLOBAL AGGREGATE BON USD_D",
-      6.23
+      6.34
      ],
      [
       "ISHARES MSCI ALL COUNTRY ASIA EX J",
-      6.03
+      5.99
      ],
      [
       "ISHARES JPM USD ASIA CREDIT BOND",
-      5.34
+      5.36
      ],
      [
       "ISHARES CORE MSCI WORLD UCITS ETF",
-      4.8
+      4.74
      ],
      [
       "iShares Core Intl Aggregate Bnd ET",
-      3.4
+      3.51
      ],
      [
       "ISHARES US AGGREGATE BOND AG CACC",
-      2.83
+      2.9
      ],
      [
       "BLACKROCK BAOLI FUND",
-      2.06
+      1.79
      ],
      [
       "ISH MSCI TAIWN ETF USD DIST",
-      0.89
+      0.82
      ]
     ]
    },
@@ -8367,7 +8367,7 @@
      "name": "iShares 保守配置 30/70",
      "market": "US",
      "match": "diy",
-     "note": "目標 2050 年，目前股票約 33%；台灣沒有目標日期 ETF，越接近目標年越該往債券多的那檔移"
+     "note": "目標 2050 年，目前股票約 32%；台灣沒有目標日期 ETF，越接近目標年越該往債券多的那檔移"
     },
     {
      "code": "AOM",
@@ -8378,11 +8378,11 @@
     }
    ],
    "mix": {
-    "stock": 32.6,
-    "bond": 17.7,
-    "tw": 11.3,
-    "cn": 7.0,
-    "tech": 39.1
+    "stock": 32.0,
+    "bond": 18.0,
+    "tw": 10.1,
+    "cn": 6.6,
+    "tech": 36.9
    }
   },
   {
@@ -10138,9 +10138,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 12.5684,
-   "navDate": "2026/12/11",
-   "change": -0.54,
+   "nav": 12.4741,
+   "navDate": "2026/12/14",
+   "change": -0.75,
    "aum": 10460858475.19,
    "sharpe": 0.52,
    "stdev1y": 22.41,
@@ -10367,9 +10367,9 @@
    "risk": 4,
    "morningstar": 3,
    "currency": "TWD",
-   "nav": 18.4468,
-   "navDate": "2026/12/11",
-   "change": -0.54,
+   "nav": 18.3083,
+   "navDate": "2026/12/14",
+   "change": -0.75,
    "aum": 10460858475.19,
    "sharpe": 0.52,
    "stdev1y": 22.41,
@@ -10596,9 +10596,9 @@
    "risk": 4,
    "morningstar": 3,
    "currency": "TWD",
-   "nav": 14.686,
-   "navDate": "2026/12/11",
-   "change": -0.54,
+   "nav": 14.5754,
+   "navDate": "2026/12/14",
+   "change": -0.75,
    "aum": 10460858475.19,
    "sharpe": 0.51,
    "stdev1y": 22.41,
@@ -11045,9 +11045,9 @@
    "risk": 3,
    "morningstar": 3,
    "currency": "TWD",
-   "nav": 15.9992,
-   "navDate": "2026/12/11",
-   "change": -0.18,
+   "nav": 15.8907,
+   "navDate": "2026/12/14",
+   "change": -0.68,
    "aum": 4318264838.5,
    "sharpe": 0.49,
    "stdev1y": 16.22,
@@ -11482,9 +11482,9 @@
    "risk": 3,
    "morningstar": 3,
    "currency": "TWD",
-   "nav": 13.6375,
-   "navDate": "2026/12/11",
-   "change": -0.18,
+   "nav": 13.5447,
+   "navDate": "2026/12/14",
+   "change": -0.68,
    "aum": 4318264838.5,
    "sharpe": 0.47,
    "stdev1y": 16.22,
@@ -12994,9 +12994,9 @@
    "risk": 2,
    "morningstar": 3,
    "currency": "TWD",
-   "nav": 11.9411,
-   "navDate": "2026/12/11",
-   "change": 0.19,
+   "nav": 11.9242,
+   "navDate": "2026/12/14",
+   "change": -0.14,
    "aum": 844548534.98,
    "sharpe": 0.39,
    "stdev1y": 4.3,
@@ -13221,9 +13221,9 @@
    "risk": 2,
    "morningstar": 3,
    "currency": "TWD",
-   "nav": 12.0582,
-   "navDate": "2026/12/11",
-   "change": 0.19,
+   "nav": 12.0407,
+   "navDate": "2026/12/14",
+   "change": -0.14,
    "aum": 844548534.98,
    "sharpe": 0.32,
    "stdev1y": 4.3,
@@ -15074,9 +15074,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 11.06,
-   "navDate": "2026/12/14",
-   "change": -0.36,
+   "nav": 10.67,
+   "navDate": "2026/12/15",
+   "change": -3.53,
    "aum": 6188805279.0,
    "sharpe": null,
    "stdev1y": null,
@@ -15200,16 +15200,16 @@
    "notes": [],
    "etfs": [
     {
-     "code": "00407A",
-     "name": "主動凱基台灣",
-     "market": "TW",
-     "match": "close",
-     "note": "主動式 ETF",
-     "overlap": 74
-    },
-    {
      "code": "00403A",
      "name": "主動統一升級50",
+     "market": "TW",
+     "match": "partial",
+     "note": "主動式 ETF",
+     "overlap": 69
+    },
+    {
+     "code": "00994A",
+     "name": "主動第一金台股優",
      "market": "TW",
      "match": "partial",
      "note": "主動式 ETF",
@@ -15370,16 +15370,16 @@
    "notes": [],
    "etfs": [
     {
-     "code": "00407A",
-     "name": "主動凱基台灣",
+     "code": "00981A",
+     "name": "主動統一台股增長",
      "market": "TW",
      "match": "close",
      "note": "主動式 ETF",
-     "overlap": 73
+     "overlap": 72
     },
     {
-     "code": "00981A",
-     "name": "主動統一台股增長",
+     "code": "00407A",
+     "name": "主動凱基台灣",
      "market": "TW",
      "match": "close",
      "note": "主動式 ETF",
@@ -16087,9 +16087,9 @@
      "code": "00407A",
      "name": "主動凱基台灣",
      "market": "TW",
-     "match": "partial",
+     "match": "close",
      "note": "主動式 ETF",
-     "overlap": 70
+     "overlap": 71
     },
     {
      "code": "00935",
@@ -16266,9 +16266,9 @@
      "code": "00407A",
      "name": "主動凱基台灣",
      "market": "TW",
-     "match": "partial",
+     "match": "close",
      "note": "主動式 ETF",
-     "overlap": 67
+     "overlap": 71
     },
     {
      "code": "00881",
@@ -17074,12 +17074,12 @@
      "overlap": 51
     },
     {
-     "code": "00407A",
-     "name": "主動凱基台灣",
+     "code": "00405A",
+     "name": "主動富邦台灣龍耀",
      "market": "TW",
      "match": "partial",
      "note": "主動式 ETF",
-     "overlap": 49
+     "overlap": 47
     },
     {
      "code": "00935",
@@ -17401,7 +17401,7 @@
      "market": "TW",
      "match": "close",
      "note": "主動式 ETF",
-     "overlap": 74
+     "overlap": 71
     },
     {
      "code": "00405A",
@@ -17551,20 +17551,20 @@
    "notes": [],
    "etfs": [
     {
-     "code": "00407A",
-     "name": "主動凱基台灣",
-     "market": "TW",
-     "match": "partial",
-     "note": "主動式 ETF",
-     "overlap": 48
-    },
-    {
      "code": "00405A",
      "name": "主動富邦台灣龍耀",
      "market": "TW",
      "match": "partial",
      "note": "主動式 ETF",
      "overlap": 45
+    },
+    {
+     "code": "00992A",
+     "name": "主動群益科技創新",
+     "market": "TW",
+     "match": "partial",
+     "note": "主動式 ETF",
+     "overlap": 42
     },
     {
      "code": "00881",
@@ -17871,20 +17871,20 @@
    "notes": [],
    "etfs": [
     {
-     "code": "00407A",
-     "name": "主動凱基台灣",
-     "market": "TW",
-     "match": "partial",
-     "note": "主動式 ETF",
-     "overlap": 67
-    },
-    {
      "code": "00981A",
      "name": "主動統一台股增長",
      "market": "TW",
      "match": "partial",
      "note": "主動式 ETF",
      "overlap": 65
+    },
+    {
+     "code": "00407A",
+     "name": "主動凱基台灣",
+     "market": "TW",
+     "match": "partial",
+     "note": "主動式 ETF",
+     "overlap": 63
     },
     {
      "code": "00935",
@@ -18041,12 +18041,12 @@
      "overlap": 74
     },
     {
-     "code": "00407A",
-     "name": "主動凱基台灣",
+     "code": "00992A",
+     "name": "主動群益科技創新",
      "market": "TW",
-     "match": "close",
+     "match": "partial",
      "note": "主動式 ETF",
-     "overlap": 71
+     "overlap": 68
     },
     {
      "code": "00935",
@@ -18201,7 +18201,7 @@
      "market": "TW",
      "match": "partial",
      "note": "主動式 ETF",
-     "overlap": 67
+     "overlap": 66
     },
     {
      "code": "00881",
@@ -18745,12 +18745,12 @@
      "overlap": 81
     },
     {
-     "code": "00994A",
-     "name": "主動第一金台股優",
+     "code": "00407A",
+     "name": "主動凱基台灣",
      "market": "TW",
      "match": "close",
      "note": "主動式 ETF",
-     "overlap": 77
+     "overlap": 79
     },
     {
      "code": "00881",
@@ -18906,12 +18906,12 @@
    ],
    "etfs": [
     {
-     "code": "00407A",
-     "name": "主動凱基台灣",
+     "code": "00991A",
+     "name": "主動復華未來50",
      "market": "TW",
      "match": "diy",
      "note": "股票部位參考",
-     "overlap": 89
+     "overlap": 81
     },
     {
      "code": "00720B",
@@ -19370,20 +19370,20 @@
    "notes": [],
    "etfs": [
     {
+     "code": "00407A",
+     "name": "主動凱基台灣",
+     "market": "TW",
+     "match": "partial",
+     "note": "主動式 ETF",
+     "overlap": 59
+    },
+    {
      "code": "00994A",
      "name": "主動第一金台股優",
      "market": "TW",
      "match": "partial",
      "note": "主動式 ETF",
      "overlap": 58
-    },
-    {
-     "code": "00407A",
-     "name": "主動凱基台灣",
-     "market": "TW",
-     "match": "partial",
-     "note": "主動式 ETF",
-     "overlap": 57
     },
     {
      "code": "00881",
