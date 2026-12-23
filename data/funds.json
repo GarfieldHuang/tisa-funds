@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T04:32+08:00",
+ "updatedAt": "2026-12-24T04:07+08:00",
  "source": "基富通 TISA 專案基金",
  "etfHoldingsDate": "2026/11/30",
  "funds": [
@@ -15,9 +15,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 49.6902,
-   "navDate": "2026/12/21",
-   "change": 0.14,
+   "nav": 48.3946,
+   "navDate": "2026/12/22",
+   "change": -2.61,
    "aum": 12375030773.73,
    "sharpe": null,
    "stdev1y": null,
@@ -37,7 +37,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.60%",
+   "fee": "0.6%",
    "portfolio": {
     "assets": [
      [
@@ -229,9 +229,9 @@
    "risk": 5,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 24.15,
-   "navDate": "2026/12/22",
-   "change": -4.47,
+   "nav": 22.17,
+   "navDate": "2026/12/23",
+   "change": -8.2,
    "aum": 6999365435.0,
    "sharpe": 1.48,
    "stdev1y": 60.46,
@@ -388,9 +388,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 36.94,
-   "navDate": "2026/12/22",
-   "change": -2.28,
+   "nav": 34.74,
+   "navDate": "2026/12/23",
+   "change": -5.96,
    "aum": 87926855222.0,
    "sharpe": 1.29,
    "stdev1y": 56.46,
@@ -410,7 +410,7 @@
     "three": null,
     "five": null
    },
-   "fee": "1.00%",
+   "fee": "1%",
    "portfolio": {
     "assets": [
      [
@@ -542,9 +542,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 16.05,
-   "navDate": "2026/12/22",
-   "change": -3.31,
+   "nav": 15.1,
+   "navDate": "2026/12/23",
+   "change": -5.92,
    "aum": 5294250108.0,
    "sharpe": 1.21,
    "stdev1y": 54.45,
@@ -564,7 +564,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.60%",
+   "fee": "0.6%",
    "portfolio": {
     "assets": [
      [
@@ -704,9 +704,9 @@
    "risk": 5,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 16.21,
-   "navDate": "2026/12/22",
-   "change": -2.64,
+   "nav": 15.35,
+   "navDate": "2026/12/23",
+   "change": -5.3,
    "aum": 2036516531.0,
    "sharpe": 1.07,
    "stdev1y": 62.18,
@@ -866,9 +866,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 16.15,
-   "navDate": "2026/12/22",
-   "change": -4.21,
+   "nav": 15.07,
+   "navDate": "2026/12/23",
+   "change": -6.69,
    "aum": 74951770849.0,
    "sharpe": 1.08,
    "stdev1y": 60.38,
@@ -888,7 +888,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.60%",
+   "fee": "0.6%",
    "portfolio": {
     "assets": [
      [
@@ -1033,9 +1033,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 55.49,
-   "navDate": "2026/12/22",
-   "change": -2.62,
+   "nav": 53.3,
+   "navDate": "2026/12/23",
+   "change": -3.95,
    "aum": 96043568214.0,
    "sharpe": 1.44,
    "stdev1y": 36.3,
@@ -1055,7 +1055,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.08%",
+   "fee": "0.075%",
    "portfolio": {
     "assets": [
      [
@@ -1170,9 +1170,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 21.67,
-   "navDate": "2026/12/22",
-   "change": -4.12,
+   "nav": 20.05,
+   "navDate": "2026/12/23",
+   "change": -7.48,
    "aum": 5240131390.0,
    "sharpe": 1.04,
    "stdev1y": 59.26,
@@ -1192,7 +1192,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.60%",
+   "fee": "0.6%",
    "portfolio": {
     "assets": [
      [
@@ -1333,9 +1333,9 @@
    "risk": 5,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 253.43,
-   "navDate": "2026/12/21",
-   "change": 1.13,
+   "nav": 227.27,
+   "navDate": "2026/12/23",
+   "change": -6.92,
    "aum": 2316764239.0,
    "sharpe": 0.98,
    "stdev1y": 64.49,
@@ -1355,7 +1355,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.60%",
+   "fee": "0.6%",
    "portfolio": {
     "assets": [
      [
@@ -1495,9 +1495,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 18.34,
-   "navDate": "2026/12/22",
-   "change": -2.86,
+   "nav": 17.16,
+   "navDate": "2026/12/23",
+   "change": -6.43,
    "aum": 1198644031.0,
    "sharpe": 1.01,
    "stdev1y": 62.25,
@@ -1517,7 +1517,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.50%",
+   "fee": "0.5%",
    "portfolio": {
     "assets": [
      [
@@ -1658,9 +1658,9 @@
    "risk": 4,
    "morningstar": 4,
    "currency": "TWD",
-   "nav": 27.99,
-   "navDate": "2026/12/22",
-   "change": -3.98,
+   "nav": 26.0,
+   "navDate": "2026/12/23",
+   "change": -7.11,
    "aum": 22131070592.0,
    "sharpe": 1.01,
    "stdev1y": 58.72,
@@ -1824,9 +1824,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 19.97,
-   "navDate": "2026/12/22",
-   "change": -3.48,
+   "nav": 18.65,
+   "navDate": "2026/12/23",
+   "change": -6.61,
    "aum": 19473327202.0,
    "sharpe": 1.01,
    "stdev1y": 58.38,
@@ -1846,7 +1846,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.60%",
+   "fee": "0.6%",
    "portfolio": {
     "assets": [
      [
@@ -1990,9 +1990,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 63.17,
-   "navDate": "2026/12/22",
-   "change": -2.8,
+   "nav": 59.55,
+   "navDate": "2026/12/23",
+   "change": -5.73,
    "aum": 55416962621.0,
    "sharpe": 1.08,
    "stdev1y": 51.33,
@@ -2012,7 +2012,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.60%",
+   "fee": "0.6%",
    "portfolio": {
     "assets": [
      [
@@ -2170,9 +2170,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 14.43,
-   "navDate": "2026/12/22",
-   "change": -3.74,
+   "nav": 13.53,
+   "navDate": "2026/12/23",
+   "change": -6.24,
    "aum": 2381931485.0,
    "sharpe": 1.04,
    "stdev1y": 53.73,
@@ -2192,7 +2192,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.60%",
+   "fee": "0.6%",
    "portfolio": {
     "assets": [
      [
@@ -2325,9 +2325,9 @@
    "risk": 5,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 21.05,
-   "navDate": "2026/12/22",
-   "change": -3.57,
+   "nav": 19.35,
+   "navDate": "2026/12/23",
+   "change": -8.08,
    "aum": 4175487424.0,
    "sharpe": 0.95,
    "stdev1y": 62.55,
@@ -2347,7 +2347,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.60%",
+   "fee": "0.6%",
    "portfolio": {
     "assets": [
      [
@@ -2484,9 +2484,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 17.83,
-   "navDate": "2026/12/22",
-   "change": -2.46,
+   "nav": 16.83,
+   "navDate": "2026/12/23",
+   "change": -5.61,
    "aum": 7319166308.0,
    "sharpe": 0.97,
    "stdev1y": 58.58,
@@ -2506,7 +2506,7 @@
     "three": null,
     "five": null
    },
-   "fee": "1.00%",
+   "fee": "1%",
    "portfolio": {
     "assets": [
      [
@@ -2651,9 +2651,9 @@
    "risk": 4,
    "morningstar": 3,
    "currency": "TWD",
-   "nav": 224.76,
-   "navDate": "2026/12/22",
-   "change": -4.34,
+   "nav": 208.24,
+   "navDate": "2026/12/23",
+   "change": -7.35,
    "aum": 5143366981.0,
    "sharpe": 0.94,
    "stdev1y": 59.71,
@@ -2673,7 +2673,7 @@
     "three": 75.58,
     "five": 123.3
    },
-   "fee": "0.80%",
+   "fee": "0.8%",
    "portfolio": {
     "assets": [
      [
@@ -2813,9 +2813,9 @@
    "risk": 4,
    "morningstar": 4,
    "currency": "TWD",
-   "nav": 114.402,
-   "navDate": "2026/12/22",
-   "change": -2.2,
+   "nav": 110.238,
+   "navDate": "2026/12/23",
+   "change": -3.64,
    "aum": 20444868906.0,
    "sharpe": 1.31,
    "stdev1y": 35.69,
@@ -2835,7 +2835,7 @@
     "three": 70.43,
     "five": null
    },
-   "fee": "0.60%",
+   "fee": "0.6%",
    "portfolio": {
     "assets": [
      [
@@ -2997,9 +2997,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 14.86,
-   "navDate": "2026/12/22",
-   "change": -1.66,
+   "nav": 14.39,
+   "navDate": "2026/12/23",
+   "change": -3.16,
    "aum": 3715979957.0,
    "sharpe": 1.3,
    "stdev1y": 35.76,
@@ -3019,7 +3019,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.60%",
+   "fee": "0.6%",
    "portfolio": {
     "assets": [
      [
@@ -3167,9 +3167,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 15.31,
-   "navDate": "2026/12/22",
-   "change": -4.49,
+   "nav": 14.25,
+   "navDate": "2026/12/23",
+   "change": -6.92,
    "aum": 15030047305.0,
    "sharpe": 0.89,
    "stdev1y": 67.98,
@@ -3189,7 +3189,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.80%",
+   "fee": "0.8%",
    "portfolio": {
     "assets": [
      [
@@ -3330,9 +3330,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 16.99,
-   "navDate": "2026/12/22",
-   "change": -1.74,
+   "nav": 16.46,
+   "navDate": "2026/12/23",
+   "change": -3.12,
    "aum": 3715979957.0,
    "sharpe": 1.29,
    "stdev1y": 35.9,
@@ -3500,9 +3500,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 19.16,
-   "navDate": "2026/12/22",
-   "change": -1.84,
+   "nav": 18.06,
+   "navDate": "2026/12/23",
+   "change": -5.74,
    "aum": 22120836115.0,
    "sharpe": 1.03,
    "stdev1y": 49.11,
@@ -3522,7 +3522,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.50%",
+   "fee": "0.5%",
    "portfolio": {
     "assets": [
      [
@@ -3674,9 +3674,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 15.12,
-   "navDate": "2026/12/22",
-   "change": -4.67,
+   "nav": 13.94,
+   "navDate": "2026/12/23",
+   "change": -7.8,
    "aum": 5217142910.0,
    "sharpe": 0.89,
    "stdev1y": 64.31,
@@ -3841,9 +3841,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 14.71,
-   "navDate": "2026/12/22",
-   "change": -2.97,
+   "nav": 14.01,
+   "navDate": "2026/12/23",
+   "change": -4.76,
    "aum": 3965842516.0,
    "sharpe": 1.08,
    "stdev1y": 43.57,
@@ -3863,7 +3863,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.60%",
+   "fee": "0.6%",
    "portfolio": {
     "assets": [
      [
@@ -3998,9 +3998,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 32.33,
-   "navDate": "2026/12/22",
-   "change": -1.31,
+   "nav": 31.74,
+   "navDate": "2026/12/23",
+   "change": -1.82,
    "aum": 8001289447.0,
    "sharpe": 1.3,
    "stdev1y": 33.61,
@@ -4020,7 +4020,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.30%",
+   "fee": "0.3%",
    "portfolio": {
     "assets": [
      [
@@ -4122,9 +4122,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 134.39,
-   "navDate": "2026/12/21",
-   "change": 1.63,
+   "nav": 121.48,
+   "navDate": "2026/12/23",
+   "change": -7.13,
    "aum": 3457053263.0,
    "sharpe": 0.84,
    "stdev1y": 64.35,
@@ -4144,7 +4144,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.60%",
+   "fee": "0.6%",
    "portfolio": {
     "assets": [
      [
@@ -4284,9 +4284,9 @@
    "risk": 4,
    "morningstar": 3,
    "currency": "TWD",
-   "nav": 137.25,
-   "navDate": "2026/12/21",
-   "change": 1.63,
+   "nav": 124.07,
+   "navDate": "2026/12/23",
+   "change": -7.13,
    "aum": 3457053263.0,
    "sharpe": 0.83,
    "stdev1y": 64.34,
@@ -4446,9 +4446,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 170.99,
-   "navDate": "2026/12/22",
-   "change": -4.11,
+   "nav": 158.88,
+   "navDate": "2026/12/23",
+   "change": -7.08,
    "aum": 27602896238.0,
    "sharpe": 0.83,
    "stdev1y": 60.14,
@@ -4468,7 +4468,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.60%",
+   "fee": "0.6%",
    "portfolio": {
     "assets": [
      [
@@ -4609,9 +4609,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 135.39,
-   "navDate": "2026/12/22",
-   "change": -4.04,
+   "nav": 125.85,
+   "navDate": "2026/12/23",
+   "change": -7.05,
    "aum": 10333373802.0,
    "sharpe": 0.82,
    "stdev1y": 60.31,
@@ -4631,7 +4631,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.50%",
+   "fee": "0.5%",
    "portfolio": {
     "assets": [
      [
@@ -4772,9 +4772,9 @@
    "risk": 5,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 73.14,
-   "navDate": "2026/12/22",
-   "change": -4.22,
+   "nav": 67.17,
+   "navDate": "2026/12/23",
+   "change": -8.16,
    "aum": 4180252100.0,
    "sharpe": 0.8,
    "stdev1y": 62.12,
@@ -4794,7 +4794,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.60%",
+   "fee": "0.6%",
    "portfolio": {
     "assets": [
      [
@@ -4931,9 +4931,9 @@
    "risk": 4,
    "morningstar": 3,
    "currency": "TWD",
-   "nav": 80.64,
-   "navDate": "2026/12/22",
-   "change": -2.77,
+   "nav": 74.62,
+   "navDate": "2026/12/23",
+   "change": -7.46,
    "aum": 30654720994.0,
    "sharpe": 0.81,
    "stdev1y": 58.57,
@@ -4953,7 +4953,7 @@
     "three": 82.27,
     "five": 146.86
    },
-   "fee": "1.00%",
+   "fee": "1%",
    "portfolio": {
     "assets": [
      [
@@ -5098,9 +5098,9 @@
    "risk": 3,
    "morningstar": 2,
    "currency": "TWD",
-   "nav": 15.44,
-   "navDate": "2026/12/22",
-   "change": -3.44,
+   "nav": 14.46,
+   "navDate": "2026/12/23",
+   "change": -6.35,
    "aum": 625932077.0,
    "sharpe": 0.79,
    "stdev1y": 52.01,
@@ -5247,9 +5247,9 @@
    "risk": 4,
    "morningstar": 4,
    "currency": "TWD",
-   "nav": 18.31,
-   "navDate": "2026/12/22",
-   "change": -2.35,
+   "nav": 17.49,
+   "navDate": "2026/12/23",
+   "change": -4.48,
    "aum": 1795878983.0,
    "sharpe": 0.91,
    "stdev1y": 30.82,
@@ -5418,9 +5418,9 @@
    "risk": 4,
    "morningstar": 1,
    "currency": "TWD",
-   "nav": 14.51,
-   "navDate": "2026/12/22",
-   "change": -2.49,
+   "nav": 13.81,
+   "navDate": "2026/12/23",
+   "change": -4.82,
    "aum": 1346220142.0,
    "sharpe": 0.65,
    "stdev1y": 47.1,
@@ -5582,8 +5582,8 @@
    "risk": 3,
    "morningstar": 4,
    "currency": "TWD",
-   "nav": 22.06,
-   "navDate": "2026/12/21",
+   "nav": 22.1,
+   "navDate": "2026/12/22",
    "change": 0.18,
    "aum": 4690473196.49,
    "sharpe": 1.25,
@@ -5786,9 +5786,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 23.7859,
-   "navDate": "2026/12/21",
-   "change": 0.73,
+   "nav": 23.6422,
+   "navDate": "2026/12/22",
+   "change": -0.6,
    "aum": 7668241854.45,
    "sharpe": 0.86,
    "stdev1y": 22.25,
@@ -5808,7 +5808,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.60%",
+   "fee": "0.6%",
    "portfolio": {
     "assets": [
      [
@@ -6007,9 +6007,9 @@
    "risk": 4,
    "morningstar": 4,
    "currency": "TWD",
-   "nav": 24.7238,
-   "navDate": "2026/12/21",
-   "change": 0.73,
+   "nav": 24.5746,
+   "navDate": "2026/12/22",
+   "change": -0.6,
    "aum": 7668241854.45,
    "sharpe": 0.82,
    "stdev1y": 22.21,
@@ -6228,9 +6228,9 @@
    "risk": 4,
    "morningstar": 3,
    "currency": "TWD",
-   "nav": 23.8755,
-   "navDate": "2026/12/21",
-   "change": 0.73,
+   "nav": 23.7312,
+   "navDate": "2026/12/22",
+   "change": -0.6,
    "aum": 7668241854.45,
    "sharpe": 0.8,
    "stdev1y": 22.21,
@@ -6449,9 +6449,9 @@
    "risk": 4,
    "morningstar": 3,
    "currency": "TWD",
-   "nav": 15.12,
-   "navDate": "2026/12/21",
-   "change": 0.4,
+   "nav": 15.03,
+   "navDate": "2026/12/22",
+   "change": -0.6,
    "aum": 671972321.37,
    "sharpe": 0.99,
    "stdev1y": 15.21,
@@ -6471,7 +6471,7 @@
     "three": 20.26,
     "five": 31.51
    },
-   "fee": "0.50%",
+   "fee": "0.5%",
    "portfolio": {
     "assets": [
      [
@@ -6665,9 +6665,9 @@
    "risk": 4,
    "morningstar": 5,
    "currency": "TWD",
-   "nav": 22.7697,
-   "navDate": "2026/12/21",
-   "change": 0.51,
+   "nav": 22.6946,
+   "navDate": "2026/12/22",
+   "change": -0.33,
    "aum": 6062319325.44,
    "sharpe": 0.73,
    "stdev1y": 20.24,
@@ -6886,9 +6886,9 @@
    "risk": 4,
    "morningstar": 4,
    "currency": "TWD",
-   "nav": 22.1656,
-   "navDate": "2026/12/21",
-   "change": 0.5,
+   "nav": 22.0923,
+   "navDate": "2026/12/22",
+   "change": -0.33,
    "aum": 6062319325.44,
    "sharpe": 0.72,
    "stdev1y": 20.24,
@@ -7107,9 +7107,9 @@
    "risk": 4,
    "morningstar": 4,
    "currency": "TWD",
-   "nav": 22.3,
-   "navDate": "2026/12/21",
-   "change": 0.45,
+   "nav": 22.26,
+   "navDate": "2026/12/22",
+   "change": -0.18,
    "aum": 18260088453.96,
    "sharpe": 0.89,
    "stdev1y": 15.36,
@@ -7129,7 +7129,7 @@
     "three": 24.91,
     "five": 46.64
    },
-   "fee": "0.50%",
+   "fee": "0.5%",
    "portfolio": {
     "assets": [
      [
@@ -7327,9 +7327,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 13.63,
-   "navDate": "2026/12/21",
-   "change": 0.37,
+   "nav": 13.61,
+   "navDate": "2026/12/22",
+   "change": -0.15,
    "aum": 18260088453.96,
    "sharpe": 0.89,
    "stdev1y": 15.29,
@@ -7349,7 +7349,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.60%",
+   "fee": "0.6%",
    "portfolio": {
     "assets": [
      [
@@ -7547,9 +7547,9 @@
    "risk": 4,
    "morningstar": 4,
    "currency": "TWD",
-   "nav": 16.5715,
-   "navDate": "2026/12/21",
-   "change": 0.57,
+   "nav": 16.5168,
+   "navDate": "2026/12/22",
+   "change": -0.33,
    "aum": 1230507031.13,
    "sharpe": 0.74,
    "stdev1y": 18.87,
@@ -7762,9 +7762,9 @@
    "risk": 4,
    "morningstar": 4,
    "currency": "TWD",
-   "nav": 16.82,
-   "navDate": "2026/12/21",
-   "change": 0.42,
+   "nav": 16.79,
+   "navDate": "2026/12/22",
+   "change": -0.18,
    "aum": 18260088453.96,
    "sharpe": 0.86,
    "stdev1y": 15.34,
@@ -7784,7 +7784,7 @@
     "three": 23.99,
     "five": 44.79
    },
-   "fee": "1.00%",
+   "fee": "1%",
    "portfolio": {
     "assets": [
      [
@@ -7982,9 +7982,9 @@
    "risk": 3,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 12.33,
-   "navDate": "2026/12/21",
-   "change": 0.41,
+   "nav": 12.41,
+   "navDate": "2026/12/22",
+   "change": 0.65,
    "aum": 3508091188.52,
    "sharpe": 1.1,
    "stdev1y": 11.15,
@@ -8004,7 +8004,7 @@
     "three": null,
     "five": null
    },
-   "fee": "1.00%",
+   "fee": "1%",
    "portfolio": {
     "assets": [
      [
@@ -8184,9 +8184,9 @@
    "risk": 3,
    "morningstar": 3,
    "currency": "TWD",
-   "nav": 16.11,
-   "navDate": "2026/12/21",
-   "change": 0.25,
+   "nav": 16.06,
+   "navDate": "2026/12/22",
+   "change": -0.31,
    "aum": 338567256.0,
    "sharpe": 1.16,
    "stdev1y": 10.5,
@@ -8206,7 +8206,7 @@
     "three": 23.09,
     "five": 40.84
    },
-   "fee": "0.50%",
+   "fee": "0.5%",
    "portfolio": {
     "assets": [
      [
@@ -8397,9 +8397,9 @@
    "risk": 4,
    "morningstar": 3,
    "currency": "TWD",
-   "nav": 40.34,
-   "navDate": "2026/12/21",
-   "change": 0.52,
+   "nav": 40.18,
+   "navDate": "2026/12/22",
+   "change": -0.4,
    "aum": 2160463520.02,
    "sharpe": 0.65,
    "stdev1y": 19.71,
@@ -8419,7 +8419,7 @@
     "three": 20.99,
     "five": 39.55
    },
-   "fee": "0.90%",
+   "fee": "0.9%",
    "portfolio": {
     "assets": [
      [
@@ -8616,9 +8616,9 @@
    "risk": 3,
    "morningstar": 3,
    "currency": "TWD",
-   "nav": 14.07,
-   "navDate": "2026/12/21",
-   "change": 0.43,
+   "nav": 14.06,
+   "navDate": "2026/12/22",
+   "change": -0.07,
    "aum": 2597343001.0,
    "sharpe": 1.08,
    "stdev1y": 10.67,
@@ -8638,7 +8638,7 @@
     "three": 16.7,
     "five": 31.52
    },
-   "fee": "1.00%",
+   "fee": "1%",
    "portfolio": {
     "assets": [
      [
@@ -8831,9 +8831,9 @@
    "risk": 3,
    "morningstar": 4,
    "currency": "TWD",
-   "nav": 18.38,
-   "navDate": "2026/12/21",
-   "change": 0.16,
+   "nav": 18.37,
+   "navDate": "2026/12/22",
+   "change": -0.05,
    "aum": 10944364116.05,
    "sharpe": 0.95,
    "stdev1y": 11.66,
@@ -8853,7 +8853,7 @@
     "three": 19.65,
     "five": 35.68
    },
-   "fee": "0.50%",
+   "fee": "0.5%",
    "portfolio": {
     "assets": [
      [
@@ -9051,9 +9051,9 @@
    "risk": 3,
    "morningstar": 5,
    "currency": "TWD",
-   "nav": 18.8768,
-   "navDate": "2026/12/21",
-   "change": 0.43,
+   "nav": 18.8464,
+   "navDate": "2026/12/22",
+   "change": -0.16,
    "aum": 6952763801.76,
    "sharpe": 0.61,
    "stdev1y": 19.28,
@@ -9272,9 +9272,9 @@
    "risk": 3,
    "morningstar": 3,
    "currency": "TWD",
-   "nav": 15.12,
-   "navDate": "2026/12/21",
-   "change": 0.13,
+   "nav": 15.11,
+   "navDate": "2026/12/22",
+   "change": -0.07,
    "aum": 10944364116.05,
    "sharpe": 0.91,
    "stdev1y": 11.58,
@@ -9294,7 +9294,7 @@
     "three": 18.74,
     "five": 33.94
    },
-   "fee": "1.00%",
+   "fee": "1%",
    "portfolio": {
     "assets": [
      [
@@ -9492,9 +9492,9 @@
    "risk": 3,
    "morningstar": 5,
    "currency": "TWD",
-   "nav": 18.5862,
-   "navDate": "2026/12/21",
-   "change": 0.43,
+   "nav": 18.5562,
+   "navDate": "2026/12/22",
+   "change": -0.16,
    "aum": 6952763801.76,
    "sharpe": 0.6,
    "stdev1y": 19.27,
@@ -9713,9 +9713,9 @@
    "risk": 3,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 12.02,
-   "navDate": "2026/12/21",
-   "change": 0.25,
+   "nav": 11.89,
+   "navDate": "2026/12/22",
+   "change": -1.08,
    "aum": 19939479541.43,
    "sharpe": 0.57,
    "stdev1y": 19.98,
@@ -9735,7 +9735,7 @@
     "three": null,
     "five": null
    },
-   "fee": "1.00%",
+   "fee": "1%",
    "portfolio": {
     "assets": [
      [
@@ -9938,9 +9938,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 13.63,
-   "navDate": "2026/12/21",
-   "change": 0.22,
+   "nav": 13.53,
+   "navDate": "2026/12/22",
+   "change": -0.73,
    "aum": 1446189675.17,
    "sharpe": 0.57,
    "stdev1y": 19.71,
@@ -10138,9 +10138,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 12.9116,
-   "navDate": "2026/12/21",
-   "change": 0.27,
+   "nav": 12.8499,
+   "navDate": "2026/12/22",
+   "change": -0.48,
    "aum": 10460858475.19,
    "sharpe": 0.52,
    "stdev1y": 22.41,
@@ -10160,7 +10160,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.50%",
+   "fee": "0.5%",
    "portfolio": {
     "assets": [
      [
@@ -10367,9 +10367,9 @@
    "risk": 4,
    "morningstar": 3,
    "currency": "TWD",
-   "nav": 18.95,
-   "navDate": "2026/12/21",
-   "change": 0.27,
+   "nav": 18.8594,
+   "navDate": "2026/12/22",
+   "change": -0.48,
    "aum": 10460858475.19,
    "sharpe": 0.52,
    "stdev1y": 22.41,
@@ -10389,7 +10389,7 @@
     "three": 17.94,
     "five": 36.53
    },
-   "fee": "0.50%",
+   "fee": "0.5%",
    "portfolio": {
     "assets": [
      [
@@ -10596,9 +10596,9 @@
    "risk": 4,
    "morningstar": 3,
    "currency": "TWD",
-   "nav": 15.0856,
-   "navDate": "2026/12/21",
-   "change": 0.27,
+   "nav": 15.0134,
+   "navDate": "2026/12/22",
+   "change": -0.48,
    "aum": 10460858475.19,
    "sharpe": 0.51,
    "stdev1y": 22.41,
@@ -10618,7 +10618,7 @@
     "three": 17.37,
     "five": null
    },
-   "fee": "0.80%",
+   "fee": "0.8%",
    "portfolio": {
     "assets": [
      [
@@ -10825,9 +10825,9 @@
    "risk": 3,
    "morningstar": 4,
    "currency": "TWD",
-   "nav": 14.14,
-   "navDate": "2026/12/21",
-   "change": 0.14,
+   "nav": 14.11,
+   "navDate": "2026/12/22",
+   "change": -0.21,
    "aum": 181345138.46,
    "sharpe": 0.75,
    "stdev1y": 12.94,
@@ -10847,7 +10847,7 @@
     "three": 13.6,
     "five": 22.51
    },
-   "fee": "0.40%",
+   "fee": "0.4%",
    "portfolio": {
     "assets": [
      [
@@ -11045,9 +11045,9 @@
    "risk": 3,
    "morningstar": 3,
    "currency": "TWD",
-   "nav": 16.2853,
-   "navDate": "2026/12/21",
-   "change": 0.1,
+   "nav": 16.245,
+   "navDate": "2026/12/22",
+   "change": -0.25,
    "aum": 4318264838.5,
    "sharpe": 0.49,
    "stdev1y": 16.22,
@@ -11067,7 +11067,7 @@
     "three": 13.63,
     "five": 27.79
    },
-   "fee": "0.40%",
+   "fee": "0.4%",
    "portfolio": {
     "assets": [
      [
@@ -11266,9 +11266,9 @@
    "risk": 3,
    "morningstar": 3,
    "currency": "TWD",
-   "nav": 22.13,
-   "navDate": "2026/12/21",
-   "change": 0.0,
+   "nav": 22.11,
+   "navDate": "2026/12/22",
+   "change": -0.09,
    "aum": 1879737943.0,
    "sharpe": 0.73,
    "stdev1y": 9.58,
@@ -11288,7 +11288,7 @@
     "three": 13.86,
     "five": 24.81
    },
-   "fee": "0.90%",
+   "fee": "0.9%",
    "portfolio": {
     "assets": [
      [
@@ -11482,9 +11482,9 @@
    "risk": 3,
    "morningstar": 3,
    "currency": "TWD",
-   "nav": 13.8804,
-   "navDate": "2026/12/21",
-   "change": 0.1,
+   "nav": 13.8459,
+   "navDate": "2026/12/22",
+   "change": -0.25,
    "aum": 4318264838.5,
    "sharpe": 0.47,
    "stdev1y": 16.22,
@@ -11504,7 +11504,7 @@
     "three": 13.08,
     "five": null
    },
-   "fee": "0.70%",
+   "fee": "0.7%",
    "portfolio": {
     "assets": [
      [
@@ -11704,8 +11704,8 @@
    "morningstar": 2,
    "currency": "TWD",
    "nav": 16.59,
-   "navDate": "2026/12/21",
-   "change": 0.42,
+   "navDate": "2026/12/22",
+   "change": 0.0,
    "aum": 4129956478.15,
    "sharpe": 0.73,
    "stdev1y": 9.23,
@@ -11725,7 +11725,7 @@
     "three": 14.93,
     "five": 25.84
    },
-   "fee": "1.00%",
+   "fee": "1%",
    "portfolio": {
     "assets": [
      [
@@ -11913,9 +11913,9 @@
    "risk": 3,
    "morningstar": 4,
    "currency": "TWD",
-   "nav": 13.65,
-   "navDate": "2026/12/21",
-   "change": 0.22,
+   "nav": 13.66,
+   "navDate": "2026/12/22",
+   "change": 0.07,
    "aum": 5689470139.44,
    "sharpe": 0.48,
    "stdev1y": 14.45,
@@ -11935,7 +11935,7 @@
     "three": 14.26,
     "five": null
    },
-   "fee": "1.00%",
+   "fee": "1%",
    "portfolio": {
     "assets": [
      [
@@ -12125,9 +12125,9 @@
    "risk": 3,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 10.9929,
-   "navDate": "2026/12/21",
-   "change": 0.49,
+   "nav": 10.9013,
+   "navDate": "2026/12/22",
+   "change": -0.83,
    "aum": 4708168431.0,
    "sharpe": 0.37,
    "stdev1y": 13.55,
@@ -12147,7 +12147,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.60%",
+   "fee": "0.6%",
    "portfolio": {
     "assets": [
      [
@@ -12345,9 +12345,9 @@
    "risk": 3,
    "morningstar": 2,
    "currency": "TWD",
-   "nav": 12.5016,
-   "navDate": "2026/12/21",
-   "change": 0.48,
+   "nav": 12.3987,
+   "navDate": "2026/12/22",
+   "change": -0.82,
    "aum": 4708168431.0,
    "sharpe": 0.35,
    "stdev1y": 13.43,
@@ -12565,9 +12565,9 @@
    "risk": 3,
    "morningstar": 2,
    "currency": "TWD",
-   "nav": 15.9826,
-   "navDate": "2026/12/21",
-   "change": 0.46,
+   "nav": 15.8172,
+   "navDate": "2026/12/22",
+   "change": -1.04,
    "aum": 895617510.34,
    "sharpe": 0.22,
    "stdev1y": 19.66,
@@ -12785,9 +12785,9 @@
    "risk": 3,
    "morningstar": 2,
    "currency": "TWD",
-   "nav": 14.3249,
-   "navDate": "2026/12/21",
-   "change": 0.03,
+   "nav": 14.3535,
+   "navDate": "2026/12/22",
+   "change": 0.2,
    "aum": 644194271.21,
    "sharpe": 0.62,
    "stdev1y": 3.92,
@@ -12807,7 +12807,7 @@
     "three": 6.47,
     "five": 9.71
    },
-   "fee": "0.90%",
+   "fee": "0.9%",
    "portfolio": {
     "assets": [
      [
@@ -12994,9 +12994,9 @@
    "risk": 2,
    "morningstar": 3,
    "currency": "TWD",
-   "nav": 11.9211,
-   "navDate": "2026/12/21",
-   "change": -0.1,
+   "nav": 11.941,
+   "navDate": "2026/12/22",
+   "change": 0.17,
    "aum": 844548534.98,
    "sharpe": 0.39,
    "stdev1y": 4.3,
@@ -13016,7 +13016,7 @@
     "three": 6.57,
     "five": 13.44
    },
-   "fee": "0.30%",
+   "fee": "0.3%",
    "portfolio": {
     "assets": [
      [
@@ -13221,9 +13221,9 @@
    "risk": 2,
    "morningstar": 3,
    "currency": "TWD",
-   "nav": 12.037,
-   "navDate": "2026/12/21",
-   "change": -0.1,
+   "nav": 12.0571,
+   "navDate": "2026/12/22",
+   "change": 0.17,
    "aum": 844548534.98,
    "sharpe": 0.32,
    "stdev1y": 4.3,
@@ -13243,7 +13243,7 @@
     "three": 6.07,
     "five": null
    },
-   "fee": "0.60%",
+   "fee": "0.6%",
    "portfolio": {
     "assets": [
      [
@@ -13448,9 +13448,9 @@
    "risk": 3,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 11.933,
-   "navDate": "2026/12/21",
-   "change": 0.11,
+   "nav": 11.8095,
+   "navDate": "2026/12/22",
+   "change": -1.04,
    "aum": 5864961425.4,
    "sharpe": 0.15,
    "stdev1y": 20.15,
@@ -13470,7 +13470,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.60%",
+   "fee": "0.6%",
    "portfolio": {
     "assets": [
      [
@@ -13669,9 +13669,9 @@
    "risk": 3,
    "morningstar": 2,
    "currency": "TWD",
-   "nav": 10.9067,
-   "navDate": "2026/12/21",
-   "change": -0.1,
+   "nav": 10.9273,
+   "navDate": "2026/12/22",
+   "change": 0.19,
    "aum": 9440777148.18,
    "sharpe": 0.14,
    "stdev1y": 3.93,
@@ -13691,7 +13691,7 @@
     "three": 4.95,
     "five": 9.04
    },
-   "fee": "0.50%",
+   "fee": "0.5%",
    "portfolio": {
     "assets": [
      [
@@ -13881,9 +13881,9 @@
    "risk": 3,
    "morningstar": 1,
    "currency": "TWD",
-   "nav": 10.4649,
-   "navDate": "2026/12/21",
-   "change": -0.1,
+   "nav": 10.4845,
+   "navDate": "2026/12/22",
+   "change": 0.19,
    "aum": 9440777148.18,
    "sharpe": 0.06,
    "stdev1y": 3.93,
@@ -13903,7 +13903,7 @@
     "three": 4.45,
     "five": 8.2
    },
-   "fee": "0.80%",
+   "fee": "0.8%",
    "portfolio": {
     "assets": [
      [
@@ -14093,9 +14093,9 @@
    "risk": 2,
    "morningstar": 1,
    "currency": "TWD",
-   "nav": 11.6547,
-   "navDate": "2026/12/21",
-   "change": -0.21,
+   "nav": 11.6663,
+   "navDate": "2026/12/22",
+   "change": 0.1,
    "aum": 2162288251.07,
    "sharpe": -0.04,
    "stdev1y": 4.57,
@@ -14235,9 +14235,9 @@
    "risk": 2,
    "morningstar": 1,
    "currency": "TWD",
-   "nav": 10.724,
-   "navDate": "2026/12/21",
-   "change": -0.24,
+   "nav": 10.7325,
+   "navDate": "2026/12/22",
+   "change": 0.08,
    "aum": 1779572512.72,
    "sharpe": -0.36,
    "stdev1y": 4.63,
@@ -14257,7 +14257,7 @@
     "three": 1.77,
     "five": 3.18
    },
-   "fee": "0.50%",
+   "fee": "0.5%",
    "portfolio": {
     "assets": [
      [
@@ -14420,9 +14420,9 @@
    "risk": 4,
    "morningstar": 1,
    "currency": "TWD",
-   "nav": 12.4765,
-   "navDate": "2026/12/21",
-   "change": 0.36,
+   "nav": 12.3037,
+   "navDate": "2026/12/22",
+   "change": -1.38,
    "aum": 718353959.0,
    "sharpe": -0.33,
    "stdev1y": 27.0,
@@ -14442,7 +14442,7 @@
     "three": -2.27,
     "five": 10.68
    },
-   "fee": "0.70%",
+   "fee": "0.7%",
    "portfolio": {
     "assets": [
      [
@@ -14639,9 +14639,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 8.68,
-   "navDate": "2026/12/21",
-   "change": 0.23,
+   "nav": 8.52,
+   "navDate": "2026/12/22",
+   "change": -1.84,
    "aum": 694251445.65,
    "sharpe": -0.71,
    "stdev1y": 18.5,
@@ -14661,7 +14661,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.50%",
+   "fee": "0.5%",
    "portfolio": {
     "assets": [
      [
@@ -14860,9 +14860,9 @@
    "risk": 4,
    "morningstar": 1,
    "currency": "TWD",
-   "nav": 10.54,
-   "navDate": "2026/12/21",
-   "change": 0.1,
+   "nav": 10.26,
+   "navDate": "2026/12/22",
+   "change": -2.66,
    "aum": 404183646.09,
    "sharpe": -0.54,
    "stdev1y": 30.81,
@@ -14882,7 +14882,7 @@
     "three": -14.47,
     "five": -7.67
    },
-   "fee": "0.60%",
+   "fee": "0.6%",
    "portfolio": {
     "assets": [
      [
@@ -15074,9 +15074,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 11.27,
-   "navDate": "2026/12/22",
-   "change": -3.68,
+   "nav": 10.54,
+   "navDate": "2026/12/23",
+   "change": -6.48,
    "aum": 6188805279.0,
    "sharpe": null,
    "stdev1y": null,
@@ -15096,7 +15096,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.50%",
+   "fee": "0.5%",
    "portfolio": {
     "assets": [
      [
@@ -15244,9 +15244,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 14.47,
-   "navDate": "2026/12/22",
-   "change": -1.7,
+   "nav": 13.9,
+   "navDate": "2026/12/23",
+   "change": -3.94,
    "aum": 2741808823.0,
    "sharpe": null,
    "stdev1y": null,
@@ -15266,7 +15266,7 @@
     "three": null,
     "five": null
    },
-   "fee": "1.00%",
+   "fee": "1%",
    "portfolio": {
     "assets": [
      [
@@ -15414,9 +15414,9 @@
    "risk": 3,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 11.33,
-   "navDate": "2026/12/21",
-   "change": 0.8,
+   "nav": 11.27,
+   "navDate": "2026/12/22",
+   "change": -0.53,
    "aum": 2307120210.93,
    "sharpe": null,
    "stdev1y": null,
@@ -15627,9 +15627,9 @@
    "risk": 2,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 10.0649,
-   "navDate": "2026/12/21",
-   "change": -0.24,
+   "nav": 10.0754,
+   "navDate": "2026/12/22",
+   "change": 0.1,
    "aum": 4054065308.69,
    "sharpe": null,
    "stdev1y": null,
@@ -15796,9 +15796,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 9.69,
-   "navDate": "2026/12/22",
-   "change": -4.25,
+   "nav": 9.01,
+   "navDate": "2026/12/23",
+   "change": -7.02,
    "aum": 14156119916.0,
    "sharpe": null,
    "stdev1y": null,
@@ -15818,7 +15818,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.60%",
+   "fee": "0.6%",
    "portfolio": {
     "assets": [
      [
@@ -15958,9 +15958,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 11.08,
-   "navDate": "2026/12/22",
-   "change": -4.32,
+   "nav": 10.22,
+   "navDate": "2026/12/23",
+   "change": -7.76,
    "aum": 2112716744.0,
    "sharpe": null,
    "stdev1y": null,
@@ -15980,7 +15980,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.60%",
+   "fee": "0.6%",
    "portfolio": {
     "assets": [
      [
@@ -16120,9 +16120,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 6.86,
-   "navDate": "2026/12/22",
-   "change": -3.79,
+   "nav": 6.44,
+   "navDate": "2026/12/23",
+   "change": -6.12,
    "aum": 5800236108.0,
    "sharpe": null,
    "stdev1y": null,
@@ -16142,7 +16142,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.50%",
+   "fee": "0.5%",
    "portfolio": {
     "assets": [
      [
@@ -16299,9 +16299,9 @@
    "risk": 3,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 10.0799,
-   "navDate": "2026/12/21",
-   "change": 0.01,
+   "nav": 10.0868,
+   "navDate": "2026/12/22",
+   "change": 0.07,
    "aum": null,
    "sharpe": null,
    "stdev1y": null,
@@ -16321,7 +16321,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.60%",
+   "fee": "0.6%",
    "portfolio": {
     "assets": [
      [
@@ -16492,9 +16492,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 167.22,
-   "navDate": "2026/12/22",
-   "change": -4.21,
+   "nav": 155.07,
+   "navDate": "2026/12/23",
+   "change": -7.27,
    "aum": 6562409308.0,
    "sharpe": null,
    "stdev1y": null,
@@ -16514,7 +16514,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.60%",
+   "fee": "0.6%",
    "portfolio": {
     "assets": [
      [
@@ -16647,9 +16647,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 265.14,
-   "navDate": "2026/12/22",
-   "change": -4.38,
+   "nav": 245.05,
+   "navDate": "2026/12/23",
+   "change": -7.58,
    "aum": 8000325234.0,
    "sharpe": null,
    "stdev1y": null,
@@ -16669,7 +16669,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.60%",
+   "fee": "0.6%",
    "portfolio": {
     "assets": [
      [
@@ -16802,9 +16802,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 28.75,
-   "navDate": "2026/12/22",
-   "change": -5.02,
+   "nav": 26.53,
+   "navDate": "2026/12/23",
+   "change": -7.72,
    "aum": 1226738742.0,
    "sharpe": null,
    "stdev1y": null,
@@ -16824,7 +16824,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.60%",
+   "fee": "0.6%",
    "portfolio": {
     "assets": [
      [
@@ -16953,9 +16953,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 24.48,
-   "navDate": "2026/12/22",
-   "change": -4.38,
+   "nav": 22.81,
+   "navDate": "2026/12/23",
+   "change": -6.82,
    "aum": 2457466840.0,
    "sharpe": null,
    "stdev1y": null,
@@ -16975,7 +16975,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.60%",
+   "fee": "0.6%",
    "portfolio": {
     "assets": [
      [
@@ -17110,9 +17110,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 8.76,
-   "navDate": "2026/12/21",
-   "change": 0.57,
+   "nav": 8.61,
+   "navDate": "2026/12/22",
+   "change": -1.71,
    "aum": 1344069690.0,
    "sharpe": null,
    "stdev1y": null,
@@ -17132,7 +17132,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.50%",
+   "fee": "0.5%",
    "portfolio": {
     "assets": [
      [
@@ -17277,9 +17277,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 6.81,
-   "navDate": "2026/12/22",
-   "change": -3.68,
+   "nav": 6.34,
+   "navDate": "2026/12/23",
+   "change": -6.9,
    "aum": 988533293.0,
    "sharpe": null,
    "stdev1y": null,
@@ -17299,7 +17299,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.50%",
+   "fee": "0.5%",
    "portfolio": {
     "assets": [
      [
@@ -17440,9 +17440,9 @@
    "risk": 5,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 175.31,
-   "navDate": "2026/12/22",
-   "change": -3.29,
+   "nav": 163.27,
+   "navDate": "2026/12/23",
+   "change": -6.87,
    "aum": 1815190323.0,
    "sharpe": null,
    "stdev1y": null,
@@ -17462,7 +17462,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.60%",
+   "fee": "0.6%",
    "portfolio": {
     "assets": [
      [
@@ -17595,9 +17595,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 110.3658,
-   "navDate": "2026/12/22",
-   "change": -1.66,
+   "nav": 106.4883,
+   "navDate": "2026/12/23",
+   "change": -3.51,
    "aum": 1304193884.0,
    "sharpe": null,
    "stdev1y": null,
@@ -17617,7 +17617,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.60%",
+   "fee": "0.6%",
    "portfolio": {
     "assets": [
      [
@@ -17760,9 +17760,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 131.01,
-   "navDate": "2026/12/22",
-   "change": -2.33,
+   "nav": 123.02,
+   "navDate": "2026/12/23",
+   "change": -6.1,
    "aum": 3084093814.0,
    "sharpe": null,
    "stdev1y": null,
@@ -17782,7 +17782,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.60%",
+   "fee": "0.6%",
    "portfolio": {
     "assets": [
      [
@@ -17915,9 +17915,9 @@
    "risk": 5,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 284.85,
-   "navDate": "2026/12/22",
-   "change": -3.66,
+   "nav": 265.9,
+   "navDate": "2026/12/23",
+   "change": -6.65,
    "aum": 2681750813.0,
    "sharpe": null,
    "stdev1y": null,
@@ -17937,7 +17937,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.60%",
+   "fee": "0.6%",
    "portfolio": {
     "assets": [
      [
@@ -18077,9 +18077,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 131.41,
-   "navDate": "2026/12/22",
-   "change": -3.32,
+   "nav": 123.44,
+   "navDate": "2026/12/23",
+   "change": -6.06,
    "aum": 1666771834.0,
    "sharpe": null,
    "stdev1y": null,
@@ -18099,7 +18099,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.60%",
+   "fee": "0.6%",
    "portfolio": {
     "assets": [
      [
@@ -18232,9 +18232,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 96.36,
-   "navDate": "2026/12/22",
-   "change": -3.63,
+   "nav": 88.54,
+   "navDate": "2026/12/23",
+   "change": -8.12,
    "aum": 1348734687.0,
    "sharpe": null,
    "stdev1y": null,
@@ -18254,7 +18254,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.60%",
+   "fee": "0.6%",
    "portfolio": {
     "assets": [
      [
@@ -18391,8 +18391,8 @@
    "morningstar": null,
    "currency": "TWD",
    "nav": 9.84,
-   "navDate": "2026/12/21",
-   "change": 0.2,
+   "navDate": "2026/12/22",
+   "change": 0.0,
    "aum": 4604969177.0,
    "sharpe": null,
    "stdev1y": null,
@@ -18611,9 +18611,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 6.86,
-   "navDate": "2026/12/22",
-   "change": -3.79,
+   "nav": 6.41,
+   "navDate": "2026/12/23",
+   "change": -6.56,
    "aum": 1530102852.0,
    "sharpe": null,
    "stdev1y": null,
@@ -18781,9 +18781,9 @@
    "risk": 3,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 6.88,
-   "navDate": "2026/12/22",
-   "change": -4.04,
+   "nav": 6.4,
+   "navDate": "2026/12/23",
+   "change": -6.98,
    "aum": 896441364.0,
    "sharpe": null,
    "stdev1y": null,
@@ -18941,9 +18941,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 8.55,
-   "navDate": "2026/12/21",
-   "change": 1.42,
+   "nav": 7.86,
+   "navDate": "2026/12/23",
+   "change": -5.42,
    "aum": 743373222.0,
    "sharpe": null,
    "stdev1y": null,
@@ -18963,7 +18963,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.60%",
+   "fee": "0.6%",
    "portfolio": {
     "assets": [
      [
@@ -19092,9 +19092,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 8.8,
-   "navDate": "2026/12/22",
-   "change": -4.14,
+   "nav": 8.16,
+   "navDate": "2026/12/23",
+   "change": -7.27,
    "aum": 20630411613.0,
    "sharpe": null,
    "stdev1y": null,
@@ -19114,7 +19114,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.60%",
+   "fee": "0.6%",
    "portfolio": {
     "assets": [
      [
@@ -19255,9 +19255,9 @@
    "risk": 4,
    "morningstar": null,
    "currency": "TWD",
-   "nav": 9.55,
-   "navDate": "2026/12/22",
-   "change": -4.5,
+   "nav": 8.94,
+   "navDate": "2026/12/23",
+   "change": -6.39,
    "aum": 2116990542.0,
    "sharpe": null,
    "stdev1y": null,
@@ -19277,7 +19277,7 @@
     "three": null,
     "five": null
    },
-   "fee": "0.50%",
+   "fee": "0.5%",
    "portfolio": {
     "assets": [
      [
@@ -19400,6 +19400,935 @@
     "tw": 92.7,
     "cn": 0.0,
     "tech": 85.9
+   }
+  },
+  {
+   "id": "Pru081",
+   "name": "【TISA級別】玉山金滿意基金-TISA級別",
+   "company": "玉山證券投資信託股份有限公司",
+   "tisaType": "TISA級別",
+   "fundType": "股票型",
+   "msCategory": "台灣大型股票",
+   "region": "台灣",
+   "inception": "2026/09/21",
+   "risk": 4,
+   "morningstar": null,
+   "currency": "TWD",
+   "nav": 9.42,
+   "navDate": "2026/12/23",
+   "change": -7.1,
+   "aum": 22131070592.0,
+   "sharpe": null,
+   "stdev1y": null,
+   "ret": {
+    "quarter": null,
+    "half": null,
+    "one": null,
+    "two": null,
+    "three": null,
+    "five": null,
+    "beginning": 14.8
+   },
+   "ytd": null,
+   "rsp": {
+    "one": null,
+    "two": null,
+    "three": null,
+    "five": null
+   },
+   "fee": "0.6%",
+   "portfolio": {
+    "assets": [
+     [
+      "股票",
+      96.78
+     ],
+     [
+      "現金",
+      3.15
+     ],
+     [
+      "其他",
+      0.07
+     ]
+    ],
+    "date": "2026/09/30",
+    "countries": [
+     [
+      "台灣",
+      96.97
+     ],
+     [
+      "美國",
+      2.95
+     ],
+     [
+      "中國",
+      0.08
+     ]
+    ],
+    "sectors": [
+     [
+      "科技",
+      89.94
+     ],
+     [
+      "周期性消費",
+      5.85
+     ],
+     [
+      "工業",
+      4.06
+     ],
+     [
+      "金融服務",
+      0.16
+     ]
+    ],
+    "top10": [
+     [
+      "健策",
+      9.4
+     ],
+     [
+      "台積電",
+      8.76
+     ],
+     [
+      "奇鋐",
+      7.19
+     ],
+     [
+      "台光電",
+      6.82
+     ],
+     [
+      "川湖",
+      5.48
+     ],
+     [
+      "台達電",
+      4.48
+     ],
+     [
+      "穎崴",
+      4.45
+     ],
+     [
+      "聯亞",
+      4.36
+     ],
+     [
+      "台燿",
+      4.26
+     ],
+     [
+      "欣興",
+      4.08
+     ]
+    ]
+   },
+   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/Pru081",
+   "group": "台股主動型",
+   "tags": [
+    "科技 90%"
+   ],
+   "notes": [],
+   "etfs": [
+    {
+     "code": "00987A",
+     "name": "主動台新優勢成長",
+     "market": "TW",
+     "match": "partial",
+     "note": "主動式 ETF",
+     "overlap": 60
+    },
+    {
+     "code": "00981A",
+     "name": "主動統一台股增長",
+     "market": "TW",
+     "match": "partial",
+     "note": "主動式 ETF",
+     "overlap": 60
+    },
+    {
+     "code": "00881",
+     "name": "國泰台灣科技龍頭",
+     "market": "TW",
+     "match": "diy",
+     "note": "被動指數 ETF",
+     "overlap": 39
+    }
+   ],
+   "mix": {
+    "stock": 96.8,
+    "bond": 0.0,
+    "tw": 97.0,
+    "cn": 0.1,
+    "tech": 89.9
+   }
+  },
+  {
+   "id": "Pru082",
+   "name": "【TISA級別】玉山新世紀基金-TISA級別",
+   "company": "玉山證券投資信託股份有限公司",
+   "tisaType": "TISA級別",
+   "fundType": "股票型",
+   "msCategory": "台灣大型股票",
+   "region": "台灣",
+   "inception": "2026/09/21",
+   "risk": 4,
+   "morningstar": null,
+   "currency": "TWD",
+   "nav": 10.0,
+   "navDate": "2026/12/23",
+   "change": 0.0,
+   "aum": 1346220142.0,
+   "sharpe": null,
+   "stdev1y": null,
+   "ret": {
+    "quarter": null,
+    "half": null,
+    "one": null,
+    "two": null,
+    "three": null,
+    "five": null,
+    "beginning": 0.0
+   },
+   "ytd": null,
+   "rsp": {
+    "one": null,
+    "two": null,
+    "three": null,
+    "five": null
+   },
+   "fee": "0.6%",
+   "portfolio": {
+    "assets": [
+     [
+      "股票",
+      90.9
+     ],
+     [
+      "現金",
+      8.49
+     ],
+     [
+      "其他",
+      0.61
+     ]
+    ],
+    "date": "2026/09/30",
+    "countries": [
+     [
+      "台灣",
+      98.52
+     ],
+     [
+      "美國",
+      1.48
+     ]
+    ],
+    "sectors": [
+     [
+      "科技",
+      73.59
+     ],
+     [
+      "工業",
+      9.87
+     ],
+     [
+      "基礎原物料",
+      9.33
+     ],
+     [
+      "金融服務",
+      6.24
+     ],
+     [
+      "能源",
+      0.97
+     ]
+    ],
+    "top10": [
+     [
+      "台積電",
+      9.39
+     ],
+     [
+      "南亞",
+      8.48
+     ],
+     [
+      "金像電",
+      6.4
+     ],
+     [
+      "汎銓",
+      6.3
+     ],
+     [
+      "台達電",
+      5.65
+     ],
+     [
+      "南電",
+      5.16
+     ],
+     [
+      "台勝科",
+      4.69
+     ],
+     [
+      "高力",
+      4.26
+     ],
+     [
+      "聯發科",
+      3.92
+     ],
+     [
+      "環球晶",
+      3.71
+     ]
+    ]
+   },
+   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/Pru082",
+   "group": "台股主動型",
+   "tags": [],
+   "notes": [],
+   "etfs": [
+    {
+     "code": "00407A",
+     "name": "主動凱基台灣",
+     "market": "TW",
+     "match": "partial",
+     "note": "主動式 ETF",
+     "overlap": 45
+    },
+    {
+     "code": "00405A",
+     "name": "主動富邦台灣龍耀",
+     "market": "TW",
+     "match": "partial",
+     "note": "主動式 ETF",
+     "overlap": 44
+    },
+    {
+     "code": "00935",
+     "name": "野村臺灣新科技50",
+     "market": "TW",
+     "match": "diy",
+     "note": "被動指數 ETF",
+     "overlap": 35
+    }
+   ],
+   "mix": {
+    "stock": 90.9,
+    "bond": 0.0,
+    "tw": 98.5,
+    "cn": 0.0,
+    "tech": 73.6
+   }
+  },
+  {
+   "id": "Pru083",
+   "name": "【TISA級別】玉山金平衡基金-TISA級別",
+   "company": "玉山證券投資信託股份有限公司",
+   "tisaType": "TISA級別",
+   "fundType": "平衡型",
+   "msCategory": "新台幣平衡型股債混合",
+   "region": "台灣",
+   "inception": "2026/09/21",
+   "risk": 4,
+   "morningstar": null,
+   "currency": "TWD",
+   "nav": 9.38,
+   "navDate": "2026/12/23",
+   "change": -4.48,
+   "aum": 1795878983.0,
+   "sharpe": null,
+   "stdev1y": null,
+   "ret": {
+    "quarter": null,
+    "half": null,
+    "one": null,
+    "two": null,
+    "three": null,
+    "five": null,
+    "beginning": 0.0
+   },
+   "ytd": null,
+   "rsp": {
+    "one": null,
+    "two": null,
+    "three": null,
+    "five": null
+   },
+   "fee": "0.6%",
+   "portfolio": {
+    "assets": [
+     [
+      "股票",
+      67.25
+     ],
+     [
+      "現金",
+      23.71
+     ],
+     [
+      "債券",
+      8.28
+     ],
+     [
+      "其他",
+      0.77
+     ]
+    ],
+    "date": "2026/09/30",
+    "countries": [
+     [
+      "台灣",
+      99.25
+     ],
+     [
+      "美國",
+      0.75
+     ]
+    ],
+    "sectors": [
+     [
+      "科技",
+      68.33
+     ],
+     [
+      "健康護理",
+      9.31
+     ],
+     [
+      "周期性消費",
+      7.19
+     ],
+     [
+      "工業",
+      6.46
+     ],
+     [
+      "金融服務",
+      5.51
+     ],
+     [
+      "基礎原物料",
+      1.91
+     ],
+     [
+      "通訊服務",
+      0.98
+     ],
+     [
+      "能源",
+      0.3
+     ]
+    ],
+    "top10": [
+     [
+      "台積電",
+      9.9
+     ],
+     [
+      "台光電",
+      4.15
+     ],
+     [
+      "視陽",
+      3.81
+     ],
+     [
+      "欣興",
+      3.7
+     ],
+     [
+      "健策",
+      3.57
+     ],
+     [
+      "聯發科",
+      3.36
+     ],
+     [
+      "川湖",
+      3.17
+     ],
+     [
+      "P12南山1A",
+      2.85
+     ],
+     [
+      "P12富壽1A",
+      2.84
+     ],
+     [
+      "聯亞",
+      2.79
+     ]
+    ]
+   },
+   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/Pru083",
+   "group": "台股平衡",
+   "tags": [],
+   "notes": [],
+   "etfs": [
+    {
+     "code": "00400A",
+     "name": "主動國泰動能高息",
+     "market": "TW",
+     "match": "diy",
+     "note": "股票部位參考",
+     "overlap": 70
+    },
+    {
+     "code": "00720B",
+     "name": "元大投資級公司債",
+     "market": "TW",
+     "match": "diy",
+     "note": "債券部位參考；本基金股票約 67%"
+    }
+   ],
+   "mix": {
+    "stock": 67.2,
+    "bond": 8.3,
+    "tw": 99.2,
+    "cn": 0.0,
+    "tech": 68.3
+   }
+  },
+  {
+   "id": "Pru084",
+   "name": "【TISA級別】玉山策略成長ETF組合基金-TISA級別",
+   "company": "玉山證券投資信託股份有限公司",
+   "tisaType": "TISA級別",
+   "fundType": "股票型",
+   "msCategory": "新台幣進取型股債混合",
+   "region": "全球",
+   "inception": "2026/09/21",
+   "risk": 4,
+   "morningstar": null,
+   "currency": "TWD",
+   "nav": 10.0975,
+   "navDate": "2026/12/22",
+   "change": -0.34,
+   "aum": 1230507031.13,
+   "sharpe": null,
+   "stdev1y": null,
+   "ret": {
+    "quarter": null,
+    "half": null,
+    "one": null,
+    "two": null,
+    "three": null,
+    "five": null,
+    "beginning": 0.0
+   },
+   "ytd": null,
+   "rsp": {
+    "one": null,
+    "two": null,
+    "three": null,
+    "five": null
+   },
+   "fee": "0.6%",
+   "portfolio": {
+    "assets": [
+     [
+      "股票",
+      91.01
+     ],
+     [
+      "現金",
+      8.14
+     ],
+     [
+      "其他",
+      0.85
+     ]
+    ],
+    "date": "2026/09/30",
+    "countries": [
+     [
+      "美國",
+      57.92
+     ],
+     [
+      "台灣",
+      13.98
+     ],
+     [
+      "日本",
+      8.38
+     ],
+     [
+      "韓國",
+      4.71
+     ],
+     [
+      "德國",
+      2.31
+     ],
+     [
+      "法國",
+      2.3
+     ],
+     [
+      "荷蘭",
+      1.83
+     ],
+     [
+      "中國",
+      1.5
+     ],
+     [
+      "英國",
+      1.05
+     ],
+     [
+      "西班牙",
+      0.95
+     ]
+    ],
+    "sectors": [
+     [
+      "科技",
+      46.72
+     ],
+     [
+      "金融服務",
+      11.77
+     ],
+     [
+      "工業",
+      10.18
+     ],
+     [
+      "周期性消費",
+      7.28
+     ],
+     [
+      "健康護理",
+      6.5
+     ],
+     [
+      "通訊服務",
+      6.36
+     ],
+     [
+      "防禦性消費",
+      3.44
+     ],
+     [
+      "能源",
+      2.57
+     ],
+     [
+      "基礎原物料",
+      2.23
+     ],
+     [
+      "公用事業",
+      1.71
+     ]
+    ],
+    "top10": [
+     [
+      "iShares安碩核心標普500 ETF",
+      16.6
+     ],
+     [
+      "先鋒整體市場指數基金",
+      15.27
+     ],
+     [
+      "先鋒全世界股票ETF",
+      10.79
+     ],
+     [
+      "iShares MSCI ACWI ETF",
+      7.49
+     ],
+     [
+      "Amundi Euro Stoxx 50 UCITS E",
+      5.55
+     ],
+     [
+      "安聯台灣科技基金",
+      5.52
+     ],
+     [
+      "Invesco Nasdaq 100 ETF",
+      5.2
+     ],
+     [
+      "VanEck半導體ETF",
+      4.97
+     ],
+     [
+      "玉山科技島基金",
+      4.48
+     ],
+     [
+      "瀚亞投資-日本動力股票基金C(美元避險)",
+      3.87
+     ]
+    ]
+   },
+   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/Pru084",
+   "group": "全球股票",
+   "tags": [
+    "組合基金"
+   ],
+   "notes": [],
+   "etfs": [
+    {
+     "code": "VT",
+     "name": "Vanguard 全世界股票",
+     "market": "US",
+     "match": "close",
+     "note": ""
+    },
+    {
+     "code": "ACWI",
+     "name": "iShares MSCI ACWI",
+     "market": "US",
+     "match": "close",
+     "note": ""
+    },
+    {
+     "code": "00646",
+     "name": "元大S&P500",
+     "market": "TW",
+     "match": "diy",
+     "note": "台股可買的美股大盤（只有美國）"
+    }
+   ],
+   "mix": {
+    "stock": 91.0,
+    "bond": 0.0,
+    "tw": 14.0,
+    "cn": 1.5,
+    "tech": 46.7
+   }
+  },
+  {
+   "id": "Pru085",
+   "name": "【TISA級別】玉山全球生態友善ESG多重資產基金-TISA級別",
+   "company": "玉山證券投資信託股份有限公司",
+   "tisaType": "TISA級別",
+   "fundType": "平衡型",
+   "msCategory": "新台幣平衡型股債混合",
+   "region": "全球",
+   "inception": "2026/09/21",
+   "risk": 3,
+   "morningstar": null,
+   "currency": "TWD",
+   "nav": 10.0,
+   "navDate": "2026/12/22",
+   "change": 0.0,
+   "aum": 946025163.48,
+   "sharpe": null,
+   "stdev1y": null,
+   "ret": {
+    "quarter": null,
+    "half": null,
+    "one": null,
+    "two": null,
+    "three": null,
+    "five": null,
+    "beginning": 0.0
+   },
+   "ytd": null,
+   "rsp": {
+    "one": null,
+    "two": null,
+    "three": null,
+    "five": null
+   },
+   "fee": "0.6%",
+   "portfolio": {
+    "assets": [
+     [
+      "股票",
+      68.65
+     ],
+     [
+      "債券",
+      23.75
+     ],
+     [
+      "現金",
+      6.29
+     ],
+     [
+      "其他",
+      1.32
+     ]
+    ],
+    "date": "2026/09/30",
+    "countries": [
+     [
+      "美國",
+      66.33
+     ],
+     [
+      "台灣",
+      8.16
+     ],
+     [
+      "日本",
+      5.37
+     ],
+     [
+      "韓國",
+      4.67
+     ],
+     [
+      "澳大利亞",
+      3.87
+     ],
+     [
+      "德國",
+      3.48
+     ],
+     [
+      "加拿大",
+      2.52
+     ],
+     [
+      "法國",
+      1.56
+     ],
+     [
+      "瑞典",
+      0.91
+     ],
+     [
+      "西班牙",
+      0.66
+     ]
+    ],
+    "sectors": [
+     [
+      "科技",
+      40.48
+     ],
+     [
+      "工業",
+      20.77
+     ],
+     [
+      "房地產",
+      19.84
+     ],
+     [
+      "周期性消費",
+      8.89
+     ],
+     [
+      "基礎原物料",
+      4.23
+     ],
+     [
+      "公用事業",
+      2.01
+     ],
+     [
+      "健康護理",
+      0.86
+     ],
+     [
+      "通訊服務",
+      0.84
+     ],
+     [
+      "金融服務",
+      0.81
+     ],
+     [
+      "能源",
+      0.8
+     ]
+    ],
+    "top10": [
+     [
+      "MICROSOFT CORP",
+      9.03
+     ],
+     [
+      "台積電",
+      5.98
+     ],
+     [
+      "TESLA INC",
+      3.74
+     ],
+     [
+      "GM 5.4% 10/15/29",
+      3.63
+     ],
+     [
+      "FMGAU 6 1/8 04/15/32",
+      3.58
+     ],
+     [
+      "VZ 5.05% 05/09/33",
+      3.5
+     ],
+     [
+      "NEE 1.9% 06/15/28",
+      3.45
+     ],
+     [
+      "SK HYNIX INC",
+      3.42
+     ],
+     [
+      "WELL 3.85% 06/15/32",
+      3.33
+     ],
+     [
+      "AES 2.45% 01/15/31",
+      3.16
+     ]
+    ]
+   },
+   "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/Pru085",
+   "group": "股債平衡-積極",
+   "tags": [
+    "多重資產",
+    "ESG／永續"
+   ],
+   "notes": [],
+   "etfs": [
+    {
+     "code": "AOR",
+     "name": "iShares 成長配置 60/40",
+     "market": "US",
+     "match": "close",
+     "note": "本基金股票約 69%"
+    },
+    {
+     "code": "AOA",
+     "name": "iShares 積極配置 80/20",
+     "market": "US",
+     "match": "close",
+     "note": ""
+    }
+   ],
+   "mix": {
+    "stock": 68.7,
+    "bond": 23.8,
+    "tw": 8.2,
+    "cn": 0.0,
+    "tech": 40.5
    }
   }
  ]
