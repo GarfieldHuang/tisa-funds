@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T05:03+08:00",
+ "updatedAt": "2027-01-02T05:30+08:00",
  "source": "基富通 TISA 專案基金",
  "etfHoldingsDate": "2026/11/30",
  "funds": [
@@ -4766,8 +4766,8 @@
    "company": "富邦證券投資信託股份有限公司",
    "tisaType": "TISA級別",
    "fundType": "股票型",
-   "msCategory": "",
-   "region": "",
+   "msCategory": "台灣中小型股票",
+   "region": "台灣",
    "inception": "2025/06/26",
    "risk": 5,
    "morningstar": null,
@@ -4881,7 +4881,8 @@
    "url": "https://www.fundrich.com.tw/fundCenter/fundOverview/fundContent/FUB059",
    "group": "台股主動型",
    "tags": [
-    "科技 89%"
+    "科技 89%",
+    "晨星：中小型"
    ],
    "notes": [],
    "etfs": [
@@ -9931,8 +9932,8 @@
    "company": "凱基證券投資信託股份有限公司",
    "tisaType": "TISA級別",
    "fundType": "平衡型",
-   "msCategory": "",
-   "region": "",
+   "msCategory": "新台幣進取型股債混合",
+   "region": "全球",
    "inception": "2025/06/30",
    "risk": 4,
    "morningstar": null,
@@ -15080,13 +15081,13 @@
    "sharpe": null,
    "stdev1y": null,
    "ret": {
-    "quarter": -22.48,
-    "half": -26.62,
+    "quarter": -33.82,
+    "half": -37.06,
     "one": null,
     "two": null,
     "three": null,
     "five": null,
-    "beginning": 27.6
+    "beginning": 13.1
    },
    "ytd": null,
    "rsp": {
@@ -15802,13 +15803,13 @@
    "sharpe": null,
    "stdev1y": null,
    "ret": {
-    "quarter": -26.32,
-    "half": -27.03,
+    "quarter": -32.41,
+    "half": -31.98,
     "one": null,
     "two": null,
     "three": null,
     "five": null,
-    "beginning": 6.1
+    "beginning": -2.6
    },
    "ytd": null,
    "rsp": {
@@ -15964,13 +15965,13 @@
    "sharpe": null,
    "stdev1y": null,
    "ret": {
-    "quarter": -20.05,
-    "half": -16.68,
+    "quarter": -30.88,
+    "half": -24.16,
     "one": null,
     "two": null,
     "three": null,
     "five": null,
-    "beginning": 24.4
+    "beginning": 10.8
    },
    "ytd": null,
    "rsp": {
@@ -16126,13 +16127,13 @@
    "sharpe": null,
    "stdev1y": null,
    "ret": {
-    "quarter": -21.36,
-    "half": null,
+    "quarter": -30.06,
+    "half": -26.8,
     "one": null,
     "two": null,
     "three": null,
     "five": null,
-    "beginning": -23.4
+    "beginning": -30.9
    },
    "ytd": null,
    "rsp": {
@@ -16498,13 +16499,13 @@
    "sharpe": null,
    "stdev1y": null,
    "ret": {
-    "quarter": -25.3,
+    "quarter": -35.88,
     "half": null,
     "one": null,
     "two": null,
     "three": null,
     "five": null,
-    "beginning": -7.14
+    "beginning": -17.09
    },
    "ytd": null,
    "rsp": {
@@ -16653,13 +16654,13 @@
    "sharpe": null,
    "stdev1y": null,
    "ret": {
-    "quarter": -23.69,
+    "quarter": -35.48,
     "half": null,
     "one": null,
     "two": null,
     "three": null,
     "five": null,
-    "beginning": -6.05
+    "beginning": -17.53
    },
    "ytd": null,
    "rsp": {
@@ -16959,13 +16960,13 @@
    "sharpe": null,
    "stdev1y": null,
    "ret": {
-    "quarter": -30.84,
+    "quarter": -34.74,
     "half": null,
     "one": null,
     "two": null,
     "three": null,
     "five": null,
-    "beginning": -13.42
+    "beginning": -20.23
    },
    "ytd": null,
    "rsp": {
@@ -17283,13 +17284,13 @@
    "sharpe": null,
    "stdev1y": null,
    "ret": {
-    "quarter": -26.59,
+    "quarter": -36.19,
     "half": null,
     "one": null,
     "two": null,
     "three": null,
     "five": null,
-    "beginning": -23.8
+    "beginning": -32.3
    },
    "ytd": null,
    "rsp": {
@@ -17446,13 +17447,13 @@
    "sharpe": null,
    "stdev1y": null,
    "ret": {
-    "quarter": -34.73,
-    "half": -37.4,
+    "quarter": -42.27,
+    "half": -40.09,
     "one": null,
     "two": null,
     "three": null,
     "five": null,
-    "beginning": -31.27
+    "beginning": -38.06
    },
    "ytd": null,
    "rsp": {
@@ -17601,13 +17602,13 @@
    "sharpe": null,
    "stdev1y": null,
    "ret": {
-    "quarter": -14.24,
-    "half": -15.56,
+    "quarter": -13.45,
+    "half": -11.13,
     "one": null,
     "two": null,
     "three": null,
     "five": null,
-    "beginning": -3.6
+    "beginning": -1.06
    },
    "ytd": null,
    "rsp": {
@@ -17766,13 +17767,13 @@
    "sharpe": null,
    "stdev1y": null,
    "ret": {
-    "quarter": -24.92,
-    "half": -31.74,
+    "quarter": -33.21,
+    "half": -33.33,
     "one": null,
     "two": null,
     "three": null,
     "five": null,
-    "beginning": -21.27
+    "beginning": -26.18
    },
    "ytd": null,
    "rsp": {
@@ -17921,13 +17922,13 @@
    "sharpe": null,
    "stdev1y": null,
    "ret": {
-    "quarter": -26.21,
-    "half": -30.12,
+    "quarter": -37.07,
+    "half": -34.73,
     "one": null,
     "two": null,
     "three": null,
     "five": null,
-    "beginning": -21.41
+    "beginning": -30.3
    },
    "ytd": null,
    "rsp": {
@@ -18623,7 +18624,7 @@
     "two": null,
     "three": null,
     "five": null,
-    "beginning": -22.42
+    "beginning": -31.93
    },
    "ytd": null,
    "rsp": {
@@ -18793,7 +18794,7 @@
     "two": null,
     "three": null,
     "five": null,
-    "beginning": -22.32
+    "beginning": -31.23
    },
    "ytd": null,
    "rsp": {
@@ -18953,7 +18954,7 @@
     "two": null,
     "three": null,
     "five": null,
-    "beginning": -11.0
+    "beginning": -17.1
    },
    "ytd": null,
    "rsp": {
@@ -19104,7 +19105,7 @@
     "two": null,
     "three": null,
     "five": null,
-    "beginning": -0.3
+    "beginning": -11.3
    },
    "ytd": null,
    "rsp": {
